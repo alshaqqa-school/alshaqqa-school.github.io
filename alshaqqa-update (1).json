@@ -1,0 +1,16 @@
+{
+  "app": {
+    "apkUrl": "https://github.com/alshaqqa-school/alshaqqa-school.github.io/releases/download/app-v2/Alshaqqa-App.apk",
+    "minSupportedVersionCode": 40,
+    "notes": "تحديث تطبيق مدرستي: تحسين وصول الإشعارات والتطبيق مغلق.",
+    "versionCode": 40,
+    "versionName": "1.0"
+  },
+  "school": {
+    "apkUrl": "https://github.com/alshaqqa-school/alshaqqa-school.github.io/releases/download/school-v2/Alshaqqa-School.apk",
+    "minSupportedVersionCode": 41,
+    "notes": "تحديث تطبيق الإدارة: إدارة كل شيء من داخل التطبيق وإصلاح حساب الإدارة.",
+    "versionCode": 42,
+    "versionName": "1.0"
+  }
+}

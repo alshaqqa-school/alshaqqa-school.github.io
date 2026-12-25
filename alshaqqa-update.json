@@ -1,0 +1,16 @@
+{
+  "app": {
+    "versionCode": 38,
+    "versionName": "1.0",
+    "apkUrl": "https://github.com/alshaqqa-school/updates/releases/download/app-v38/Alshaqqa-App.apk",
+    "notes": "تحديث تطبيق مدرستي: اكتب هنا ما تغيّر في الإصدار الجديد.",
+    "minSupportedVersionCode": 38
+  },
+  "school": {
+    "versionCode": 40,
+    "versionName": "1.0",
+    "apkUrl": "https://github.com/alshaqqa-school/updates/releases/download/school-v40/Alshaqqa-School.apk",
+    "notes": "تحديث تطبيق الإدارة: اكتب هنا ما تغيّر في الإصدار الجديد.",
+    "minSupportedVersionCode": 40
+  }
+}

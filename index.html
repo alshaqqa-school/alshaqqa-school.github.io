@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!-- منظومة مدرسة الشقة | تطوير: يحيى حسين -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>منظومة مدرسة الشقة الثانوية - القسم العلمي</title>
+<meta name="description" content="تطبيقا مدرستي وإدارة مدرسة الشقة الثانوية: جدول الحصص والامتحانات والإعلانات والواجبات والنتائج والمراسلة، من التطبيق أو المتصفح مباشرة.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Tahoma,Arial,sans-serif;
+background:linear-gradient(160deg,#063a40,#0b5a63 55%,#0e7c86);color:#fff;min-height:100vh}
+.topbar{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+justify-content:space-between;padding:12px 18px;background:rgba(4,42,47,.92);backdrop-filter:blur(6px)}
+.topbar .brand{font-weight:800;font-size:19px}
+.dl{display:flex;gap:10px;flex-wrap:wrap}
+.dl a{background:#f5b301;color:#20303a;text-decoration:none;font-weight:800;
+padding:10px 18px;border-radius:999px}
+.dl a.alt{background:#fff}
+main{max-width:980px;margin:0 auto;padding:44px 18px 60px;text-align:center}
+h1{font-size:clamp(34px,7vw,58px);margin:10px 0 6px}
+.sub{font-size:clamp(17px,3.4vw,22px);color:#cfeeea;margin:0 0 8px;line-height:1.8}
+.feats{color:#e8f6f4;line-height:2;margin:18px auto 34px;max-width:720px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+.card{background:#fff;color:#17323a;border-radius:26px;padding:30px 24px;
+box-shadow:0 18px 44px rgba(0,0,0,.28);text-align:center}
+.card img{width:128px;height:128px;border-radius:30px;object-fit:cover}
+.card h2{font-size:30px;margin:16px 0 8px}
+.card p{color:#4c6570;line-height:1.9;margin:0 0 20px}
+.card .open{display:block;background:#0b5a63;color:#fff;text-decoration:none;font-weight:800;
+font-size:19px;padding:15px;border-radius:16px;margin-bottom:12px}
+.card .get{display:block;background:#eef6f5;color:#0b5a63;text-decoration:none;font-weight:800;
+padding:13px;border-radius:16px;border:2px solid #0b5a63}
+footer{text-align:center;color:#bfe0dc;padding:0 18px 34px;line-height:1.9}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="brand">منظومة مدرسة الشقة</div>
+ <nav class="dl">
+  <a href="https://github.com/alshaqqa-school/updates/releases/download/app-v1/Alshaqqa-App.apk">تنزيل مدرستي</a>
+  <a class="alt" href="https://github.com/alshaqqa-school/updates/releases/download/school-v1/Alshaqqa-School.apk">تنزيل الإدارة</a>
+ </nav>
+</header>
+<main>
+ <h1>مدرسة الشقة الثانوية</h1>
+ <p class="sub">القسم العلمي — منظومة واحدة للطالب وولي الأمر والمعلم والإدارة</p>
+ <p class="feats">جدول الحصص وجدول الامتحانات والإعلانات والواجبات والنتائج والمراسلة وإعلان خروج الطلبة،
+ كلها في مكان واحد. نزّل التطبيق على هاتفك، أو استعمل المنظومة من المتصفح مباشرة دون تنزيل.</p>
+ <section class="cards">
+  <article class="card">
+   <img src="icons/app-logo.jpg" alt="شعار مدرستي">
+   <h2>مدرستي</h2>
+   <p>للطالب وولي الأمر والمعلم: اختر هويتك عند التسجيل، وتابع الجداول والإعلانات والواجبات والنتائج وراسل الإدارة.</p>
+   <a class="open" href="app/">استعمال مدرستي من المتصفح</a>
+   <a class="get" href="https://github.com/alshaqqa-school/updates/releases/download/app-v1/Alshaqqa-App.apk">تنزيل تطبيق مدرستي</a>
+  </article>
+  <article class="card">
+   <img src="icons/school-logo.jpg" alt="شعار إدارة المدرسة">
+   <h2>الشقة - الإدارة</h2>
+   <p>لإدارة المدرسة: نشر الإعلانات والجداول والنتائج، وموافقة حسابات المعلمين، ومراسلة المسجلين وإعلان خروج الطلبة.</p>
+   <a class="open" href="school/">استعمال الإدارة من المتصفح</a>
+   <a class="get" href="https://github.com/alshaqqa-school/updates/releases/download/school-v1/Alshaqqa-School.apk">تنزيل تطبيق الإدارة</a>
+  </article>
+ </section>
+</main>
+<footer>مدرسة الشقة الثانوية — القسم العلمي<br>تطوير: يحيى حسين</footer>
+</body>
+</html>

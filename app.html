@@ -773,7 +773,7 @@ font-weight:800;cursor:pointer;flex:none;line-height:1}
         <button class="btn big hidden" id="bgSettingsBtn" type="button" style="margin-top:10px">فتح إعدادات الإشعارات في الهاتف</button>
       </div>
       <div class="card"><h2>تحديث التطبيق</h2>
-        <p class="muted">يفحص التطبيق عند فتحه، مرة يوميًا كحد أقصى، وجود إصدار أحدث، وإن وُجد أخبرك وينقلك بزر إلى موقع المنظومة لتنزيل التحديث من هناك. بياناتك وحسابك يبقيان كما هما بعد التحديث.</p>
+        <p class="muted">يفحص التطبيق عند فتحه، مرة يوميًا كحد أقصى، وجود إصدار أحدث، وينزّله ويثبّته من هنا دون متجر جوجل. بياناتك وحسابك يبقيان كما هما بعد التحديث.</p>
         <p class="muted" id="updateStatus">الإصدار الحالي 1.0</p>
         <button class="btn big" id="updateCheckBtn" type="button">فحص التحديثات</button>
       </div>
@@ -823,6 +823,20 @@ font-weight:800;cursor:pointer;flex:none;line-height:1}
 <footer>مدرسة الشقة الثانوية — القسم العلمي · تطوير: يحيى حسين</footer>
 <div class="app-overlay hidden" id="appOverlay"><div class="app-sheet" id="appSheet"></div></div>
 <div class="toast hidden" id="toast"></div>
+<script>
+/* إخفاء شارة البداية بمهلة قصوى مستقل عن app.js:
+   حتى لو تعطلت أي خطوة إقلاع لا تبقى الشارة تحمّل. */
+(function(){
+  function hideSplash(){
+    var s=document.getElementById("splash");
+    if(!s||s.classList.contains("hide"))return;
+    s.classList.add("hide");
+    setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s);},600);
+  }
+  window.addEventListener("load",function(){setTimeout(hideSplash,1650);});
+  setTimeout(hideSplash,2600);
+})();
+</script>
 <script>
 // الشقة (الطالب وولي الأمر والمعلم) | مدرسة الشقة الثانوية - القسم العلمي
 // المبرمج والمطور: يحيى حسين
@@ -1259,8 +1273,9 @@ if(_bioToggle) _bioToggle.addEventListener("change", (e)=>{
     toast("أُوقف الدخول ببصمة الإصبع لهذا الحساب.");
   }
 });
-renderAccounts();
-
+/* renderAccounts يُستدعى عند الإقلاع بعد تعريف
+   me وROLE_AR؛ استدعاؤه هنا كان يرمي ReferenceError
+   ويعلّق التطبيق عند شارة البداية. */
 
 function authError(code){
   const map = {
@@ -2576,9 +2591,9 @@ $("#verifySignOutBtn").addEventListener("click", ()=>{
   toast("سُجّل الخروج. يمكنك الدخول أو الإنشاء ببريد آخر.");
 });
 
-setupAuthForm();
-render();
-checkAdminClaim();
+try{ setupAuthForm(); }catch(e){}
+try{ render(); }catch(e){}
+try{ checkAdminClaim(); }catch(e){}
 (async ()=>{
   renderAccounts();
   if(session && session.refreshToken){
@@ -2594,8 +2609,14 @@ checkAdminClaim();
       return;
     }
     try{
-      if(await refreshSession()) await enterApp();
-    }catch(e){ /* يبقى في شاشة الدخول */ }
+      // مهلة قصوى: إن تعطلت الشبكة أو الدخول رجعنا
+      // لشاشة الدخول بدل تعليق التطبيق عند التحميل.
+      const entered = await Promise.race([
+        (async()=>{ if(await refreshSession()){ await enterApp();
+                      return true; } return false; })(),
+        new Promise(res=>setTimeout(()=>res(false), 20000))]);
+      if(!entered && !me){ render(); renderAccounts(); }
+    }catch(e){ try{ render(); renderAccounts(); }catch(_){} }
   }
 })();
 
@@ -3175,7 +3196,7 @@ if(_pc) _pc.addEventListener("click", async ()=>{
   await checkApproval();
   if(me && me.status === "pending" && me.role === "teacher") toast("حسابك ما يزال بانتظار موافقة إدارة المدرسة.");
 });
-applyRoleUI("student");
+try{ applyRoleUI("student"); }catch(e){}
 
 /* ===== v22: إخفاء شاشة البداية بعد الحركة دون تعليق | يحيى حسين ===== */
 (function(){
@@ -4459,23 +4480,20 @@ function v26AfterEnter(){
   if(me && me.role === "student") ensureStudentLinkCode();
 }
 
-/* ===== فاحص التحديث: إخبار وانتقال للموقع =====
-   يفحص ملف إصدار على GitHub في مستودع المدرسة عبر رابط
-   raw ثابت، مرة يوميًا كحد أقصى عند الفتح وزر «فحص
-   التحديثات» في الإعدادات. إن وُجد أحدث أخبر المستخدم
-   وزر «الانتقال إلى الموقع للتحديث» يفتح موقع المنظومة
-   في المتصفح لينزّل التحديث من هناك؛ لا تنزيل ولا تثبيت
-   من داخل التطبيق، تخفيفًا لصلاحياته حتى لا تحذّر منه
-   حماية Google Play. فشل الفحص لا يعطّل التطبيق ولا
-   يزعج المستخدم. تطوير: يحيى حسين */
+/* ===== تحديث داخل التطبيق دون متجر جوجل =====
+   يفحص ملف إصدار على GitHub في مستودع المبرمج عبر رابط raw
+   ثابت، مرة يوميًا كحد أقصى عند الفتح وزر «فحص التحديثات»
+   في الإعدادات. إن وُجد أحدث نُزّل APK داخل التطبيق بشريط
+   تقدم ثم فُتح مثبّت أندرويد. فشل الفحص لا يعطّل التطبيق
+   ولا يزعج المستخدم. تطوير: يحيى حسين */
 const UPDATE_KEY = "app";
-const UPDATE_FALLBACK_CODE = 47;
+const UPDATE_FALLBACK_CODE = 51;
 const UPDATE_URL = "https://raw.githubusercontent.com/" +
   "alshaqqa-school/alshaqqa-school.github.io/main/alshaqqa-update.json";
-const UPDATE_SITE_URL = "https://alshaqqa-school.github.io/";
 const UPDATE_CHECK_KEY = "alshaqqa-update-last-check-" + UPDATE_KEY;
 let _updateInfo = null;
 let _updateMandatory = false;
+let _updateBusy = false;
 
 function currentVersionCode(){
   try{
@@ -4486,17 +4504,13 @@ function currentVersionCode(){
   }catch(e){}
   return UPDATE_FALLBACK_CODE;
 }
+function fmtMB(bytes){
+  if(!bytes || bytes < 0) return "";
+  return (bytes / 1048576).toFixed(1) + " ميجابايت";
+}
 function closeUpdateSheet(){
   const o = $("#appOverlay"); if(o){ o.classList.add("hidden"); o.onclick = null; }
-}
-function openUpdateWebsite(){
-  try{
-    if(window.AndroidBridge && AndroidBridge.openUpdateWebsite){
-      AndroidBridge.openUpdateWebsite();
-      return;
-    }
-  }catch(e){}
-  window.open(UPDATE_SITE_URL, "_blank");
+  _updateBusy = false;
 }
 function showUpdateSheet(info, mandatory){
   _updateInfo = info; _updateMandatory = mandatory;
@@ -4506,24 +4520,84 @@ function showUpdateSheet(info, mandatory){
   s.innerHTML =
     '<div class="app-sheet-head"><h3>يوجد تحديث جديد</h3>' +
     "<p>" + (mandatory
-      ? "هذا التحديث إلزامي لمتابعة استعمال التطبيق. انتقل إلى الموقع عشان تحدّث."
-      : "في تحديث جديد، انتقل إلى الموقع عشان تحدّث.") +
+      ? "هذا التحديث إلزامي لمتابعة استعمال التطبيق."
+      : "نزّل الإصدار الأحدث وثبّته من هنا دون متجر جوجل.") +
     "</p></div>" +
     '<div class="app-sheet-body">' +
     (notes ? '<p class="update-notes">' + esc(notes) + "</p>" : "") +
-    '<p class="muted" style="margin-top:10px">بياناتك وحسابك يبقيان كما هما بعد التحديث.</p>' +
+    '<p class="muted" style="margin-top:10px">بياناتك وحسابك يبقيان كما هما بعد التحديث. قد يطلب الهاتف مرة واحدة السماح بالتثبيت من هذا التطبيق.</p>' +
+    '<div class="update-progress hidden" id="updateProgressWrap"><i id="updateProgressBar"></i></div>' +
+    '<p class="muted hidden" id="updateProgressText"></p>' +
     "</div>" +
     '<div class="app-sheet-actions">' +
     (mandatory ? "" :
       '<button type="button" class="btn" id="updateLaterBtn">لاحقًا</button>') +
-    '<button type="button" class="btn primary" id="updateSiteBtn">الانتقال إلى الموقع للتحديث</button>' +
+    '<button type="button" class="btn primary" id="updateNowBtn">تحديث الآن</button>' +
     "</div>";
   o.classList.remove("hidden");
   o.onclick = mandatory ? null : (e)=>{ if(e.target === o) closeUpdateSheet(); };
   const later = $("#updateLaterBtn");
   if(later) later.addEventListener("click", closeUpdateSheet);
-  $("#updateSiteBtn").addEventListener("click", openUpdateWebsite);
+  $("#updateNowBtn").addEventListener("click", startUpdateDownload);
 }
+function startUpdateDownload(){
+  if(_updateBusy || !_updateInfo) return;
+  const url = String(_updateInfo.apkUrl || "");
+  if(!/^https:\/\//.test(url)){ toast("رابط التحديث غير صالح."); return; }
+  if(!window.AndroidBridge || !AndroidBridge.downloadUpdate){
+    // خارج التطبيق (متصفح): فتح رابط التحميل مباشرة
+    window.open(url, "_blank");
+    return;
+  }
+  _updateBusy = true;
+  const btn = $("#updateNowBtn"), later = $("#updateLaterBtn");
+  if(btn){ btn.disabled = true; btn.textContent = "جارٍ التنزيل…"; }
+  if(later) later.disabled = true;
+  const wrap = $("#updateProgressWrap"), text = $("#updateProgressText");
+  if(wrap) wrap.classList.remove("hidden");
+  if(text){ text.classList.remove("hidden"); text.textContent = "بدء تنزيل التحديث…"; }
+  try{ AndroidBridge.downloadUpdate(url); }
+  catch(e){ _updateBusy = false; toast("تعذّر بدء تنزيل التحديث."); }
+}
+window.__alshaqqaUpdateEvent = function(state, pct, done, total, msg){
+  const bar = $("#updateProgressBar"), text = $("#updateProgressText");
+  const btn = $("#updateNowBtn"), later = $("#updateLaterBtn");
+  if(state === "progress"){
+    if(bar && pct >= 0) bar.style.width = pct + "%";
+    if(text) text.textContent = pct >= 0
+      ? "جارٍ تنزيل التحديث… " + pct + "%" +
+        (total > 0 ? " (" + fmtMB(done) + " من " + fmtMB(total) + ")" : "")
+      : "جارٍ تنزيل التحديث… " + fmtMB(done);
+    return;
+  }
+  if(state === "downloaded"){
+    if(bar) bar.style.width = "100%";
+    if(text) text.textContent = "اكتمل التنزيل، جارٍ فتح المثبّت…";
+    return;
+  }
+  if(state === "permission"){
+    _updateBusy = false;
+    if(text) text.textContent =
+      "اكتمل التنزيل. فعّل «السماح بالتثبيت من هذا التطبيق» في إعدادات الهاتف التي فُتحت لك، ثم عد إلى التطبيق وسيكمل التثبيت تلقائيًا.";
+    if(btn){ btn.disabled = false; btn.textContent = "فتح إعدادات التثبيت"; }
+    if(later) later.disabled = false;
+    return;
+  }
+  if(state === "installing"){
+    if(text) text.textContent = "جارٍ فتح مثبّت أندرويد، أكمل التثبيت من هناك.";
+    if(btn){ btn.disabled = false; btn.textContent = "تحديث الآن"; }
+    if(later) later.disabled = false;
+    _updateBusy = false;
+    return;
+  }
+  if(state === "error"){
+    _updateBusy = false;
+    if(btn){ btn.disabled = false; btn.textContent = "إعادة المحاولة"; }
+    if(later) later.disabled = false;
+    if(text) text.textContent = msg || "تعذّر تنزيل التحديث.";
+    toast(msg || "تعذّر تنزيل التحديث.");
+  }
+};
 async function checkForUpdate(manual){
   const status = $("#updateStatus");
   if(!manual){
@@ -4543,7 +4617,7 @@ async function checkForUpdate(manual){
     if(!r.ok) throw new Error("http " + r.status);
     const data = await r.json();
     info = data && data[UPDATE_KEY];
-    if(!info || !(Number(info.versionCode) > 0))
+    if(!info || !(Number(info.versionCode) > 0) || !info.apkUrl)
       throw new Error("bad update file");
   }catch(e){
     // فشل الفحص أو غياب الملف: صمت عند الفتح، وتنبيه عند الطلب
@@ -4570,6 +4644,8 @@ async function checkForUpdate(manual){
 const _updateCheckBtn = $("#updateCheckBtn");
 if(_updateCheckBtn)
   _updateCheckBtn.addEventListener("click", ()=>checkForUpdate(true));
+// فحص تلقائي عند فتح التطبيق، مرة يوميًا كحد أقصى،
+// بعد شاشة البداية بقليل حتى لا يزاحمها.
 /* نسخة الويب: لا فحص تحديث تلقائي عند الفتح */
 
 /* ===== v34: أبناء ولي الأمر وجدول الامتحانات الشبكي =====
@@ -5822,7 +5898,7 @@ body.web-dl-open{padding-top:62px}
 <div id="webDlBar" role="banner">
  <img src="data:image/jpeg;base64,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" alt="مدرستي">
  <p>نزّل تطبيق مدرستي على هاتفك ليصلك الجديد حتى والتطبيق مغلق. أو تابع الاستعمال من المتصفح مباشرة.</p>
- <a href="https://github.com/alshaqqa-school/alshaqqa-school.github.io/releases/download/app-v4/Alshaqqa-App.apk">تنزيل التطبيق</a>
+ <a href="https://github.com/alshaqqa-school/alshaqqa-school.github.io/releases/download/app-v5/Alshaqqa-App.apk">تنزيل التطبيق</a>
  <button type="button" id="webDlClose" aria-label="إغلاق">✕</button>
 </div>
 <script>

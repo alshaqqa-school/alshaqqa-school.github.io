@@ -1,16 +1,16 @@
 {
   "app": {
-    "apkUrl": "https://github.com/alshaqqa-school/alshaqqa-school.github.io/releases/download/app-v3/Alshaqqa-App.apk",
+    "apkUrl": "https://github.com/alshaqqa-school/alshaqqa-school.github.io/releases/download/app-v4/Alshaqqa-App.apk",
     "minSupportedVersionCode": 40,
-    "notes": "تحديث تطبيق مدرستي: اختيار جمهور مستقل لكل محتوى منشور، وصفوف خروج الطلبة تظهر لأولياء الأمور، وشاشة تشغيل الإشعارات خطوة خطوة بعد تسجيل الدخول.",
-    "versionCode": 44,
+    "notes": "تحديث تطبيق مدرستي: جمهور مستقل لكل محتوى، وصفوف خروج الطلبة تظهر لأولياء الأمور، وشاشة تشغيل الإشعارات بعد تسجيل الدخول، ومواد المعلم وصورة في الواجب تُفتح بالضغط، وصفحة دخول عامة، وتخفيف الصلاحيات والتحديث من الموقع، وعين إظهار كلمة المرور، وتحقق من الإيميل، ودخول ببصمة الإصبع، وتبديل بين الحسابات على نفس الهاتف.",
+    "versionCode": 49,
     "versionName": "1.0"
   },
   "school": {
-    "apkUrl": "https://github.com/alshaqqa-school/alshaqqa-school.github.io/releases/download/school-v3/Alshaqqa-School.apk",
+    "apkUrl": "https://github.com/alshaqqa-school/alshaqqa-school.github.io/releases/download/school-v4/Alshaqqa-School.apk",
     "minSupportedVersionCode": 41,
-    "notes": "تحديث تطبيق الإدارة: اختيار جمهور مستقل لكل محتوى منشور، وتبويبات أعلى قسم الإعلانات، واختيار صفوف خروج الطلبة، وشاشة تشغيل الإشعارات خطوة خطوة بعد تسجيل الدخول.",
-    "versionCode": 47,
+    "notes": "تحديث تطبيق الإدارة: جمهور مستقل لكل محتوى منشور، وتبويبات أعلى قسم الإعلانات، واختيار صفوف خروج الطلبة، وشاشة تشغيل الإشعارات بعد تسجيل الدخول، وتخفيف الصلاحيات والتحديث من الموقع، وعين إظهار كلمة المرور.",
+    "versionCode": 49,
     "versionName": "1.0"
   }
 }

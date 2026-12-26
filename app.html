@@ -29,9 +29,9 @@
 --grad:linear-gradient(120deg,#1e40af,#2563eb 55%,#38bdf8)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:15.5px}
+body{margin:0;font-family:system-ui,Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:15.5px}
 .hidden{display:none!important}.muted{color:var(--muted);font-size:13.5px}
-.error{color:var(--danger);min-height:1.3em;font-weight:700;font-size:14px}
+.error{color:var(--danger);min-height:1.3em;font-weight:400;font-size:14px}
 svg{width:22px;height:22px;flex:none}
 .ic{display:inline-flex;align-items:center;justify-content:center}
 .ic svg{width:18px;height:18px}
@@ -51,7 +51,7 @@ padding:10px 16px;display:flex;justify-content:space-between;align-items:center;
 .top-actions{display:flex;align-items:center;gap:8px}
 .icon-btn{position:relative;border:1px solid var(--line);background:#fff;color:var(--p);border-radius:14px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:var(--shadow)}
 .icon-btn svg{width:20px;height:20px}
-.unread{position:absolute;top:-6px;inset-inline-start:-6px;background:var(--danger);color:#fff;border-radius:999px;min-width:20px;height:20px;font-size:11px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;padding:0 5px;border:2px solid #fff}
+.unread{position:absolute;top:-6px;inset-inline-start:-6px;background:var(--danger);color:#fff;border-radius:999px;min-width:20px;height:20px;font-size:11px;font-weight:400;display:inline-flex;align-items:center;justify-content:center;padding:0 5px;border:2px solid #fff}
 
 main{max-width:760px;margin:0 auto;padding:16px 14px 118px}
 .card{background:var(--card);border-radius:var(--r);padding:20px;margin:14px 0;box-shadow:var(--shadow);border:1px solid #eef3f8}
@@ -73,30 +73,30 @@ border:1.5px solid rgba(255,255,255,.45);display:flex;align-items:center;justify
 .login-hero h2{position:relative;margin:0 0 6px;font-size:25px}
 .login-hero p{position:relative;margin:0;opacity:.92;font-size:14px}
 .grade-chips{position:relative;display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:16px}
-.grade-chips span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:4px 13px;border-radius:999px;font-size:12.5px;font-weight:700}
+.grade-chips span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:4px 13px;border-radius:999px;font-size:12.5px;font-weight:400}
 .login-card{position:relative;z-index:2;max-width:480px;margin:-42px auto 0;padding:24px 22px}
 .login-card h2{justify-content:center;font-size:19px}
 .field{margin:13px 0}
-.field label{display:block;font-weight:700;font-size:13.5px;margin-bottom:6px;color:#40506a}
+.field label{display:block;font-weight:400;font-size:13.5px;margin-bottom:6px;color:#40506a}
 .input-wrap{position:relative}
 .input-wrap .ic{position:absolute;top:50%;transform:translateY(-50%);inset-inline-start:14px;color:var(--muted);pointer-events:none}
 .input-wrap input{padding-inline-start:44px}
 input,select,textarea{width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:15px;font:inherit;background:#fbfcfe;color:var(--ink);transition:border-color .15s,box-shadow .15s,background .15s}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--p2);background:#fff;box-shadow:0 0 0 4px var(--soft)}
-label{display:block;margin:12px 0;font-weight:700;font-size:13.5px;color:#40506a}
+label{display:block;margin:12px 0;font-weight:400;font-size:13.5px;color:#40506a}
 label input,label select,label textarea{margin-top:6px;font-weight:400}
 .demo-box{background:var(--soft);border-radius:16px;padding:13px 16px;margin-top:16px;font-size:13.5px;color:var(--ink);text-align:center}
 
 /* ===== أزرار ===== */
-.btn{border:0;border-radius:15px;padding:11px 18px;font:inherit;font-weight:800;cursor:pointer;background:var(--soft);color:var(--p);transition:transform .12s,filter .12s;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn{border:0;border-radius:15px;padding:11px 18px;font:inherit;font-weight:400;cursor:pointer;background:var(--soft);color:var(--p);transition:transform .12s,filter .12s;display:inline-flex;align-items:center;justify-content:center;gap:8px}
 .btn:active{transform:scale(.97)}
 .btn.primary{background:var(--grad);color:#fff;box-shadow:0 10px 22px rgba(15,35,60,.22)}
 .btn.accent{background:var(--ac);color:#fff}.btn.danger{background:linear-gradient(120deg,#be123c,#e11d48);color:#fff;box-shadow:0 10px 22px rgba(225,29,72,.3)}
 .btn.big{width:100%;padding:15px;font-size:16.5px;border-radius:17px}
 .btn.small{padding:7px 14px;font-size:13px;border-radius:999px}
 .btn:disabled{opacity:.55;cursor:not-allowed}
-.link-btn{background:none;border:0;font:inherit;font-weight:800;color:var(--p);cursor:pointer;padding:8px}
-.del-btn{border:0;background:#ffe4e6;color:var(--danger);width:32px;height:32px;border-radius:11px;font-size:18px;font-weight:800;cursor:pointer;flex:none;line-height:1}
+.link-btn{background:none;border:0;font:inherit;font-weight:400;color:var(--p);cursor:pointer;padding:8px}
+.del-btn{border:0;background:#ffe4e6;color:var(--danger);width:32px;height:32px;border-radius:11px;font-size:18px;font-weight:400;cursor:pointer;flex:none;line-height:1}
 
 /* ===== ترويسة الرئيسية ===== */
 .hero{position:relative;overflow:hidden;background:var(--grad);color:#fff;border-radius:28px;padding:24px 22px;margin:4px 0 16px;box-shadow:0 16px 36px rgba(15,35,60,.24)}
@@ -104,7 +104,7 @@ label input,label select,label textarea{margin-top:6px;font-weight:400}
 .hero::after{content:"";position:absolute;width:130px;height:130px;border-radius:50%;border:22px solid rgba(255,255,255,.09);bottom:-80px;inset-inline-start:-30px}
 .hero-row{position:relative;display:flex;align-items:center;gap:14px}
 .avatar{width:60px;height:60px;border-radius:20px;background:rgba(255,255,255,.18);border:1.5px solid rgba(255,255,255,.45);
-display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:800;flex:none}
+display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:400;flex:none}
 .hero h2{margin:0;font-size:21px;line-height:1.35}
 .hero p{margin:2px 0 0;opacity:.92;font-size:13.5px}
 .hero .school-line{position:relative;margin-top:16px;padding-top:13px;border-top:1px solid rgba(255,255,255,.25);font-size:12.5px;opacity:.9;display:flex;gap:7px;align-items:center}
@@ -115,8 +115,8 @@ display:flex;align-items:center;justify-content:center;font-size:27px;font-weigh
 .stat-card{background:var(--card);border-radius:20px;padding:16px 8px 13px;text-align:center;box-shadow:var(--shadow);border:1px solid #eef3f8}
 .stat-ic{width:42px;height:42px;margin:0 auto 7px;border-radius:14px;background:var(--soft);color:var(--p);display:flex;align-items:center;justify-content:center}
 .stat-ic svg{width:20px;height:20px}
-.stat{font-size:26px;font-weight:800;color:var(--ink);line-height:1.15}
-.stat-label{color:var(--muted);font-weight:700;font-size:12px}
+.stat{font-size:26px;font-weight:400;color:var(--ink);line-height:1.15}
+.stat-label{color:var(--muted);font-weight:400;font-size:12px}
 
 /* ===== عناصر القوائم ===== */
 .item{display:flex;gap:13px;align-items:flex-start;border:1px solid #eef3f8;border-radius:18px;padding:14px 15px;margin:10px 0;background:#fcfdff}
@@ -125,25 +125,25 @@ display:flex;align-items:center;justify-content:center;font-size:27px;font-weigh
 .item p{margin:2px 0;font-size:14px}
 .item.unread-item{border-color:var(--ac);background:#fffdf4;box-shadow:inset 4px 0 0 var(--ac)}
 .item.urgent-item{border-color:#fecdd3;background:#fff7f8}
-.tag{display:inline-block;background:var(--soft);color:var(--p);border-radius:999px;padding:1px 11px;font-size:11.5px;font-weight:800;vertical-align:middle}
+.tag{display:inline-block;background:var(--soft);color:var(--p);border-radius:999px;padding:1px 11px;font-size:11.5px;font-weight:400;vertical-align:middle}
 .tag.urgent{background:#ffe4e6;color:var(--danger)}.tag.gold{background:#fef3c7;color:#92400e}
 .empty{text-align:center;color:var(--muted);padding:30px 14px}
 .empty-ic{width:66px;height:66px;margin:0 auto 10px;border-radius:22px;background:var(--soft);color:var(--p);display:flex;align-items:center;justify-content:center}
 .empty-ic svg{width:30px;height:30px}
-.empty p{margin:0;font-weight:600;font-size:14px}
+.empty p{margin:0;font-weight:400;font-size:14px}
 
 /* ===== جدول الحصص كبطاقات ===== */
 .day-head{display:flex;align-items:center;gap:9px;margin:18px 2px 9px}
-.day-name{font-weight:800;font-size:15px;color:var(--p)}
+.day-name{font-weight:400;font-size:15px;color:var(--p)}
 .day-head::after{content:"";flex:1;height:1.5px;background:var(--line);border-radius:2px}
 .lesson{display:flex;align-items:center;gap:13px;background:#fff;border:1px solid #eef3f8;border-radius:18px;
 padding:12px 14px;margin:9px 0;box-shadow:0 4px 14px rgba(15,35,60,.05);position:relative;overflow:hidden}
 .lesson::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:5px;background:var(--sc,var(--p))}
-.lesson-num{width:40px;height:40px;border-radius:14px;background:var(--sc,var(--p));color:#fff;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center;flex:none}
+.lesson-num{width:40px;height:40px;border-radius:14px;background:var(--sc,var(--p));color:#fff;font-weight:400;font-size:16px;display:flex;align-items:center;justify-content:center;flex:none}
 .lesson-tx{flex:1;min-width:0;display:flex;flex-direction:column}
 .lesson-tx b{font-size:15.5px;line-height:1.4}
 .lesson-tx small{color:var(--muted);font-size:12.5px}
-.lesson-time{display:flex;align-items:center;gap:5px;color:var(--muted);font-size:12.5px;font-weight:700;white-space:nowrap}
+.lesson-time{display:flex;align-items:center;gap:5px;color:var(--muted);font-size:12.5px;font-weight:400;white-space:nowrap}
 .lesson-time svg{width:15px;height:15px}
 
 /* ===== شريط خروج الطلبة ===== */
@@ -182,18 +182,18 @@ border-radius:24px;padding:18px 20px;margin:0 0 16px;box-shadow:0 16px 34px rgba
 .tabs{position:fixed;bottom:12px;inset-inline:12px;z-index:40;max-width:640px;margin:0 auto;
 background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:26px;
 box-shadow:0 18px 40px rgba(15,35,60,.18);display:flex;padding:8px 6px}
-.tabs button{position:relative;flex:1;border:0;background:transparent;font:inherit;font-weight:800;font-size:10.5px;color:var(--muted);
+.tabs button{position:relative;flex:1;border:0;background:transparent;font:inherit;font-weight:400;font-size:10.5px;color:var(--muted);
 cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 2px 5px;border-radius:18px;transition:color .15s,background .15s}
 .tabs button svg{width:22px;height:22px}
 .tabs button.active{color:var(--p);background:var(--soft)}
 .nav-badge{position:absolute;top:2px;inset-inline-start:calc(50% - 24px);background:var(--danger);color:#fff;border-radius:999px;
-min-width:18px;height:18px;font-size:10px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;padding:0 4px;border:2px solid #fff}
+min-width:18px;height:18px;font-size:10px;font-weight:400;display:inline-flex;align-items:center;justify-content:center;padding:0 4px;border:2px solid #fff}
 
 .tab-anim{animation:tabIn .28s ease both}
 @keyframes tabIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .row{display:flex;gap:10px;align-items:center}.row.wrap{flex-wrap:wrap}.row.between{justify-content:space-between}
 footer{text-align:center;color:var(--muted);padding:8px 14px 4px;font-size:13px}
-.toast{position:fixed;bottom:104px;inset-inline:16px;max-width:520px;margin:auto;background:var(--ink);color:#fff;border-radius:17px;padding:14px 18px;text-align:center;z-index:60;box-shadow:0 14px 34px rgba(0,0,0,.3);font-weight:700}
+.toast{position:fixed;bottom:104px;inset-inline:16px;max-width:520px;margin:auto;background:var(--ink);color:#fff;border-radius:17px;padding:14px 18px;text-align:center;z-index:60;box-shadow:0 14px 34px rgba(0,0,0,.3);font-weight:400}
 .about-logo{width:76px;height:76px;margin:4px auto 12px;border-radius:24px;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px rgba(15,35,60,.22)}
 .about-logo svg{width:38px;height:38px}
 @media(max-width:420px){.brand p{display:none}.hero h2{font-size:18.5px}.login-hero h2{font-size:22px}.msg{max-width:88%}.tabs button{font-size:9.5px}}
@@ -234,7 +234,7 @@ html[data-theme="dark"] .unread,html[data-theme="dark"] .nav-badge{border-color:
 html[data-theme="dark"] .toast{background:#1b2c4d;color:#e8eefb;border:1px solid #22334f}
 html[data-theme="dark"] .login-card,html[data-theme="dark"] .demo-box{color:#e8eefb}
 .theme-seg{display:flex;gap:6px;background:var(--soft);border-radius:16px;padding:5px;margin-top:12px}
-.theme-seg button{flex:1;border:0;background:transparent;font:inherit;font-weight:800;font-size:13.5px;
+.theme-seg button{flex:1;border:0;background:transparent;font:inherit;font-weight:400;font-size:13.5px;
 color:var(--muted);cursor:pointer;padding:9px 4px;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:6px;transition:background .18s,color .18s}
 .theme-seg button svg{width:17px;height:17px}
 .theme-seg button.active{background:var(--card);color:var(--p);box-shadow:0 3px 10px rgba(15,35,60,.14)}
@@ -243,19 +243,19 @@ color:var(--muted);cursor:pointer;padding:9px 4px;border-radius:12px;display:fle
 .aud-grid label{margin:0}
 .aud-grid input{position:absolute;opacity:0;pointer-events:none}
 .aud-grid span{display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 4px;border:1.5px solid var(--line);
-border-radius:15px;background:var(--field,#fbfcfe);font-weight:800;font-size:13.5px;cursor:pointer;color:var(--muted);transition:.15s}
+border-radius:15px;background:var(--field,#fbfcfe);font-weight:400;font-size:13.5px;cursor:pointer;color:var(--muted);transition:.15s}
 .aud-grid input:checked+span{background:var(--soft);border-color:var(--p2);color:var(--p)}
-.check-row{display:flex;align-items:center;gap:10px;font-weight:700;margin:12px 0;cursor:pointer}
+.check-row{display:flex;align-items:center;gap:10px;font-weight:400;margin:12px 0;cursor:pointer}
 .check-row input{width:20px;height:20px;accent-color:var(--danger)}
-.avatar-sm{width:46px;height:46px;border-radius:16px;background:var(--grad);color:#fff;font-weight:800;font-size:19px;
+.avatar-sm{width:46px;height:46px;border-radius:16px;background:var(--grad);color:#fff;font-weight:400;font-size:19px;
 display:flex;align-items:center;justify-content:center;flex:none}
 .filter-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-.filter-row button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:800;
+.filter-row button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:400;
 font-size:13px;border-radius:999px;padding:8px 16px;cursor:pointer}
 .filter-row button.active{background:var(--soft);border-color:var(--p2);color:var(--p)}
 .tabs button{font-size:10px}
 .grade-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 12px}
-.grade-tabs button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:800;font-size:13px;border-radius:15px;padding:12px 4px;cursor:pointer;transition:.15s}
+.grade-tabs button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:400;font-size:13px;border-radius:15px;padding:12px 4px;cursor:pointer;transition:.15s}
 .grade-tabs button.active{background:var(--soft);border-color:var(--p2);color:var(--p)}
 
 /* ===== v11: نوافذ منبثقة بنسق التطبيق ===== */
@@ -279,7 +279,7 @@ border-top:6px solid var(--p2)}
 .wheel{box-shadow:inset 0 18px 18px -14px rgba(0,0,0,.25),inset 0 -18px 18px -14px rgba(0,0,0,.25)}
 .toast{border:1.5px solid var(--p2)}
 .break-row{display:flex;align-items:center;gap:10px;margin:8px 0;padding:10px 14px;border-radius:16px;
-background:#fff7e6;color:#b45309;font-weight:800;font-size:13.5px;border:1.5px dashed #f59e0b}
+background:#fff7e6;color:#b45309;font-weight:400;font-size:13.5px;border:1.5px dashed #f59e0b}
 html[data-theme="dark"] .break-row{background:#2e2410;color:#fbbf24;border-color:#92600a}
 .break-row .ic{color:#d97706}
 
@@ -302,7 +302,7 @@ padding:2px;border-radius:8px;display:inline-flex;align-items:center;transition:
 .notif-img{width:100%;max-height:320px;object-fit:cover;border-radius:16px;margin:8px 0 4px;display:block}
 .ann-preview{width:100%;max-height:240px;object-fit:cover;border-radius:16px;display:block;margin:6px 0}
 .result-card{border-inline-start:5px solid var(--p2)}
-.result-status{display:inline-block;font-weight:900;border-radius:999px;padding:4px 14px;font-size:13px}
+.result-status{display:inline-block;font-weight:700;border-radius:999px;padding:4px 14px;font-size:13px}
 .result-status.pass{background:color-mix(in srgb,#059669 16%,var(--card));color:#059669}
 .result-status.second{background:color-mix(in srgb,#d97706 18%,var(--card));color:#d97706}
 .quick-box{border:1.5px solid var(--ac);background:color-mix(in srgb,var(--ac) 10%,var(--card));
@@ -315,7 +315,7 @@ select.app-select-hidden{position:absolute!important;opacity:0!important;
   pointer-events:none!important;width:1px!important;height:1px!important}
 .app-select-btn{width:100%;display:flex;align-items:center;justify-content:space-between;
   gap:10px;background:var(--card);color:var(--tx);border:1.5px solid var(--line);
-  border-radius:14px;padding:12px 14px;font:inherit;font-weight:700;cursor:pointer;
+  border-radius:14px;padding:12px 14px;font:inherit;font-weight:400;cursor:pointer;
   text-align:start;transition:border-color .2s,box-shadow .2s}
 .app-select-btn:focus-visible{outline:none;border-color:var(--p2);
   box-shadow:0 0 0 3px color-mix(in srgb,var(--p2) 25%,transparent)}
@@ -328,16 +328,16 @@ select.app-select-hidden{position:absolute!important;opacity:0!important;
   box-shadow:0 -12px 40px rgba(8,15,30,.35);animation:asUp .25s ease}
 @keyframes asUp{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
 .app-select-sheet .as-head{background:var(--grad);color:#fff;border-radius:16px;
-  padding:13px 16px;font-weight:900;margin:6px 0 10px}
+  padding:13px 16px;font-weight:700;margin:6px 0 10px}
 .app-select-opt{width:100%;display:flex;align-items:center;justify-content:space-between;
   gap:10px;background:transparent;color:var(--tx);border:0;border-bottom:1px solid var(--line);
-  padding:14px 8px;font:inherit;font-weight:700;cursor:pointer;text-align:start;border-radius:10px}
+  padding:14px 8px;font:inherit;font-weight:400;cursor:pointer;text-align:start;border-radius:10px}
 .app-select-opt:last-child{border-bottom:0}
 .app-select-opt.sel{color:var(--p2);background:color-mix(in srgb,var(--p2) 10%,var(--card))}
 .app-select-opt .as-check{flex:none;width:20px;height:20px;color:var(--p2)}
 .stat-card.clickable{position:relative}
 .stat-card.clickable::after{content:"‹";position:absolute;top:8px;inset-inline-end:12px;
-  font-size:20px;font-weight:900;color:var(--p2);opacity:.85}
+  font-size:20px;font-weight:700;color:var(--p2);opacity:.85}
 .stat-card.clickable:hover{box-shadow:0 10px 26px rgba(15,35,60,.18)}
 .file-btn{width:100%;display:flex;align-items:center;justify-content:center;gap:8px}
 
@@ -369,7 +369,7 @@ html[data-theme="dark"][data-role="parent"]{--bg:#07150f;--card:#0e241a;--ink:#e
 html[data-theme="dark"][data-role="teacher"]{--bg:#120a24;--card:#1d1238;--ink:#efe9fd;--soft:#2b1d52;--p:#c4b5fd;--p2:#d8b4fe;--line:#3a2a66;--muted:#b3a6d6}
 .role-pick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:6px 0 4px}
 .role-pick button{border:2px solid var(--line);background:var(--card);color:var(--ink);
-  border-radius:18px;padding:14px 6px;font:inherit;font-weight:800;cursor:pointer;
+  border-radius:18px;padding:14px 6px;font:inherit;font-weight:400;cursor:pointer;
   display:flex;flex-direction:column;align-items:center;gap:7px;transition:.15s}
 .role-pick button svg{width:28px;height:28px;color:var(--p)}
 .role-pick button.active{border-color:var(--p);background:var(--soft);color:var(--ink);
@@ -397,9 +397,9 @@ html[data-theme="dark"] #splash{background:linear-gradient(150deg,#06224f 0%,#06
   60%{opacity:1;transform:scale(1) translateY(-2px)}
   100%{opacity:1;transform:scale(1) translateY(0)}}
 @keyframes splashShine{to{transform:translateX(-70%) rotate(4deg)}}
-.splash-title{color:#fff;font-size:26px;font-weight:900;margin:0;
+.splash-title{color:#fff;font-size:26px;font-weight:700;margin:0;
   animation:splashText .8s ease .35s both;text-shadow:0 2px 14px rgba(0,0,0,.3)}
-.splash-sub{color:#e0f2fe;font-size:15px;font-weight:700;margin:0;
+.splash-sub{color:#e0f2fe;font-size:15px;font-weight:400;margin:0;
   animation:splashText .8s ease .55s both}
 @keyframes splashText{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .splash-dots{display:flex;gap:7px;animation:splashText .8s ease .7s both}
@@ -418,42 +418,42 @@ border-radius:16px;background:var(--card);margin:4px 0 2px;scrollbar-width:thin}
 table.tt{border-collapse:separate;border-spacing:0;width:100%;min-width:720px;direction:rtl}
 table.tt th,table.tt td{border-bottom:1px solid var(--line);border-inline-start:1px solid var(--line);
 padding:0;vertical-align:stretch;text-align:center}
-table.tt thead th{background:var(--grad);color:#fff;font-size:13px;font-weight:800;padding:10px 4px;
+table.tt thead th{background:var(--grad);color:#fff;font-size:13px;font-weight:400;padding:10px 4px;
 border-bottom:0;white-space:nowrap}
 table.tt th.tt-day,table.tt td.tt-day{position:sticky;inset-inline-start:0;z-index:2;background:var(--soft);
-color:var(--p);font-weight:800;font-size:13.5px;padding:8px 6px;min-width:74px;width:74px;
+color:var(--p);font-weight:400;font-size:13.5px;padding:8px 6px;min-width:74px;width:74px;
 border-inline-start:0;box-shadow:-6px 0 8px -6px rgba(15,35,60,.25)}
 table.tt tbody tr:last-child td,table.tt tbody tr:last-child th{border-bottom:0}
 table.tt tr.tt-today td{background:color-mix(in srgb,var(--p) 7%,transparent)}
 table.tt tr.tt-today th.tt-day{background:var(--p);color:#fff}
-.tt-today-tag{display:block;font-size:10.5px;font-weight:800;opacity:.92;margin-top:2px}
+.tt-today-tag{display:block;font-size:10.5px;font-weight:400;opacity:.92;margin-top:2px}
 .tt-cell{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
 width:100%;min-height:74px;padding:7px 4px;border:0;background:transparent;font:inherit;cursor:pointer;
 color:var(--ink);position:relative;box-sizing:border-box}
 .tt-cell b{font-size:13.5px;line-height:1.35;color:var(--sc,var(--p))}
 .tt-cell small{font-size:11.5px;color:var(--muted);line-height:1.35}
-.tt-cell .tt-time{font-size:11px;font-weight:700;color:var(--muted);white-space:nowrap}
+.tt-cell .tt-time{font-size:11px;font-weight:400;color:var(--muted);white-space:nowrap}
 .tt-full{background:color-mix(in srgb,var(--sc,#888) 10%,transparent)}
 .tt-full::before{content:"";position:absolute;top:0;inset-inline:0;height:4px;background:var(--sc,var(--p))}
 .tt-ro{cursor:default}
 .tt-other{opacity:.72}
 .tt-mine{box-shadow:inset 0 0 0 1.5px var(--p)}
-.tt-empty{color:var(--muted);font-size:19px;font-weight:300;opacity:.55}
+.tt-empty{color:var(--muted);font-size:19px;font-weight:400;opacity:.55}
 .tt-empty:hover,.tt-empty:active{opacity:1;background:var(--soft)}
 .tt-empty-ro{color:var(--muted);opacity:.45;cursor:default;font-size:15px}
 .tt-del{position:absolute;top:2px;inset-inline-end:2px;width:22px;height:22px;border:0;border-radius:8px;
-background:#ffe4e6;color:var(--danger);font-size:14px;font-weight:800;cursor:pointer;line-height:1;z-index:1}
+background:#ffe4e6;color:var(--danger);font-size:14px;font-weight:400;cursor:pointer;line-height:1;z-index:1}
 html[data-theme="dark"] .tt-del{background:#3a1620;color:#fb8fa5}
 .tt-hint{color:var(--muted);font-size:12.5px;margin:8px 2px 0}
-.tt-grade{font-weight:800;color:var(--p);margin:2px 2px 10px}
-table.tt th.tt-break,table.tt td.tt-break{background:#fff7e6;color:#b45309;font-weight:800;
+.tt-grade{font-weight:400;color:var(--p);margin:2px 2px 10px}
+table.tt th.tt-break,table.tt td.tt-break{background:#fff7e6;color:#b45309;font-weight:400;
 font-size:12.5px;width:46px;min-width:46px;padding:8px 2px}
 html[data-theme="dark"] table.tt th.tt-break,html[data-theme="dark"] table.tt td.tt-break{background:#2e2410;color:#fbbf24}
 .tt-break span{writing-mode:vertical-rl;letter-spacing:1px}
 .danger-zone{border:1.5px solid #fecdd3;background:#fff1f2;border-radius:18px;padding:16px;margin-top:16px;text-align:right}
 html[data-theme="dark"] .danger-zone{border-color:#5b2130;background:#2a1219}
 .danger-zone h3{color:var(--danger);margin-top:0}
-.app-sheet-body label{display:block;margin:0 0 12px;font-weight:700}
+.app-sheet-body label{display:block;margin:0 0 12px;font-weight:400}
 
 /* ===== v26: إشعارات خلفية وربط وواجبات ===== */
 .switch-row{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:12px 0}
@@ -464,11 +464,11 @@ html[data-theme="dark"] .danger-zone{border-color:#5b2130;background:#2a1219}
 .switch input:checked + i{background:var(--p)}
 .switch input:checked + i::before{transform:translateX(-23px)}
 html[dir="rtl"] .switch input:checked + i::before{transform:translateX(-23px)}
-.link-code{font-size:34px;font-weight:900;letter-spacing:4px;text-align:center;color:var(--p);
+.link-code{font-size:34px;font-weight:700;letter-spacing:4px;text-align:center;color:var(--p);
 background:var(--soft);border:2px dashed var(--p);border-radius:18px;padding:14px 8px;margin:12px 0}
 .link-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
 .link-actions .btn{flex:1}
-.hw-badge{display:inline-block;border-radius:999px;padding:1px 10px;font-size:11px;font-weight:800;vertical-align:middle}
+.hw-badge{display:inline-block;border-radius:999px;padding:1px 10px;font-size:11px;font-weight:400;vertical-align:middle}
 .hw-badge.new{background:#dcfce7;color:#15803d}
 .hw-badge.soon{background:#fef3c7;color:#b45309}
 .hw-badge.past{background:#ffe4e6;color:var(--danger)}
@@ -478,9 +478,9 @@ html[data-theme="dark"] .hw-badge.past{background:#3a1620;color:#fb8fa5}
 .hw-actions{display:flex;flex-direction:column;gap:7px;flex:none}
 .hw-cal-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:6px 0 12px}
 .hw-cal-week,.hw-cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}
-.hw-cal-week span{font-size:11.5px;font-weight:800;color:var(--muted);padding:4px 0}
+.hw-cal-week span{font-size:11.5px;font-weight:400;color:var(--muted);padding:4px 0}
 .hw-cal-day{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;
-padding:10px 0;font:inherit;font-weight:700;cursor:pointer}
+padding:10px 0;font:inherit;font-weight:400;cursor:pointer}
 .hw-cal-day.today{border-color:var(--p);color:var(--p)}
 .hw-cal-day.sel{background:var(--grad);color:#fff;border-color:transparent}
 
@@ -491,9 +491,9 @@ padding:10px 0;font:inherit;font-weight:700;cursor:pointer}
 
 /* ===== v34: أبناء ولي الأمر وجدول الامتحانات الشبكي ===== */
 .child-switch{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-.child-switch button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:800;font-size:13px;border-radius:999px;padding:9px 15px;cursor:pointer}
+.child-switch button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:400;font-size:13px;border-radius:999px;padding:9px 15px;cursor:pointer}
 .child-switch button.active{background:var(--soft);border-color:var(--p2);color:var(--p)}
-.child-switch .cs-label{align-self:center;font-weight:800;color:var(--p);font-size:13.5px}
+.child-switch .cs-label{align-self:center;font-weight:400;color:var(--p);font-size:13.5px}
 .signup-child-row{border:1.5px solid var(--line);border-radius:18px;padding:12px 14px;margin:10px 0;background:var(--card)}
 .signup-child-row h4{margin:0 0 4px;font-size:14.5px;color:var(--p)}
 .children-list{display:flex;flex-direction:column;gap:9px;margin:10px 0}
@@ -508,7 +508,7 @@ table.tt th.tt-date{min-width:118px;width:118px}
 /* ===== v35: قوائم المواد وفروعها وصفوف المعلم ===== */
 .subject-pick-input{cursor:pointer}
 .grade-pick{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
-.grade-pick button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:800;font-size:13.5px;border-radius:999px;padding:10px 16px;cursor:pointer}
+.grade-pick button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:400;font-size:13.5px;border-radius:999px;padding:10px 16px;cursor:pointer}
 .grade-pick button.active{background:var(--soft);border-color:var(--p2);color:var(--p)}
 .subject-overlay{position:fixed;inset:0;background:rgba(8,18,32,.55);backdrop-filter:blur(3px);z-index:90;display:flex;align-items:flex-end;justify-content:center;padding:14px}
 .subject-overlay.hidden{display:none!important}
@@ -517,10 +517,10 @@ table.tt th.tt-date{min-width:118px;width:118px}
 .subject-sheet-head h3{margin:0;font-size:18px}
 .subject-sheet-head p{margin:4px 0 0;opacity:.88;font-size:13px}
 .subject-sheet-body{padding:12px 16px;overflow-y:auto}
-.subject-group{font-weight:900;color:var(--p);margin:14px 4px 8px;font-size:14px}
+.subject-group{font-weight:700;color:var(--p);margin:14px 4px 8px;font-size:14px}
 .subject-group:first-child{margin-top:2px}
-.subject-opt{display:flex;align-items:center;gap:10px;width:100%;text-align:right;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;font-size:14.5px;border-radius:15px;padding:12px 14px;margin:7px 0;cursor:pointer}
-.subject-opt.branch{margin-inline-start:22px;width:calc(100% - 22px);font-weight:600}
+.subject-opt{display:flex;align-items:center;gap:10px;width:100%;text-align:right;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:400;font-size:14.5px;border-radius:15px;padding:12px 14px;margin:7px 0;cursor:pointer}
+.subject-opt.branch{margin-inline-start:22px;width:calc(100% - 22px);font-weight:400}
 .subject-opt .box{width:22px;height:22px;border-radius:7px;border:2px solid var(--line);flex:none;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:14px;line-height:1}
 .subject-opt.sel{border-color:var(--p2);background:var(--soft);color:var(--p)}
 .subject-opt.sel .box{background:var(--p2);border-color:var(--p2)}
@@ -543,18 +543,19 @@ input[data-picker]{cursor:pointer}
 .picker-actions .btn{flex:1}
 .wheels{display:flex;gap:6px;justify-content:center;direction:ltr;align-items:flex-start}
 .wheel-wrap{text-align:center}
-.wheel-wrap small{display:block;font-weight:800;color:var(--muted);margin-bottom:6px;font-size:12.5px}
+.wheel-wrap small{display:block;font-weight:400;color:var(--muted);margin-bottom:6px;font-size:12.5px}
 .wheel{height:176px;width:72px;overflow-y:auto;scroll-snap-type:y mandatory;border:1.5px solid var(--line);border-radius:16px;background:var(--card);scrollbar-width:none;-webkit-overflow-scrolling:touch;box-shadow:inset 0 18px 18px -14px rgba(0,0,0,.25),inset 0 -18px 18px -14px rgba(0,0,0,.25)}
 .wheel::-webkit-scrollbar{display:none}
-.wheel div{height:44px;display:flex;align-items:center;justify-content:center;scroll-snap-align:center;font-size:17px;font-weight:700;color:var(--muted)}
-.wheel div.on{color:var(--p);font-size:20px;font-weight:900;background:var(--soft);border-radius:12px;margin:0 4px}
+.wheel div{height:44px;display:flex;align-items:center;justify-content:center;scroll-snap-align:center;font-size:17px;font-weight:400;color:var(--muted)}
+.wheel div.on{color:var(--p);font-size:20px;font-weight:700;background:var(--soft);border-radius:12px;margin:0 4px}
 .wheel-ampm{width:92px}
 .wheel-ampm div{font-size:15px}
 .wheel-ampm div.on{font-size:17px}
-.wheel-colon{align-self:center;font-size:24px;font-weight:800;color:var(--muted);padding-top:22px}
-.wheel-row-label{text-align:center;font-weight:900;color:var(--p);margin:10px 0 4px}
+.wheel-colon{align-self:center;font-size:24px;font-weight:400;color:var(--muted);padding-top:22px}
+.wheel-row-label{text-align:center;font-weight:700;color:var(--p);margin:10px 0 4px}
 
-</style>
+h1{font-weight:700}h2,h3,h4{font-weight:400}b,strong{font-weight:400}</style>
+<style>*,*::before,*::after,body,button,input,select,textarea,option{font-family:system-ui,Tahoma,Arial,sans-serif}body{font-weight:300}</style>
 </head>
 <body>
 <div id="splash" role="status" aria-label="جارٍ تشغيل تطبيق مدرستي">
@@ -710,6 +711,7 @@ input[data-picker]{cursor:pointer}
         <button class="btn big" id="bgBatteryBtn" type="button" style="margin-top:10px">طلب استثناء توفير البطارية</button>
         <button class="btn big" id="bgBatterySettingsBtn" type="button" style="margin-top:10px">فتح إعدادات البطارية في الهاتف</button>
         <button class="btn big hidden" id="bgExactBtn" type="button" style="margin-top:10px">تفعيل المنبّه الدقيق في الهاتف</button>
+        <button class="btn big" id="bgGuideBtn" type="button" style="margin-top:10px">شرح تشغيل الإشعارات خطوة خطوة</button>
         <button class="btn big" id="bgTestBtn" type="button" style="margin-top:10px">اختبار الإشعار</button>
         <button class="btn big hidden" id="bgSettingsBtn" type="button" style="margin-top:10px">فتح إعدادات الإشعارات في الهاتف</button>
       </div>
@@ -825,6 +827,27 @@ function exitExpiresAt(exit){
 function exitIsExpired(exit){
   const e = exitExpiresAt(exit);
   return e !== null && Date.now() >= e;
+}
+/* صفوف إعلان خروج الطلبة: تُحفظ grades في meta/exit
+   وفي إشعار الخروج، ولا يظهر الإعلان ولا يصل إشعاره
+   إلا لأولياء أمور أبناء الصفوف الخارجة (ولي الأمر
+   متعدد الأبناء بصفوف أبنائه كلهم). الإعلان القديم
+   دون صفوف يظهر لجميع أولياء الأمور كما كان. */
+function exitGrades(exit){
+  return exit && Array.isArray(exit.grades)
+    ? exit.grades.filter(g => GRADES.includes(g)) : [];
+}
+function exitGradesLabel(exit){
+  const gs = exitGrades(exit);
+  return gs.length ? gs.map(gradeLabel).join(" و") : "";
+}
+function exitForMe(exit){
+  if(!exit) return false;
+  if(ROLE === "school" || (me && me.role === "admin")) return true;
+  if(!me || me.role !== "parent") return false;
+  const gs = exitGrades(exit);
+  if(!gs.length) return true;
+  return parentGrades(me).some(g => gs.includes(g));
 }
 function notifIsExpired(n){
   return !!(n && n.expiresAt && Date.now() >= Date.parse(n.expiresAt));
@@ -947,6 +970,15 @@ async function fsQueryContains(coll, field, value){
     limit:300}});
   return (Array.isArray(j) ? j : []).filter(x=>x.document).map(x=>decDoc(x.document));
 }
+async function fsQueryAnd(coll, filters){
+  const j = await fsCall("POST", ":runQuery", {structuredQuery:{
+    from:[{collectionId:coll}],
+    where:{compositeFilter:{op:"AND", filters:filters.map(f =>
+      ({fieldFilter:{field:{fieldPath:f[0]}, op:f[1],
+                     value:encVal(f[2])}}))}},
+    limit:300}});
+  return (Array.isArray(j) ? j : []).filter(x=>x.document).map(x=>decDoc(x.document));
+}
 const fsCreate = (coll, id, data) =>
   fsCall("POST", "/" + coll + "?documentId=" + encodeURIComponent(id), {fields:encFields(data)});
 async function fsPatch(path, data){
@@ -982,33 +1014,139 @@ const myGrade = () => {
 };
 const isAdmin = () => me && me.role==="admin";
 
-function notifForMe(n){
-  if(!me) return false;
-  if(n.target === "private:" + me.uid) return true;
-  if(Array.isArray(n.audience) && n.audience.length){
-    if(!n.audience.includes(me.role)) return false;
-    if(me.role !== "teacher"){
-      const gs = me.role === "parent" ? parentGrades(me) : [myGrade()];
-      if(Array.isArray(n.grades) && n.grades.length && n.grades.length < 3 && !n.grades.some(g => gs.includes(g))) return false;
-      if(!Array.isArray(n.grades) && n.grade && !gs.includes(n.grade)) return false;
-    }
-    return true;
+/* ===== جمهور العنصر المنشور v41 =====
+   كل عنصر منشور يحمل audienceRoles مصفوفة من
+   student/parent/teacher وaudienceGrades مصفوفة صفوف،
+   والفارغة تعني جميع الصفوف. لا يرى العنصر ولا يصله
+   إشعاره إلا من كان دوره في audienceRoles وصفّه أو
+   صفوف أبنائه (ولي الأمر) أو صفوف تدريسه (المعلم) في
+   audienceGrades إن وُجدت. العنصر القديم دون
+   audienceRoles يبقى على جمهوره السابق الافتراضي.
+   فوق الجمهور تبقى حدود النوع والملكية كما هي: خروج
+   الطلبة لأولياء الأمور فقط، والواجبات للطالب فقط
+   (ومعلمها يرى واجباته لإدارتها)، والنتيجة لصاحبها
+   وولي أمره فقط، والإشعار الخاص لصاحبه فقط. */
+function myAudienceGrades(){
+  if(!me) return [];
+  if(me.role === "parent") return parentGrades(me);
+  if(me.role === "teacher"){
+    const taught = teacherGrades(me);
+    // معلم قديم بلا صفوف تدريس محددة: كل الصفوف كما كان
+    return taught.length ? taught : GRADES.slice();
   }
-  if(n.target === "general") return true;
-  if(n.target && n.target.startsWith("grade:") &&
-     (me.role === "parent" ? parentGrades(me) : [myGrade()])
-       .includes(n.target.slice(6))) return true;
+  return me.grade ? [me.grade] : [];
+}
+function audienceForMe(item){
+  // null: عنصر قديم دون audienceRoles فيُحكم بجمهوره السابق
+  if(!item || !Array.isArray(item.audienceRoles)) return null;
+  if(!me || !item.audienceRoles.includes(me.role)) return false;
+  const gs = Array.isArray(item.audienceGrades)
+    ? item.audienceGrades.filter(g => GRADES.includes(g)) : [];
+  if(!gs.length) return true;
+  return myAudienceGrades().some(g => gs.includes(g));
+}
+function resultOwnedByMe(r){
+  if(!me || !r) return false;
+  if(me.role === "student") return r.studentId === me.uid;
+  if(me.role === "parent")
+    return (r.parentIds || []).includes(me.uid) ||
+      parentChildren(me).some(c =>
+        (c.studentId && r.studentId === c.studentId) ||
+        ((r.studentName || "").trim() === (c.name || "").trim() &&
+         r.grade === c.grade));
   return false;
 }
+function legacyGradesOk(item){
+  // جمهور العناصر القديمة: المعلم بلا قيد صف كما كان
+  if(me.role === "teacher") return true;
+  const gs = me.role === "parent" ? parentGrades(me) : [myGrade()];
+  if(Array.isArray(item.grades) && item.grades.length &&
+     item.grades.length < 3)
+    return item.grades.some(g => gs.includes(g));
+  if(!Array.isArray(item.grades) && item.grade)
+    return gs.includes(item.grade);
+  return true;
+}
+function legacyPublishedForMe(coll, item){
+  if(coll === "notifications"){
+    if(item.target === "private:" + me.uid) return true;
+    if(Array.isArray(item.audience) && item.audience.length)
+      return item.audience.includes(me.role) &&
+        legacyGradesOk(item);
+    if(item.target === "general") return true;
+    if(item.target && item.target.startsWith("grade:"))
+      return (me.role === "parent" ? parentGrades(me) : [myGrade()])
+        .includes(item.target.slice(6));
+    return false;
+  }
+  if(coll === "alerts"){
+    if(Array.isArray(item.audience) && item.audience.length &&
+       !item.audience.includes(me.role)) return false;
+    return legacyGradesOk(item);
+  }
+  if(coll === "results") return resultOwnedByMe(item);
+  if(coll === "homework")
+    return me.role === "student"
+      ? item.grade === me.grade
+      : (me.role === "teacher" && item.teacherId === me.uid);
+  // الجداول والامتحانات والعطل القديمة: كل المفعّلين،
+  // والعرض يرتبها بحسب الصف كما كان
+  return true;
+}
+function publishedForMe(coll, item){
+  if(!me || !item) return false;
+  if(coll === "notifications" &&
+     item.target === "private:" + me.uid) return true;
+  // مؤلف الواجب أو الحصة يرى عنصره لإدارته وتعديله
+  if((coll === "homework" || coll === "schedules") &&
+     me.role === "teacher" && item.teacherId === me.uid)
+    return true;
+  const aud = audienceForMe(item);
+  if(aud === null) return legacyPublishedForMe(coll, item);
+  if(!aud) return false;
+  if(coll === "homework")
+    return me.role === "student" && item.grade === me.grade;
+  if(coll === "results") return resultOwnedByMe(item);
+  if(coll === "notifications" && item.kind === "exit")
+    return me.role === "parent";
+  return true;
+}
+function notifForMe(n){ return publishedForMe("notifications", n); }
 function alertForMe(a){
   if(ROLE === "school") return true;
-  if(Array.isArray(a.audience) && a.audience.length && !a.audience.includes(me.role)) return false;
-  if(me.role !== "teacher"){
-    const gs = me.role === "parent" ? parentGrades(me) : [myGrade()];
-    if(Array.isArray(a.grades) && a.grades.length && a.grades.length < 3 && !a.grades.some(g => gs.includes(g))) return false;
-    if(!Array.isArray(a.grades) && a.grade && !gs.includes(a.grade)) return false;
-  }
-  return true;
+  return publishedForMe("alerts", a);
+}
+/* استعلامات الجمهور بصيغة تثبتها قواعد v30: الدور داخل
+   audienceRoles والصف داخل audienceGrades، أو
+   audienceGrades فارغة أي جميع الصفوف. الاستعلامات
+   القديمة الواسعة تبقى محاولة توافق مع القواعد الأقدم
+   وتُرفض بصمت بعد نشر v30، والترشيح هنا صارم في
+   الحالين فلا يظهر عنصر لغير جمهوره. */
+function audienceQueries(coll){
+  const qs = [fsQueryAnd(coll, [
+    ["audienceRoles", "ARRAY_CONTAINS", me.role],
+    ["audienceGrades", "EQUAL", []]]).catch(() => [])];
+  for(const g of myAudienceGrades())
+    qs.push(fsQueryAnd(coll, [
+      ["audienceRoles", "ARRAY_CONTAINS", me.role],
+      ["audienceGrades", "ARRAY_CONTAINS", g]]).catch(() => []));
+  return qs;
+}
+async function fetchPublished(coll, legacyJobs){
+  const parts = await Promise.all([
+    ...legacyJobs.map(p => p.catch(() => [])),
+    ...audienceQueries(coll)]);
+  return mergeById(...parts)
+    .filter(x => publishedForMe(coll, x));
+}
+/* تنقية أي بيانات مخزنة محليًا من نسخة سابقة قبل العرض */
+function pruneDbForAudience(){
+  if(db.exit && !exitForMe(db.exit)) db.exit = null;
+  if(!me || !allowedRoles.includes(me.role)) return;
+  for(const coll of ["schedules", "exams", "holidays", "alerts",
+                     "notifications", "results", "homework"])
+    if(Array.isArray(db[coll]))
+      db[coll] = db[coll].filter(x => publishedForMe(coll, x));
 }
 
 /* ================= أول حساب إدارة ================= */
@@ -1069,56 +1207,97 @@ async function refreshAll(first){
   refreshing = true;
   try{
     const canSeeExit = ROLE === "parent" || ROLE === "school";
-    const jobs = [fsList("schedules"), fsList("exams"), fsList("holidays"), fsList("alerts"),
-                  canSeeExit ? fsGet("/meta/exit") : Promise.resolve(null)];
+    const exitJob = canSeeExit ? fsGet("/meta/exit").catch(()=>null)
+                               : Promise.resolve(null);
+    let schedulesJob, examsJob, holidaysJob, alertsJob;
     let notifJob, msgJob, usersJob = Promise.resolve([]);
     if(ROLE === "school"){
+      schedulesJob = fsList("schedules");
+      examsJob = fsList("exams");
+      holidaysJob = fsList("holidays");
+      alertsJob = fsList("alerts");
       notifJob = fsList("notifications");
       usersJob = fsList("users");
       msgJob = Promise.all([fsQuery("messages","toId","admin"), fsQuery("messages","fromStaff",true)])
         .then(([a,b]) => mergeById(a,b));
     } else {
-      notifJob = Promise.all([
-        fsQueryContains("notifications","audience",me.role),
-        fsQuery("notifications","target","general"),
-        ...(me.role === "parent" ? parentGrades(me) : [myGrade()])
+      // كل منشور باستعلام جمهوره، مع محاولة الاستعلام
+      // القديم للتوافق قبل نشر قواعد v30 وبعده تُرفض بصمت
+      schedulesJob = fetchPublished("schedules", [
+        fsList("schedules"),
+        ...(me.role === "teacher"
+          ? [fsQuery("schedules", "teacherId", me.uid)] : [])]);
+      examsJob = fetchPublished("exams", [fsList("exams")]);
+      holidaysJob = fetchPublished("holidays", [fsList("holidays")]);
+      alertsJob = fetchPublished("alerts", [fsList("alerts")]);
+      notifJob = fetchPublished("notifications", [
+        fsQueryContains("notifications", "audience", me.role),
+        fsQuery("notifications", "target", "general"),
+        ...(me.role === "parent" ? parentGrades(me)
+            : me.role === "student" ? [myGrade()] : [])
           .filter(Boolean)
-          .map(g => fsQuery("notifications","target","grade:" + g)),
-        fsQuery("notifications","target","private:" + me.uid)
-      ]).then(parts => mergeById(...parts).filter(n => notifForMe(n)));
+          .map(g => fsQuery("notifications", "target", "grade:" + g)),
+        fsQuery("notifications", "target", "private:" + me.uid)]);
       msgJob = fsQuery("messages","chatId",me.uid);
     }
     const receiptsJob = fsQuery("readReceipts", "uid", me.uid).catch(()=>[]);
-    // الواجبات: للطالب واجبات صفه، وللمعلم واجباته هو،
-    // ولا واجبات لولي الأمر ولا في تطبيق الإدارة.
+    // الواجبات: للطالب واجبات صفه بجمهورها، وللمعلم
+    // واجباته هو، ولا واجبات لولي الأمر ولا في الإدارة.
     let homeworkJob = Promise.resolve([]);
     if(ROLE === "student")
-      homeworkJob = fsQuery("homework", "grade", myGrade()).catch(()=>[]);
+      homeworkJob = fetchPublished("homework", [
+        fsQuery("homework", "grade", myGrade())]);
     else if(ROLE === "teacher")
-      homeworkJob = fsQuery("homework", "teacherId", me.uid).catch(()=>[]);
+      homeworkJob = fsQuery("homework", "teacherId", me.uid)
+        .then(rows => rows.filter(h => publishedForMe("homework", h)))
+        .catch(()=>[]);
+    // النتائج: ملكية صاحبها وولي أمره مع جمهورها معًا،
+    // باستعلامات مركبة تثبت الملكية والجمهور في القواعد
     let resultsJob = Promise.resolve([]);
     if(ROLE === "school") resultsJob = fsList("results").catch(()=>[]);
-    else if(ROLE === "student") resultsJob = fsQuery("results","studentId",me.uid).catch(()=>[]);
-    else if(ROLE === "parent"){
-      const kids = parentChildren(me);
-      resultsJob = Promise.all([
-        fsQueryContains("results","parentIds",me.uid),
-        ...kids.filter(c => c.studentId)
-          .map(c => fsQuery("results","studentId",c.studentId)),
-        ...parentGrades(me).map(g => fsQuery("results","grade",g))
-      ]).then(parts => mergeById(...parts)
-        .filter(r => (r.parentIds||[]).includes(me.uid) ||
-                     kids.some(c => (c.studentId &&
-                       r.studentId === c.studentId) ||
-                       ((r.studentName||"").trim() ===
-                          (c.name||"").trim() && r.grade === c.grade))))
-        .catch(()=>[]);
+    else if(ROLE === "student" || ROLE === "parent"){
+      const aud = (extra, g) => fsQueryAnd("results", [
+        ...extra,
+        ["audienceRoles", "ARRAY_CONTAINS", me.role],
+        g ? ["audienceGrades", "ARRAY_CONTAINS", g]
+          : ["audienceGrades", "EQUAL", []]]);
+      const jobs = [];
+      if(ROLE === "student"){
+        const own = [["studentId", "EQUAL", me.uid]];
+        jobs.push(fsQuery("results", "studentId", me.uid),
+                  aud(own, myGrade()), aud(own, ""));
+      } else {
+        const kids = parentChildren(me);
+        jobs.push(fsQueryContains("results", "parentIds", me.uid));
+        for(const g of parentGrades(me))
+          jobs.push(aud([["parentIds", "ARRAY_CONTAINS", me.uid]], g));
+        jobs.push(aud([["parentIds", "ARRAY_CONTAINS", me.uid]], ""));
+        for(const c of kids){
+          if(c.studentId){
+            const own = [["studentId", "EQUAL", c.studentId]];
+            jobs.push(fsQuery("results", "studentId", c.studentId),
+                      aud(own, c.grade), aud(own, ""));
+          }
+          if((c.name || "").trim() && c.grade){
+            const byName = [["studentName", "EQUAL", c.name.trim()],
+                            ["grade", "EQUAL", c.grade]];
+            jobs.push(aud(byName, c.grade), aud(byName, ""));
+          }
+        }
+        for(const g of parentGrades(me))
+          jobs.push(fsQuery("results", "grade", g));
+      }
+      resultsJob = Promise.all(jobs.map(p => p.catch(() => [])))
+        .then(parts => mergeById(...parts)
+          .filter(r => publishedForMe("results", r)));
     }
     const [schedules,exams,holidays,alerts,exit,notifications,messages,users,receipts,results,homework] =
-      await Promise.all([...jobs, notifJob, msgJob, usersJob, receiptsJob, resultsJob, homeworkJob]);
+      await Promise.all([schedulesJob, examsJob, holidaysJob, alertsJob,
+        exitJob, notifJob, msgJob, usersJob, receiptsJob,
+        resultsJob, homeworkJob]);
     // إعلان الخروج بعد الساعة 2 ظهرًا يختفي من الواجهة، وتحذفه
     // الإدارة فعليًا (meta/exit وإشعاره) عند أول مزامنة بعد انتهائه.
-    const exitLive = exit && exit.active && !exitIsExpired(exit) ? exit : null;
+    const exitLive = exit && exit.active && !exitIsExpired(exit) && exitForMe(exit) ? exit : null;
     if(exit && exit.active && exitIsExpired(exit) && ROLE === "school")
       fsDelete("meta", "exit").catch(()=>{});
     const liveNotifs = notifications.filter(n=>!notifIsExpired(n));
@@ -1149,7 +1328,7 @@ function detectNew(first){
   }
   seenNotifs = ids;
   const at = db.exit ? db.exit.at : null;
-  if(ROLE === "parent" && at && at !== seenExitAt) notify("إعلان خروج الطلبة", db.exit.body, true);
+  if(ROLE === "parent" && at && at !== seenExitAt && exitForMe(db.exit)) notify("إعلان خروج الطلبة", db.exit.body, true);
   seenExitAt = at;
   if(typeof v26DetectNew === "function") v26DetectNew(first);
 }
@@ -1175,9 +1354,15 @@ function audienceLabel(n){
     return "خاص" + (u ? ": " + u.name : "");
   }
   const names = {student:"الطلاب", parent:"أولياء الأمور", teacher:"المعلمون"};
-  let t = Array.isArray(n.audience) && n.audience.length
-    ? n.audience.map(r=>names[r]||r).join(" و") : "الجميع";
-  if(n.grade) t += " — " + gradeLabel(n.grade);
+  const roles = Array.isArray(n.audienceRoles)
+    ? n.audienceRoles : n.audience;
+  let t = Array.isArray(roles) && roles.length
+    ? roles.map(r=>names[r]||r).join(" و") : "الجميع";
+  const gs = Array.isArray(n.audienceGrades) && n.audienceGrades.length
+    ? n.audienceGrades
+    : (Array.isArray(n.grades) && n.grades.length ? n.grades
+       : (n.grade ? [n.grade] : []));
+  if(gs.length) t += " — " + gs.map(gradeLabel).join("، ");
   return t;
 }
 function targetLabel(n){ return audienceLabel(n); }
@@ -1191,6 +1376,7 @@ function render(){
   $("#logoutBtn").classList.toggle("hidden", !me);
   $("#bellBtn").classList.toggle("hidden", !me);
   if(!me) return;
+  pruneDbForAudience();
   const u = unreadCount();
   $("#unreadBadge").textContent = u; $("#unreadBadge").classList.toggle("hidden", u===0);
   document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("active", b.dataset.tab===tab));
@@ -1211,8 +1397,8 @@ function render(){
   if(ROLE==="school"){ renderManage(); renderUsers(); }
 }
 function exitBanner(){
-  if((ROLE !== "parent" && ROLE !== "school") || !db.exit || exitIsExpired(db.exit)) return "";
-  return '<div class="urgent-banner"><span class="ub-ic">'+ICONS.door+'</span><div class="ub-tx"><b>إعلان خروج الطلبة</b><small>'+esc(db.exit.body)+' — '+fmt(db.exit.at)+' · يُحذف تلقائيًا الساعة 2:00 ظهرًا ('+fmt(new Date(exitExpiresAt(db.exit)).toISOString())+')</small></div><span class="ub-dot"></span></div>';
+  if((ROLE !== "parent" && ROLE !== "school") || !db.exit || exitIsExpired(db.exit) || !exitForMe(db.exit)) return "";
+  return '<div class="urgent-banner"><span class="ub-ic">'+ICONS.door+'</span><div class="ub-tx"><b>إعلان خروج الطلبة</b><small>'+(exitGrades(db.exit).length ? 'الصفوف الخارجة: '+esc(exitGradesLabel(db.exit))+'. ' : '')+esc(db.exit.body)+' — '+fmt(db.exit.at)+' · يُحذف تلقائيًا الساعة 2:00 ظهرًا ('+fmt(new Date(exitExpiresAt(db.exit)).toISOString())+')</small></div><span class="ub-dot"></span></div>';
 }
 function renderHome(){
   const g = myGrade();
@@ -1405,7 +1591,7 @@ function renderManage(){
   const exitStatus = $("#exitStatus");
   const exitLiveNow = db.exit && !exitIsExpired(db.exit);
   if(exitStatus) exitStatus.textContent = exitLiveNow
-    ? "إعلان الخروج قائم الآن، وينتهي ويُحذف تلقائيًا الساعة 2:00 ظهرًا (" + fmt(new Date(exitExpiresAt(db.exit)).toISOString()) + ")."
+    ? (exitGrades(db.exit).length ? "إعلان الخروج قائم الآن لصفوف: " + exitGradesLabel(db.exit) + "، وينتهي ويُحذف تلقائيًا الساعة 2:00 ظهرًا (" : "إعلان الخروج قائم الآن، وينتهي ويُحذف تلقائيًا الساعة 2:00 ظهرًا (") + fmt(new Date(exitExpiresAt(db.exit)).toISOString()) + ")."
     : "لا إعلان خروج قائم الآن. عند إعلانه يبقى حتى الساعة 2:00 ظهرًا ثم يختفي ويُحذف تلقائيًا.";
   const clearExit = $("#clearExitBtn");
   if(clearExit) clearExit.classList.toggle("hidden", !exitLiveNow);
@@ -1503,12 +1689,38 @@ function renderUserDetail(){
 }
 async function pushNotif(title, body, target, urgent, audience, grade, grades, groupId, image, extra){
   const id = uid();
+  const isPrivate = target && target.startsWith("private:");
+  const audienceRoles = isPrivate ? []
+    : (audience && audience.length ? audience.slice()
+       : ["student", "parent", "teacher"]);
+  const audienceGrades = isPrivate ? []
+    : (Array.isArray(grades) && grades.length && grades.length < 3
+       ? grades.slice() : (grade ? [grade] : []));
   await fsCreate("notifications", id,
     {title, body, target:target||"audience", audience:audience||[], grade:grade||"",
-     grades:grades||[], groupId:groupId||id, image:image||"",
+     grades:grades||[], audienceRoles, audienceGrades,
+     groupId:groupId||id, image:image||"",
      urgent:!!urgent, at:new Date().toISOString(), fromId:me.uid, ...(extra||{})});
   try{ await fsCreate("readReceipts", me.uid + "_" + id,
     {uid:me.uid, notifId:id, at:new Date().toISOString()}); }catch(e){}
+}
+
+/* إشعار لأي جديد أو تعديل يتبع جمهور العنصر نفسه */
+async function notifyChange(kind, item, action){
+  try{
+    const roles = Array.isArray(item.audienceRoles) &&
+        item.audienceRoles.length ? item.audienceRoles : null;
+    const gs = Array.isArray(item.audienceGrades)
+      ? item.audienceGrades : null;
+    if(kind === "exams"){
+      await pushNotif(action === "delete" ? "حُذف امتحان من الجدول"
+        : action === "edit" ? "تعديل في جدول الامتحانات"
+        : "امتحان جديد معلن",
+        item.subject + " — " + gradeLabel(item.grade) + "، " + item.date + " الساعة " + item.time + ".",
+        "audience", false, roles || ["student","parent","teacher"],
+        item.grade, gs || [item.grade]);
+    }
+  }catch(e){ /* الإشعار لا يعطّل العملية الأصلية */ }
 }
 
 /* ================= الدخول وإنشاء الحساب ================= */
@@ -1578,6 +1790,7 @@ async function enterApp(){
   startPolling();
   if(typeof v26AfterEnter === "function") v26AfterEnter();
   toast("مرحبًا بك، "+me.name);
+  maybeShowNotifGuideAfterLogin();
 }
 $("#loginForm").addEventListener("submit", async (e)=>{
   e.preventDefault();
@@ -1717,16 +1930,27 @@ const cs = $("#chatSelect");
 if(cs) cs.addEventListener("change", ()=>{ chatId = cs.value; renderChat(); });
 if(ROLE==="school"){
   $("#exitBtn").addEventListener("click", async ()=>{
-  if(!await appConfirm({title:"إعلان خروج الطلبة", sub:"يُرسل إلى أولياء الأمور فقط", danger:true, body:"سيصل إعلان خروج الطلبة الآن إلى أولياء الأمور لاستلام أبنائهم من بوابة المدرسة، ويبقى حتى الساعة 2:00 ظهرًا ثم يختفي ويُحذف تلقائيًا.", confirmText:"إعلان الخروج الآن"})) return;
+    const grades = GRADES.filter(g =>
+      [...document.querySelectorAll(".grade-check-exit:checked")]
+        .some(c => c.value === g));
+    if(!grades.length){
+      toast("يرجى اختيار صف واحد على الأقل من الصفوف التي خرجت.");
+      return;
+    }
+    const gradesText = grades.map(gradeLabel).join(" و");
+  if(!await appConfirm({title:"إعلان خروج الطلبة", sub:"يُرسل إلى أولياء أمور الصفوف الخارجة فقط", danger:true, body:"الصفوف الخارجة: " + gradesText + ". سيصل الإعلان الآن إلى أولياء أمور أبناء هذه الصفوف فقط لاستلام أبنائهم من بوابة المدرسة، ويبقى حتى الساعة 2:00 ظهرًا ثم يختفي ويُحذف تلقائيًا.", confirmText:"إعلان الخروج الآن"})) return;
     if(me.role!=="admin"){ toast("إعلان الخروج للإدارة فقط."); return; }
     try{
-      const body = "خرج الطلبة الآن، على أولياء الأمور استلام أبنائهم من بوابة المدرسة.";
+      const body = (grades.length >= 3
+        ? "خرج طلبة جميع الصفوف الآن: " + gradesText + "."
+        : "خرج طلبة الصفوف التالية الآن: " + gradesText + ".") +
+        " على أولياء أمورهم استلام أبنائهم من بوابة المدرسة.";
       const at = new Date().toISOString();
       const expiresAt = exitExpiryFor(at).toISOString();
-      await fsPatch("/meta/exit", {active:true, body, at, expiresAt});
-      await pushNotif("إعلان خروج الطلبة", body, "audience", true, ["parent"], "", [], "", "", {kind:"exit", expiresAt});
+      await fsPatch("/meta/exit", {active:true, body, at, expiresAt, grades});
+      await pushNotif("إعلان خروج الطلبة", body, "audience", true, ["parent"], "", grades, "", "", {kind:"exit", expiresAt, grades});
       await refreshAll(false);
-      toast("أُرسل إعلان خروج الطلبة إلى أولياء الأمور، ويُحذف تلقائيًا الساعة 2:00 ظهرًا.");
+      toast("أُرسل إعلان خروج الطلبة إلى أولياء أمور الصفوف الخارجة، ويُحذف تلقائيًا الساعة 2:00 ظهرًا.");
     }catch(e){ toast(e.message); }
   });
   $("#clearExitBtn").addEventListener("click", async ()=>{
@@ -1748,7 +1972,9 @@ if(ROLE==="school"){
     if(!audience.length){ toast("يرجى اختيار جمهور الإعلان."); return; }
     try{
       if(editingNotifId){
-        await fsPatch("/notifications/"+editingNotifId, {title, body, audience, grade, urgent, target:"audience"});
+        await fsPatch("/notifications/"+editingNotifId, {title, body, audience, grade, urgent, target:"audience",
+          audienceRoles:audience.slice(),
+          audienceGrades:grade ? [grade] : []});
         editingNotifId=null; $("#notifSubmit").textContent="نشر الإعلان";
         toast("حُدّث الإعلان.");
       } else {
@@ -1763,6 +1989,13 @@ if(ROLE==="school"){
     f.addEventListener("submit", async (e)=>{
       e.preventDefault(); const item = build(new FormData(f));
       if(!item) return;
+      if(!Array.isArray(item.audienceRoles)){
+        item.audienceRoles = coll === "alerts" &&
+            item.audience && item.audience.length
+          ? item.audience.slice()
+          : ["student", "parent", "teacher"];
+        item.audienceGrades = item.grade ? [item.grade] : [];
+      }
       try{
         if(coll==="schedules" && editingSchedId){
           await fsPatch("/schedules/"+editingSchedId, item);
@@ -2487,7 +2720,16 @@ function openTeacherSchedDialog(existing, day, period, grade){
       teacher: me.name, teacherId: me.uid,
       teacherSubject: teacherSubjectsLabel(me),
       teacherSubjects: teacherSubjects(me),
-      teacherGrades: teacherGrades(me)
+      teacherGrades: teacherGrades(me),
+      audienceRoles: existing &&
+          Array.isArray(existing.audienceRoles) &&
+          existing.audienceRoles.length
+        ? existing.audienceRoles.slice()
+        : ["student", "parent", "teacher"],
+      audienceGrades: existing &&
+          Array.isArray(existing.audienceGrades)
+        ? existing.audienceGrades.slice()
+        : [$("#tsGrade").value]
     };
     if(!item.subject){ toast("يرجى اختيار المادة من القائمة."); return; }
     const dup = db.schedules.some(x => (!existing || x.id !== existing.id) &&
@@ -2650,7 +2892,7 @@ function configureBackground(){
       AndroidBridge.configureBackgroundNotifications(JSON.stringify({
         apiKey: FIREBASE.apiKey, projectId: FIREBASE.projectId,
         uid: me.uid, role: me.role, grade: myGrade(),
-        grades: me.role === "parent" ? parentGrades(me) : [myGrade()],
+        grades: myAudienceGrades(),
         childId: me.childId || "",
         childIds: me.role === "parent"
           ? parentChildren(me).map(c => c.studentId).filter(Boolean)
@@ -2745,6 +2987,232 @@ if(_bgExactBtn) _bgExactBtn.addEventListener("click", ()=>{
   setTimeout(syncBgCard, 1500);
 });
 setInterval(syncBgCard, 15000);
+
+/* ===== شاشة تشغيل الإشعارات خطوة خطوة =====
+   تظهر مرة واحدة بعد تسجيل الدخول بنجاح ودخول التطبيق
+   (لا عند بداية الفتح ولا قبل الدخول)، لأن أكثر الناس
+   لا يعرفون خطوات الإشعارات. كل خطوة بحالتها الحقيقية
+   من الهاتف وزر يفتح إعدادها مباشرة، وزر اختبار إشعار
+   وزر تخطي الآن، وتعود الشاشة من بطاقة حالة الإشعارات
+   في الإعدادات. في المتصفح خطوة واحدة: السماح بإشعارات
+   المتصفح. إغلاقها أو تخطيها يحفظ أنها شوهدت فلا تعود
+   من نفسها. */
+const NOTIF_GUIDE_KEY = "alshaqqa-notif-guide-v1";
+let _notifGuideTimer = null;
+function notifGuideNative(){
+  return !!(window.AndroidBridge && AndroidBridge.notifyStatus);
+}
+function notifGuideStatus(){
+  if(notifGuideNative()){
+    try{ return JSON.parse(AndroidBridge.notifyStatus()); }catch(e){}
+    return null;
+  }
+  if(!("Notification" in window)) return {web:"unsupported"};
+  return {web:Notification.permission};
+}
+function notifGuideSteps(st){
+  if(!notifGuideNative()){
+    const web = st ? st.web : "default";
+    return [{
+      id:"web", title:"السماح بإشعارات المتصفح",
+      body:"اضغط الزر ووافق على «السماح» حتى يظهر لك إشعار عند وصول جديد أثناء استعمالك الموقع من المتصفح. إن رفضتها من قبل ففعّلها من إعدادات الموقع في المتصفح، من أيقونة القفل أو الإعدادات بجانب عنوان الموقع. ولتصلك الإشعارات والتطبيق مغلق تمامًا، نزّل تطبيق المدرسة على هاتفك وفعّل خطواته.",
+      done:web === "granted",
+      status:web === "granted" ? "مفعّلة"
+        : web === "denied" ? "مرفوضة في المتصفح"
+        : web === "unsupported" ? "متصفحك لا يدعم الإشعارات"
+        : "غير مفعّلة بعد",
+      btn:"السماح بإشعارات المتصفح",
+      hideBtn:web === "granted" || web === "unsupported"
+    }];
+  }
+  const s = st || {};
+  return [
+    {id:"perm", title:"السماح بالإشعارات",
+     body:"حتى يظهر الإشعار على شاشة هاتفك عند وصول إعلان أو رسالة أو خروج الطلبة. اضغط الزر ووافق على «السماح»، وإن لم تظهر نافذة الموافقة ففعّل الإشعارات لهذا التطبيق من إعدادات الهاتف.",
+     done:!!s.allowed,
+     status:s.allowed ? "مفعّلة" : "غير مفعّلة بعد",
+     btn:"تفعيل إذن الإشعارات", hideBtn:!!s.allowed},
+    {id:"battery", title:"تعطيل توفير البطارية لهذا التطبيق",
+     body:"بعض الهواتف، خصوصًا سامسونج، توقف التطبيق في الخلفية لتوفير البطارية فتتأخر الإشعارات أو لا تصل والتطبيق مغلق. اضغط الزر ووافق على استثناء هذا التطبيق من توفير البطارية في نافذة النظام، وإن لم تظهر النافذة فافتح إعدادات البطارية واختر «غير مقيد» أو «لا تحسين» لهذا التطبيق.",
+     done:!!s.batteryExempt,
+     status:s.batteryExempt ? "معطّل لهذا التطبيق" : "غير معطّل بعد",
+     btn:"طلب استثناء توفير البطارية", hideBtn:!!s.batteryExempt,
+     btn2:"فتح إعدادات البطارية في الهاتف"},
+    {id:"exact", title:"السماح بالمنبّهات الدقيقة",
+     body:"حتى يفحص التطبيق الجديد في موعده كل دقيقة حتى وهاتفك نائم، فلا يتأخر الإشعار. اضغط الزر وفعّل «السماح بتعيين المنبّهات والتذكيرات» لهذا التطبيق في إعدادات الهاتف، ثم ارجع إلى هنا.",
+     done:!!s.exactAlarm,
+     status:s.exactAlarm ? "مفعّلة" : "غير مفعّلة بعد",
+     btn:"تفعيل المنبّه الدقيق في الهاتف", hideBtn:!!s.exactAlarm}
+  ];
+}
+function notifGuideRender(){
+  const sheet = document.getElementById("notifGuideSheet");
+  if(!sheet) return;
+  const steps = notifGuideSteps(notifGuideStatus());
+  const allDone = steps.every(s => s.done);
+  sheet.innerHTML =
+    '<div class="app-sheet-head"><h3>تشغيل الإشعارات خطوة خطوة</h3>' +
+    '<p>' + (notifGuideNative()
+      ? "ثلاث خطوات بسيطة مرة واحدة، حتى تصلك إعلانات المدرسة ورسائلها وإعلان خروج الطلبة حتى والتطبيق مغلق. افعل كل خطوة بزرها، وحالتها تتحدث هنا وحدها عند رجوعك."
+      : "خطوة بسيطة مرة واحدة، حتى يصلك إشعار عند وصول جديد أثناء استعمالك الموقع من المتصفح.") +
+    '</p></div>' +
+    '<div class="app-sheet-body notif-guide-body">' +
+    steps.map((s, i) =>
+      '<div class="notif-step' + (s.done ? " done" : "") + '">' +
+      '<div class="notif-step-head"><span class="notif-step-num">' +
+      (s.done ? "✓" : (i + 1)) + '</span><b>' + esc(s.title) + '</b>' +
+      '<span class="notif-step-state">' + esc(s.status) + '</span></div>' +
+      '<p class="muted">' + esc(s.body) + '</p>' +
+      (s.hideBtn ? "" :
+        '<button type="button" class="btn big" data-guide-step="' +
+        s.id + '">' + esc(s.btn) + '</button>') +
+      (s.btn2 && !s.done ?
+        '<button type="button" class="btn big" data-guide-step="' +
+        s.id + '2" style="margin-top:8px">' + esc(s.btn2) +
+        '</button>' : "") +
+      '</div>').join("") +
+    (allDone
+      ? '<p class="notif-guide-alldone">✓ كل الخطوات مفعّلة. جرّب زر اختبار الإشعار، ثم أغلق هذه الشاشة وتابع استعمال التطبيق.</p>'
+      : '<p class="muted">يمكنك تخطيها الآن وإكمالها لاحقًا من الإعدادات، من بطاقة «حالة الإشعارات والتطبيق مغلق»، لكن الإشعارات قد تتأخر أو لا تصل حتى تكملها.</p>') +
+    '</div>' +
+    '<div class="app-sheet-actions">' +
+    '<button type="button" class="btn" id="notifGuideTest">اختبار إشعار</button>' +
+    '<button type="button" class="btn primary" id="notifGuideSkip">' +
+    (allDone ? "تم، إغلاق" : "تخطي الآن") + '</button></div>';
+  sheet.querySelectorAll("[data-guide-step]").forEach(b =>
+    b.addEventListener("click", () => notifGuideAction(b.dataset.guideStep)));
+  document.getElementById("notifGuideTest")
+    .addEventListener("click", notifGuideTest);
+  document.getElementById("notifGuideSkip")
+    .addEventListener("click", closeNotifGuide);
+}
+function notifGuideAction(id){
+  try{
+    if(id === "web"){
+      if("Notification" in window && Notification.requestPermission){
+        const p = Notification.requestPermission();
+        if(p && p.then) p.then(() => notifGuideRender());
+      }
+    } else if(id === "perm"){
+      if(AndroidBridge.requestNotificationPermission)
+        AndroidBridge.requestNotificationPermission();
+      else if(AndroidBridge.openNotificationSettings)
+        AndroidBridge.openNotificationSettings();
+    } else if(id === "battery"){
+      if(AndroidBridge.requestBatteryExemption){
+        AndroidBridge.requestBatteryExemption();
+        toast("وافق على استثناء التطبيق من توفير البطارية في نافذة النظام.");
+      }
+    } else if(id === "battery2"){
+      if(AndroidBridge.openBatterySettings)
+        AndroidBridge.openBatterySettings();
+    } else if(id === "exact"){
+      if(AndroidBridge.openExactAlarmSettings){
+        AndroidBridge.openExactAlarmSettings();
+        toast("فعّل السماح بالمنبّهات الدقيقة لهذا التطبيق، ثم ارجع إلى هنا.");
+      }
+    }
+  }catch(e){}
+  setTimeout(notifGuideRender, 1200);
+  setTimeout(notifGuideRender, 3000);
+}
+function notifGuideTest(){
+  try{
+    if(notifGuideNative() && AndroidBridge.testNotification){
+      AndroidBridge.testNotification();
+      toast("أُرسل إشعار تجريبي. إن لم يظهر فأكمل الخطوات أعلاه، خصوصًا السماح بالإشعارات.");
+    } else if("Notification" in window &&
+              Notification.permission === "granted"){
+      new Notification("إشعار تجريبي",
+        {body:"إشعارات المتصفح تعمل. ستصلك إعلانات المدرسة ورسائلها هنا."});
+      toast("أُرسل إشعار تجريبي من المتصفح.");
+    } else {
+      toast("اسمح بإشعارات المتصفح أولًا من الخطوة أعلاه، ثم جرّب الاختبار.");
+    }
+  }catch(e){}
+  setTimeout(notifGuideRender, 600);
+}
+function openNotifGuide(){
+  let o = document.getElementById("notifGuideOverlay");
+  if(!o){
+    if(!document.getElementById("notifGuideStyle")){
+      const style = document.createElement("style");
+      style.id = "notifGuideStyle";
+      style.textContent =
+        ".notif-guide-overlay{position:fixed;inset:0;z-index:150;" +
+        "background:rgba(8,18,32,.55);backdrop-filter:blur(3px);" +
+        "display:flex;align-items:center;justify-content:center;padding:14px}" +
+        ".notif-guide-overlay.hidden{display:none!important}" +
+        ".notif-guide-sheet{background:var(--card);color:var(--ink);" +
+        "border-radius:26px;width:100%;max-width:460px;max-height:92vh;" +
+        "display:flex;flex-direction:column;overflow:hidden;" +
+        "box-shadow:0 28px 70px rgba(0,0,0,.4);animation:appPop .22s ease}" +
+        ".notif-guide-body{overflow-y:auto;padding-bottom:14px}" +
+        ".notif-step{border:1.5px solid var(--line);border-radius:18px;" +
+        "padding:14px;margin:0 0 12px}" +
+        ".notif-step.done{border-color:#16a34a}" +
+        ".notif-step-head{display:flex;align-items:center;gap:9px}" +
+        ".notif-step-num{width:30px;height:30px;border-radius:50%;" +
+        "background:var(--grad);color:#fff;font-weight:800;flex:none;" +
+        "display:inline-flex;align-items:center;justify-content:center}" +
+        ".notif-step.done .notif-step-num{background:#16a34a}" +
+        ".notif-step-state{margin-inline-start:auto;font-size:12.5px;" +
+        "font-weight:800;color:var(--muted);text-align:end}" +
+        ".notif-step.done .notif-step-state{color:#16a34a}" +
+        ".notif-step p{margin:8px 0 10px}" +
+        ".notif-guide-alldone{color:#16a34a;font-weight:800}";
+      document.head.appendChild(style);
+    }
+    o = document.createElement("div");
+    o.id = "notifGuideOverlay";
+    o.className = "notif-guide-overlay hidden";
+    o.innerHTML = '<div class="notif-guide-sheet" id="notifGuideSheet" ' +
+      'role="dialog" aria-modal="true" ' +
+      'aria-label="تشغيل الإشعارات خطوة خطوة"></div>';
+    document.body.appendChild(o);
+  }
+  notifGuideRender();
+  o.classList.remove("hidden");
+  clearInterval(_notifGuideTimer);
+  _notifGuideTimer = setInterval(() => {
+    const ov = document.getElementById("notifGuideOverlay");
+    if(ov && !ov.classList.contains("hidden")) notifGuideRender();
+    else clearInterval(_notifGuideTimer);
+  }, 2000);
+}
+function closeNotifGuide(){
+  const o = document.getElementById("notifGuideOverlay");
+  if(o) o.classList.add("hidden");
+  clearInterval(_notifGuideTimer);
+  try{ localStorage.setItem(NOTIF_GUIDE_KEY, "seen"); }catch(e){}
+  syncBgCard();
+}
+/* عودة الشاشة من بطاقة حالة الإشعارات في الإعدادات */
+const _bgGuideBtn = document.getElementById("bgGuideBtn");
+if(_bgGuideBtn) _bgGuideBtn.addEventListener("click", openNotifGuide);
+/* عند الرجوع من إعدادات الهاتف تتحدث حالة الخطوات فورًا */
+document.addEventListener("visibilitychange", () => {
+  const o = document.getElementById("notifGuideOverlay");
+  if(!document.hidden && o && !o.classList.contains("hidden"))
+    notifGuideRender();
+});
+/* بعد تسجيل الدخول بنجاح ودخول التطبيق فقط، مرة واحدة:
+   لا تظهر عند بداية الفتح ولا قبل الدخول. تُستدعى من
+   نهاية enterApp بعد ظهور التطبيق للمستخدم، فمن لم
+   يسجّل دخوله بعد لا يراها، ومن رآها وأغلقها أو
+   تخطاها لا تعود له من نفسها. */
+function maybeShowNotifGuideAfterLogin(){
+  if(window._notifGuideAfterLoginScheduled) return;
+  let seen = false;
+  try{ seen = localStorage.getItem(NOTIF_GUIDE_KEY) === "seen"; }catch(e){}
+  if(seen) return;
+  window._notifGuideAfterLoginScheduled = true;
+  setTimeout(() => {
+    window._notifGuideAfterLoginScheduled = false;
+    openNotifGuide();
+  }, 600);
+}
+
 const _bgToggle = $("#bgNotifyToggle");
 if(_bgToggle) _bgToggle.addEventListener("change", ()=>{
   try{ localStorage.setItem(BG_KEY, _bgToggle.checked ? "on" : "off"); }catch(e){}
@@ -3139,6 +3607,8 @@ if(_hwForm) _hwForm.addEventListener("submit", async (e)=>{
     dueDate: _hwDueBtn ? (_hwDueBtn.dataset.iso || "") : "",
     teacherId: me.uid,
     teacherName: me.name,
+    audienceRoles: ["student"],
+    audienceGrades: [$("#hwGrade").value],
     updatedAt: new Date().toISOString()
   };
   if(!item.subject || !item.title){ toast("يرجى اختيار المادة من القائمة وكتابة عنوان الواجب."); return; }
@@ -3641,6 +4111,9 @@ function visibleNotifs(){
   const g = myGrade();
   return db.notifications.filter(n => {
     if(n.target === "private:" + me.uid) return true;
+    if(Array.isArray(n.audienceGrades) && n.audienceGrades.length)
+      return n.audienceGrades.includes(g);
+    if(Array.isArray(n.audienceRoles)) return true;
     if(Array.isArray(n.grades) && n.grades.length)
       return n.grades.includes(g);
     if(n.grade) return n.grade === g;
@@ -4000,6 +4473,8 @@ function registerExamForm(){
       subjects: getSubjectInputValues(f.elements.subject),
       date: fd.get("date"), time: fd.get("time"),
       period: +fd.get("period") || 1, note: fd.get("note") || "",
+      audienceRoles: ["student", "parent", "teacher"],
+      audienceGrades: [fd.get("grade")],
       updatedAt: new Date().toISOString()
     };
     item.dateIso = examDateIso(item);
@@ -4025,6 +4500,12 @@ function registerExamForm(){
       if(editingExamId){
         const old = db.exams.find(x => x.id === editingExamId);
         if(old && old.at) item.at = old.at;
+        if(old && Array.isArray(old.audienceRoles) &&
+           old.audienceRoles.length){
+          item.audienceRoles = old.audienceRoles.slice();
+          item.audienceGrades = Array.isArray(old.audienceGrades)
+            ? old.audienceGrades.slice() : [item.grade];
+        }
         await fsPatch("/exams/" + editingExamId, item);
         await notifyChange("exams", item, "edit");
         editingExamId = null;
@@ -4749,10 +5230,10 @@ document.addEventListener("click", (e) => {
 <style>
 #webDlBar{position:fixed;top:0;right:0;left:0;z-index:200;display:flex;align-items:center;gap:10px;
  padding:10px 14px;background:linear-gradient(90deg,#0b4f57,#0e7c86);color:#fff;
- font:600 15px system-ui,Tahoma,Arial,sans-serif;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+ font:400 15px system-ui,Tahoma,Arial,sans-serif;box-shadow:0 2px 12px rgba(0,0,0,.25)}
 #webDlBar img{width:38px;height:38px;border-radius:10px}
 #webDlBar p{flex:1;margin:0;line-height:1.5}
-#webDlBar a{background:#f5b301;color:#20303a;text-decoration:none;font-weight:800;
+#webDlBar a{background:#f5b301;color:#20303a;text-decoration:none;font-weight:400;
  padding:9px 18px;border-radius:999px;white-space:nowrap}
 #webDlBar button{background:transparent;border:0;color:#fff;font-size:20px;cursor:pointer;padding:4px 8px}
 body.web-dl-open{padding-top:62px}
@@ -4761,7 +5242,7 @@ body.web-dl-open{padding-top:62px}
 <div id="webDlBar" role="banner">
  <img src="data:image/jpeg;base64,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" alt="مدرستي">
  <p>نزّل تطبيق مدرستي على هاتفك ليصلك الجديد حتى والتطبيق مغلق. أو تابع الاستعمال من المتصفح مباشرة.</p>
- <a href="https://github.com/alshaqqa-school/alshaqqa-school.github.io/releases/download/app-v1/Alshaqqa-App.apk">تنزيل التطبيق</a>
+ <a href="https://github.com/alshaqqa-school/alshaqqa-school.github.io/releases/download/app-v3/Alshaqqa-App.apk">تنزيل التطبيق</a>
  <button type="button" id="webDlClose" aria-label="إغلاق">✕</button>
 </div>
 <script>

@@ -29,9 +29,9 @@
 --grad:linear-gradient(120deg,#16283f,#1e3a5f 55%,#2f5d8a)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:15.5px}
+body{margin:0;font-family:system-ui,Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:15.5px}
 .hidden{display:none!important}.muted{color:var(--muted);font-size:13.5px}
-.error{color:var(--danger);min-height:1.3em;font-weight:700;font-size:14px}
+.error{color:var(--danger);min-height:1.3em;font-weight:400;font-size:14px}
 svg{width:22px;height:22px;flex:none}
 .ic{display:inline-flex;align-items:center;justify-content:center}
 .ic svg{width:18px;height:18px}
@@ -51,7 +51,7 @@ padding:10px 16px;display:flex;justify-content:space-between;align-items:center;
 .top-actions{display:flex;align-items:center;gap:8px}
 .icon-btn{position:relative;border:1px solid var(--line);background:#fff;color:var(--p);border-radius:14px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:var(--shadow)}
 .icon-btn svg{width:20px;height:20px}
-.unread{position:absolute;top:-6px;inset-inline-start:-6px;background:var(--danger);color:#fff;border-radius:999px;min-width:20px;height:20px;font-size:11px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;padding:0 5px;border:2px solid #fff}
+.unread{position:absolute;top:-6px;inset-inline-start:-6px;background:var(--danger);color:#fff;border-radius:999px;min-width:20px;height:20px;font-size:11px;font-weight:400;display:inline-flex;align-items:center;justify-content:center;padding:0 5px;border:2px solid #fff}
 
 main{max-width:760px;margin:0 auto;padding:16px 14px 118px}
 .card{background:var(--card);border-radius:var(--r);padding:20px;margin:14px 0;box-shadow:var(--shadow);border:1px solid #eef3f8}
@@ -73,30 +73,30 @@ border:1.5px solid rgba(255,255,255,.45);display:flex;align-items:center;justify
 .login-hero h2{position:relative;margin:0 0 6px;font-size:25px}
 .login-hero p{position:relative;margin:0;opacity:.92;font-size:14px}
 .grade-chips{position:relative;display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:16px}
-.grade-chips span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:4px 13px;border-radius:999px;font-size:12.5px;font-weight:700}
+.grade-chips span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:4px 13px;border-radius:999px;font-size:12.5px;font-weight:400}
 .login-card{position:relative;z-index:2;max-width:480px;margin:-42px auto 0;padding:24px 22px}
 .login-card h2{justify-content:center;font-size:19px}
 .field{margin:13px 0}
-.field label{display:block;font-weight:700;font-size:13.5px;margin-bottom:6px;color:#40506a}
+.field label{display:block;font-weight:400;font-size:13.5px;margin-bottom:6px;color:#40506a}
 .input-wrap{position:relative}
 .input-wrap .ic{position:absolute;top:50%;transform:translateY(-50%);inset-inline-start:14px;color:var(--muted);pointer-events:none}
 .input-wrap input{padding-inline-start:44px}
 input,select,textarea{width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:15px;font:inherit;background:#fbfcfe;color:var(--ink);transition:border-color .15s,box-shadow .15s,background .15s}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--p2);background:#fff;box-shadow:0 0 0 4px var(--soft)}
-label{display:block;margin:12px 0;font-weight:700;font-size:13.5px;color:#40506a}
+label{display:block;margin:12px 0;font-weight:400;font-size:13.5px;color:#40506a}
 label input,label select,label textarea{margin-top:6px;font-weight:400}
 .demo-box{background:var(--soft);border-radius:16px;padding:13px 16px;margin-top:16px;font-size:13.5px;color:var(--ink);text-align:center}
 
 /* ===== أزرار ===== */
-.btn{border:0;border-radius:15px;padding:11px 18px;font:inherit;font-weight:800;cursor:pointer;background:var(--soft);color:var(--p);transition:transform .12s,filter .12s;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn{border:0;border-radius:15px;padding:11px 18px;font:inherit;font-weight:400;cursor:pointer;background:var(--soft);color:var(--p);transition:transform .12s,filter .12s;display:inline-flex;align-items:center;justify-content:center;gap:8px}
 .btn:active{transform:scale(.97)}
 .btn.primary{background:var(--grad);color:#fff;box-shadow:0 10px 22px rgba(15,35,60,.22)}
 .btn.accent{background:var(--ac);color:#fff}.btn.danger{background:linear-gradient(120deg,#be123c,#e11d48);color:#fff;box-shadow:0 10px 22px rgba(225,29,72,.3)}
 .btn.big{width:100%;padding:15px;font-size:16.5px;border-radius:17px}
 .btn.small{padding:7px 14px;font-size:13px;border-radius:999px}
 .btn:disabled{opacity:.55;cursor:not-allowed}
-.link-btn{background:none;border:0;font:inherit;font-weight:800;color:var(--p);cursor:pointer;padding:8px}
-.del-btn{border:0;background:#ffe4e6;color:var(--danger);width:32px;height:32px;border-radius:11px;font-size:18px;font-weight:800;cursor:pointer;flex:none;line-height:1}
+.link-btn{background:none;border:0;font:inherit;font-weight:400;color:var(--p);cursor:pointer;padding:8px}
+.del-btn{border:0;background:#ffe4e6;color:var(--danger);width:32px;height:32px;border-radius:11px;font-size:18px;font-weight:400;cursor:pointer;flex:none;line-height:1}
 
 /* ===== ترويسة الرئيسية ===== */
 .hero{position:relative;overflow:hidden;background:var(--grad);color:#fff;border-radius:28px;padding:24px 22px;margin:4px 0 16px;box-shadow:0 16px 36px rgba(15,35,60,.24)}
@@ -104,7 +104,7 @@ label input,label select,label textarea{margin-top:6px;font-weight:400}
 .hero::after{content:"";position:absolute;width:130px;height:130px;border-radius:50%;border:22px solid rgba(255,255,255,.09);bottom:-80px;inset-inline-start:-30px}
 .hero-row{position:relative;display:flex;align-items:center;gap:14px}
 .avatar{width:60px;height:60px;border-radius:20px;background:rgba(255,255,255,.18);border:1.5px solid rgba(255,255,255,.45);
-display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:800;flex:none}
+display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:400;flex:none}
 .hero h2{margin:0;font-size:21px;line-height:1.35}
 .hero p{margin:2px 0 0;opacity:.92;font-size:13.5px}
 .hero .school-line{position:relative;margin-top:16px;padding-top:13px;border-top:1px solid rgba(255,255,255,.25);font-size:12.5px;opacity:.9;display:flex;gap:7px;align-items:center}
@@ -115,8 +115,8 @@ display:flex;align-items:center;justify-content:center;font-size:27px;font-weigh
 .stat-card{background:var(--card);border-radius:20px;padding:16px 8px 13px;text-align:center;box-shadow:var(--shadow);border:1px solid #eef3f8}
 .stat-ic{width:42px;height:42px;margin:0 auto 7px;border-radius:14px;background:var(--soft);color:var(--p);display:flex;align-items:center;justify-content:center}
 .stat-ic svg{width:20px;height:20px}
-.stat{font-size:26px;font-weight:800;color:var(--ink);line-height:1.15}
-.stat-label{color:var(--muted);font-weight:700;font-size:12px}
+.stat{font-size:26px;font-weight:400;color:var(--ink);line-height:1.15}
+.stat-label{color:var(--muted);font-weight:400;font-size:12px}
 
 /* ===== عناصر القوائم ===== */
 .item{display:flex;gap:13px;align-items:flex-start;border:1px solid #eef3f8;border-radius:18px;padding:14px 15px;margin:10px 0;background:#fcfdff}
@@ -125,25 +125,25 @@ display:flex;align-items:center;justify-content:center;font-size:27px;font-weigh
 .item p{margin:2px 0;font-size:14px}
 .item.unread-item{border-color:var(--ac);background:#fffdf4;box-shadow:inset 4px 0 0 var(--ac)}
 .item.urgent-item{border-color:#fecdd3;background:#fff7f8}
-.tag{display:inline-block;background:var(--soft);color:var(--p);border-radius:999px;padding:1px 11px;font-size:11.5px;font-weight:800;vertical-align:middle}
+.tag{display:inline-block;background:var(--soft);color:var(--p);border-radius:999px;padding:1px 11px;font-size:11.5px;font-weight:400;vertical-align:middle}
 .tag.urgent{background:#ffe4e6;color:var(--danger)}.tag.gold{background:#fef3c7;color:#92400e}
 .empty{text-align:center;color:var(--muted);padding:30px 14px}
 .empty-ic{width:66px;height:66px;margin:0 auto 10px;border-radius:22px;background:var(--soft);color:var(--p);display:flex;align-items:center;justify-content:center}
 .empty-ic svg{width:30px;height:30px}
-.empty p{margin:0;font-weight:600;font-size:14px}
+.empty p{margin:0;font-weight:400;font-size:14px}
 
 /* ===== جدول الحصص كبطاقات ===== */
 .day-head{display:flex;align-items:center;gap:9px;margin:18px 2px 9px}
-.day-name{font-weight:800;font-size:15px;color:var(--p)}
+.day-name{font-weight:400;font-size:15px;color:var(--p)}
 .day-head::after{content:"";flex:1;height:1.5px;background:var(--line);border-radius:2px}
 .lesson{display:flex;align-items:center;gap:13px;background:#fff;border:1px solid #eef3f8;border-radius:18px;
 padding:12px 14px;margin:9px 0;box-shadow:0 4px 14px rgba(15,35,60,.05);position:relative;overflow:hidden}
 .lesson::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:5px;background:var(--sc,var(--p))}
-.lesson-num{width:40px;height:40px;border-radius:14px;background:var(--sc,var(--p));color:#fff;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center;flex:none}
+.lesson-num{width:40px;height:40px;border-radius:14px;background:var(--sc,var(--p));color:#fff;font-weight:400;font-size:16px;display:flex;align-items:center;justify-content:center;flex:none}
 .lesson-tx{flex:1;min-width:0;display:flex;flex-direction:column}
 .lesson-tx b{font-size:15.5px;line-height:1.4}
 .lesson-tx small{color:var(--muted);font-size:12.5px}
-.lesson-time{display:flex;align-items:center;gap:5px;color:var(--muted);font-size:12.5px;font-weight:700;white-space:nowrap}
+.lesson-time{display:flex;align-items:center;gap:5px;color:var(--muted);font-size:12.5px;font-weight:400;white-space:nowrap}
 .lesson-time svg{width:15px;height:15px}
 
 /* ===== شريط خروج الطلبة ===== */
@@ -182,18 +182,18 @@ border-radius:24px;padding:18px 20px;margin:0 0 16px;box-shadow:0 16px 34px rgba
 .tabs{position:fixed;bottom:12px;inset-inline:12px;z-index:40;max-width:640px;margin:0 auto;
 background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:26px;
 box-shadow:0 18px 40px rgba(15,35,60,.18);display:flex;padding:8px 6px}
-.tabs button{position:relative;flex:1;border:0;background:transparent;font:inherit;font-weight:800;font-size:10.5px;color:var(--muted);
+.tabs button{position:relative;flex:1;border:0;background:transparent;font:inherit;font-weight:400;font-size:10.5px;color:var(--muted);
 cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 2px 5px;border-radius:18px;transition:color .15s,background .15s}
 .tabs button svg{width:22px;height:22px}
 .tabs button.active{color:var(--p);background:var(--soft)}
 .nav-badge{position:absolute;top:2px;inset-inline-start:calc(50% - 24px);background:var(--danger);color:#fff;border-radius:999px;
-min-width:18px;height:18px;font-size:10px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;padding:0 4px;border:2px solid #fff}
+min-width:18px;height:18px;font-size:10px;font-weight:400;display:inline-flex;align-items:center;justify-content:center;padding:0 4px;border:2px solid #fff}
 
 .tab-anim{animation:tabIn .28s ease both}
 @keyframes tabIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .row{display:flex;gap:10px;align-items:center}.row.wrap{flex-wrap:wrap}.row.between{justify-content:space-between}
 footer{text-align:center;color:var(--muted);padding:8px 14px 4px;font-size:13px}
-.toast{position:fixed;bottom:104px;inset-inline:16px;max-width:520px;margin:auto;background:var(--ink);color:#fff;border-radius:17px;padding:14px 18px;text-align:center;z-index:60;box-shadow:0 14px 34px rgba(0,0,0,.3);font-weight:700}
+.toast{position:fixed;bottom:104px;inset-inline:16px;max-width:520px;margin:auto;background:var(--ink);color:#fff;border-radius:17px;padding:14px 18px;text-align:center;z-index:60;box-shadow:0 14px 34px rgba(0,0,0,.3);font-weight:400}
 .about-logo{width:76px;height:76px;margin:4px auto 12px;border-radius:24px;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px rgba(15,35,60,.22)}
 .about-logo svg{width:38px;height:38px}
 @media(max-width:420px){.brand p{display:none}.hero h2{font-size:18.5px}.login-hero h2{font-size:22px}.msg{max-width:88%}.tabs button{font-size:9.5px}}
@@ -234,7 +234,7 @@ html[data-theme="dark"] .unread,html[data-theme="dark"] .nav-badge{border-color:
 html[data-theme="dark"] .toast{background:#1d2c42;color:#e9eef6;border:1px solid #26364d}
 html[data-theme="dark"] .login-card,html[data-theme="dark"] .demo-box{color:#e9eef6}
 .theme-seg{display:flex;gap:6px;background:var(--soft);border-radius:16px;padding:5px;margin-top:12px}
-.theme-seg button{flex:1;border:0;background:transparent;font:inherit;font-weight:800;font-size:13.5px;
+.theme-seg button{flex:1;border:0;background:transparent;font:inherit;font-weight:400;font-size:13.5px;
 color:var(--muted);cursor:pointer;padding:9px 4px;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:6px;transition:background .18s,color .18s}
 .theme-seg button svg{width:17px;height:17px}
 .theme-seg button.active{background:var(--card);color:var(--p);box-shadow:0 3px 10px rgba(15,35,60,.14)}
@@ -243,19 +243,19 @@ color:var(--muted);cursor:pointer;padding:9px 4px;border-radius:12px;display:fle
 .aud-grid label{margin:0}
 .aud-grid input{position:absolute;opacity:0;pointer-events:none}
 .aud-grid span{display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 4px;border:1.5px solid var(--line);
-border-radius:15px;background:var(--field,#fbfcfe);font-weight:800;font-size:13.5px;cursor:pointer;color:var(--muted);transition:.15s}
+border-radius:15px;background:var(--field,#fbfcfe);font-weight:400;font-size:13.5px;cursor:pointer;color:var(--muted);transition:.15s}
 .aud-grid input:checked+span{background:var(--soft);border-color:var(--p2);color:var(--p)}
-.check-row{display:flex;align-items:center;gap:10px;font-weight:700;margin:12px 0;cursor:pointer}
+.check-row{display:flex;align-items:center;gap:10px;font-weight:400;margin:12px 0;cursor:pointer}
 .check-row input{width:20px;height:20px;accent-color:var(--danger)}
-.avatar-sm{width:46px;height:46px;border-radius:16px;background:var(--grad);color:#fff;font-weight:800;font-size:19px;
+.avatar-sm{width:46px;height:46px;border-radius:16px;background:var(--grad);color:#fff;font-weight:400;font-size:19px;
 display:flex;align-items:center;justify-content:center;flex:none}
 .filter-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-.filter-row button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:800;
+.filter-row button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:400;
 font-size:13px;border-radius:999px;padding:8px 16px;cursor:pointer}
 .filter-row button.active{background:var(--soft);border-color:var(--p2);color:var(--p)}
 .tabs button{font-size:10px}
 .grade-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 12px}
-.grade-tabs button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:800;font-size:13px;border-radius:15px;padding:12px 4px;cursor:pointer;transition:.15s}
+.grade-tabs button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:400;font-size:13px;border-radius:15px;padding:12px 4px;cursor:pointer;transition:.15s}
 .grade-tabs button.active{background:var(--soft);border-color:var(--p2);color:var(--p)}
 
 /* ===== v9: محاذاة واتجاه موحّدان لكل الشاشات ===== */
@@ -284,12 +284,12 @@ border-radius:16px;background:var(--card);margin:4px 0 2px;scrollbar-width:thin}
 table.tt{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;direction:rtl}
 table.tt th,table.tt td{border-bottom:1px solid var(--line);border-inline-start:1px solid var(--line);
 padding:0;vertical-align:stretch;text-align:center}
-table.tt thead th{background:var(--grad);color:#fff;font-size:13px;font-weight:800;padding:10px 4px;
+table.tt thead th{background:var(--grad);color:#fff;font-size:13px;font-weight:400;padding:10px 4px;
 border-bottom:0;white-space:nowrap}
 table.tt thead th:first-child{border-start-start-radius:14px}
 table.tt thead th:last-child{border-start-end-radius:14px}
 table.tt th.tt-day,table.tt td.tt-day{position:sticky;inset-inline-start:0;z-index:2;background:var(--soft);
-color:var(--p);font-weight:800;font-size:13.5px;padding:8px 6px;min-width:74px;width:74px;
+color:var(--p);font-weight:400;font-size:13.5px;padding:8px 6px;min-width:74px;width:74px;
 border-inline-start:0;box-shadow:-6px 0 8px -6px rgba(15,35,60,.25)}
 table.tt tbody tr:last-child td,table.tt tbody tr:last-child th{border-bottom:0}
 .tt-cell{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
@@ -297,13 +297,13 @@ width:100%;min-height:74px;padding:7px 4px;border:0;background:transparent;font:
 color:var(--ink);position:relative}
 .tt-cell b{font-size:13.5px;line-height:1.35;color:var(--sc,var(--p))}
 .tt-cell small{font-size:11.5px;color:var(--muted);line-height:1.35}
-.tt-cell .tt-time{font-size:11px;font-weight:700;color:var(--muted);white-space:nowrap}
+.tt-cell .tt-time{font-size:11px;font-weight:400;color:var(--muted);white-space:nowrap}
 .tt-full{background:color-mix(in srgb,var(--sc,#888) 10%,transparent)}
 .tt-full::before{content:"";position:absolute;top:0;inset-inline:0;height:4px;background:var(--sc,var(--p))}
-.tt-empty{color:var(--muted);font-size:19px;font-weight:300;opacity:.55}
+.tt-empty{color:var(--muted);font-size:19px;font-weight:400;opacity:.55}
 .tt-empty:hover,.tt-empty:active{opacity:1;background:var(--soft)}
 .tt-del{position:absolute;top:2px;inset-inline-end:2px;width:22px;height:22px;border:0;border-radius:8px;
-background:#ffe4e6;color:var(--danger);font-size:14px;font-weight:800;cursor:pointer;line-height:1;z-index:1}
+background:#ffe4e6;color:var(--danger);font-size:14px;font-weight:400;cursor:pointer;line-height:1;z-index:1}
 html[data-theme="dark"] .tt-del{background:#3a1620;color:#fb8fa5}
 .tt-hint{color:var(--muted);font-size:12.5px;margin:8px 2px 0}
 
@@ -314,7 +314,7 @@ html[data-theme="dark"] .danger-zone{border-color:#5b2130;background:#2a1219}
 .danger-zone h3{color:var(--danger)}
 input[data-picker]{cursor:pointer;background:var(--field,#fbfcfe)}
 table.tt{min-width:720px}
-table.tt th.tt-break,table.tt td.tt-break{background:#fff7e6;color:#b45309;font-weight:800;
+table.tt th.tt-break,table.tt td.tt-break{background:#fff7e6;color:#b45309;font-weight:400;
 font-size:12.5px;width:46px;min-width:46px;padding:8px 2px}
 html[data-theme="dark"] table.tt th.tt-break,html[data-theme="dark"] table.tt td.tt-break{background:#2e2410;color:#fbbf24}
 .tt-break span{writing-mode:vertical-rl;letter-spacing:1px}
@@ -328,24 +328,24 @@ max-width:430px;box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:92vh;overflow:
 .cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
 .cal-head b{font-size:16px}
 .cal-nav{width:40px;height:40px;border-radius:13px;border:1.5px solid var(--line);
-background:var(--soft);color:var(--p);font-size:19px;font-weight:800;cursor:pointer}
+background:var(--soft);color:var(--p);font-size:19px;font-weight:400;cursor:pointer}
 .cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}
-.cal-grid .cal-wd{font-size:12px;font-weight:800;color:var(--muted);padding:5px 0}
-.cal-day{border:0;background:transparent;color:var(--ink);font:inherit;font-weight:700;
+.cal-grid .cal-wd{font-size:12px;font-weight:400;color:var(--muted);padding:5px 0}
+.cal-day{border:0;background:transparent;color:var(--ink);font:inherit;font-weight:400;
 padding:10px 0;border-radius:13px;cursor:pointer}
 .cal-day.today{outline:2px solid var(--ac)}
 .cal-day.sel{background:var(--grad);color:#fff}
 .cal-day:disabled{opacity:.28;cursor:default}
 .wheels{display:flex;gap:8px;justify-content:center;direction:ltr}
 .wheel-wrap{text-align:center}
-.wheel-wrap small{display:block;font-weight:800;color:var(--muted);margin-bottom:6px;font-size:12.5px}
+.wheel-wrap small{display:block;font-weight:400;color:var(--muted);margin-bottom:6px;font-size:12.5px}
 .wheel{height:176px;width:76px;overflow-y:auto;scroll-snap-type:y mandatory;border:1.5px solid var(--line);
 border-radius:18px;background:var(--field,#fbfcfe);scrollbar-width:none;position:relative}
 .wheel::-webkit-scrollbar{display:none}
 .wheel div{height:44px;display:flex;align-items:center;justify-content:center;scroll-snap-align:center;
-font-size:19px;font-weight:800;color:var(--muted)}
+font-size:19px;font-weight:400;color:var(--muted)}
 .wheel div.on{color:var(--p)}
-.wheel-colon{align-self:center;font-size:24px;font-weight:800;color:var(--muted)}
+.wheel-colon{align-self:center;font-size:24px;font-weight:400;color:var(--muted)}
 
 /* ===== v11: نوافذ منبثقة بنسق التطبيق ===== */
 .app-overlay{position:fixed;inset:0;background:rgba(8,18,32,.55);backdrop-filter:blur(3px);
@@ -368,7 +368,7 @@ border-top:6px solid var(--p2)}
 .wheel{box-shadow:inset 0 18px 18px -14px rgba(0,0,0,.25),inset 0 -18px 18px -14px rgba(0,0,0,.25)}
 .toast{border:1.5px solid var(--p2)}
 .break-row{display:flex;align-items:center;gap:10px;margin:8px 0;padding:10px 14px;border-radius:16px;
-background:#fff7e6;color:#b45309;font-weight:800;font-size:13.5px;border:1.5px dashed #f59e0b}
+background:#fff7e6;color:#b45309;font-weight:400;font-size:13.5px;border:1.5px dashed #f59e0b}
 html[data-theme="dark"] .break-row{background:#2e2410;color:#fbbf24;border-color:#92600a}
 .break-row .ic{color:#d97706}
 
@@ -419,7 +419,7 @@ border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.25);transitio
 .notif-img{width:100%;max-height:320px;object-fit:cover;border-radius:16px;margin:8px 0 4px;display:block}
 .ann-preview{width:100%;max-height:240px;object-fit:cover;border-radius:16px;display:block;margin:6px 0}
 .result-card{border-inline-start:5px solid var(--p2)}
-.result-status{display:inline-block;font-weight:900;border-radius:999px;padding:4px 14px;font-size:13px}
+.result-status{display:inline-block;font-weight:700;border-radius:999px;padding:4px 14px;font-size:13px}
 .result-status.pass{background:color-mix(in srgb,#059669 16%,var(--card));color:#059669}
 .result-status.second{background:color-mix(in srgb,#d97706 18%,var(--card));color:#d97706}
 .quick-box{border:1.5px solid var(--ac);background:color-mix(in srgb,var(--ac) 10%,var(--card));
@@ -432,7 +432,7 @@ select.app-select-hidden{position:absolute!important;opacity:0!important;
   pointer-events:none!important;width:1px!important;height:1px!important}
 .app-select-btn{width:100%;display:flex;align-items:center;justify-content:space-between;
   gap:10px;background:var(--card);color:var(--tx);border:1.5px solid var(--line);
-  border-radius:14px;padding:12px 14px;font:inherit;font-weight:700;cursor:pointer;
+  border-radius:14px;padding:12px 14px;font:inherit;font-weight:400;cursor:pointer;
   text-align:start;transition:border-color .2s,box-shadow .2s}
 .app-select-btn:focus-visible{outline:none;border-color:var(--p2);
   box-shadow:0 0 0 3px color-mix(in srgb,var(--p2) 25%,transparent)}
@@ -445,16 +445,16 @@ select.app-select-hidden{position:absolute!important;opacity:0!important;
   box-shadow:0 -12px 40px rgba(8,15,30,.35);animation:asUp .25s ease}
 @keyframes asUp{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
 .app-select-sheet .as-head{background:var(--grad);color:#fff;border-radius:16px;
-  padding:13px 16px;font-weight:900;margin:6px 0 10px}
+  padding:13px 16px;font-weight:700;margin:6px 0 10px}
 .app-select-opt{width:100%;display:flex;align-items:center;justify-content:space-between;
   gap:10px;background:transparent;color:var(--tx);border:0;border-bottom:1px solid var(--line);
-  padding:14px 8px;font:inherit;font-weight:700;cursor:pointer;text-align:start;border-radius:10px}
+  padding:14px 8px;font:inherit;font-weight:400;cursor:pointer;text-align:start;border-radius:10px}
 .app-select-opt:last-child{border-bottom:0}
 .app-select-opt.sel{color:var(--p2);background:color-mix(in srgb,var(--p2) 10%,var(--card))}
 .app-select-opt .as-check{flex:none;width:20px;height:20px;color:var(--p2)}
 .stat-card.clickable{position:relative}
 .stat-card.clickable::after{content:"‹";position:absolute;top:8px;inset-inline-end:12px;
-  font-size:20px;font-weight:900;color:var(--p2);opacity:.85}
+  font-size:20px;font-weight:700;color:var(--p2);opacity:.85}
 .stat-card.clickable:hover{box-shadow:0 10px 26px rgba(15,35,60,.18)}
 .file-btn{width:100%;display:flex;align-items:center;justify-content:center;gap:8px}
 
@@ -482,7 +482,7 @@ select.app-select-hidden{position:absolute!important;opacity:0!important;
 /* ===== v21: طلبات الحسابات بانتظار الموافقة ===== */
 .pending-badge{background:var(--danger);color:#fff;border-radius:999px;
   min-width:24px;height:24px;padding:0 7px;display:inline-flex;align-items:center;
-  justify-content:center;font-size:13px;font-weight:800;vertical-align:middle}
+  justify-content:center;font-size:13px;font-weight:400;vertical-align:middle}
 .tag.pending{background:#fef3c7;color:#92400e}
 html[data-theme="dark"] .tag.pending{background:#2e2410;color:#fbbf24}
 .pending-actions{display:flex;gap:8px;flex:none}
@@ -504,9 +504,9 @@ html[data-theme="dark"] #splash{background:linear-gradient(150deg,#06224f 0%,#06
   60%{opacity:1;transform:scale(1) translateY(-2px)}
   100%{opacity:1;transform:scale(1) translateY(0)}}
 @keyframes splashShine{to{transform:translateX(-70%) rotate(4deg)}}
-.splash-title{color:#fff;font-size:26px;font-weight:900;margin:0;
+.splash-title{color:#fff;font-size:26px;font-weight:700;margin:0;
   animation:splashText .8s ease .35s both;text-shadow:0 2px 14px rgba(0,0,0,.3)}
-.splash-sub{color:#e0f2fe;font-size:15px;font-weight:700;margin:0;
+.splash-sub{color:#e0f2fe;font-size:15px;font-weight:400;margin:0;
   animation:splashText .8s ease .55s both}
 @keyframes splashText{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .splash-dots{display:flex;gap:7px;animation:splashText .8s ease .7s both}
@@ -522,7 +522,7 @@ html[data-theme="dark"] #splash{background:linear-gradient(150deg,#06224f 0%,#06
 /* ===== v27: تمييز اليوم الحالي في الجدول الشبكي ===== */
 table.tt tr.tt-today td{background:color-mix(in srgb,var(--p) 7%,transparent)}
 table.tt tr.tt-today th.tt-day{background:var(--p);color:#fff}
-.tt-today-tag{display:block;font-size:10.5px;font-weight:800;opacity:.92;margin-top:2px}
+.tt-today-tag{display:block;font-size:10.5px;font-weight:400;opacity:.92;margin-top:2px}
 
 /* ===== v26: إشعارات خلفية وربط وواجبات ===== */
 .switch-row{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:12px 0}
@@ -533,11 +533,11 @@ table.tt tr.tt-today th.tt-day{background:var(--p);color:#fff}
 .switch input:checked + i{background:var(--p)}
 .switch input:checked + i::before{transform:translateX(-23px)}
 html[dir="rtl"] .switch input:checked + i::before{transform:translateX(-23px)}
-.link-code{font-size:34px;font-weight:900;letter-spacing:4px;text-align:center;color:var(--p);
+.link-code{font-size:34px;font-weight:700;letter-spacing:4px;text-align:center;color:var(--p);
 background:var(--soft);border:2px dashed var(--p);border-radius:18px;padding:14px 8px;margin:12px 0}
 .link-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
 .link-actions .btn{flex:1}
-.hw-badge{display:inline-block;border-radius:999px;padding:1px 10px;font-size:11px;font-weight:800;vertical-align:middle}
+.hw-badge{display:inline-block;border-radius:999px;padding:1px 10px;font-size:11px;font-weight:400;vertical-align:middle}
 .hw-badge.new{background:#dcfce7;color:#15803d}
 .hw-badge.soon{background:#fef3c7;color:#b45309}
 .hw-badge.past{background:#ffe4e6;color:var(--danger)}
@@ -547,9 +547,9 @@ html[data-theme="dark"] .hw-badge.past{background:#3a1620;color:#fb8fa5}
 .hw-actions{display:flex;flex-direction:column;gap:7px;flex:none}
 .hw-cal-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:6px 0 12px}
 .hw-cal-week,.hw-cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}
-.hw-cal-week span{font-size:11.5px;font-weight:800;color:var(--muted);padding:4px 0}
+.hw-cal-week span{font-size:11.5px;font-weight:400;color:var(--muted);padding:4px 0}
 .hw-cal-day{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;
-padding:10px 0;font:inherit;font-weight:700;cursor:pointer}
+padding:10px 0;font:inherit;font-weight:400;cursor:pointer}
 .hw-cal-day.today{border-color:var(--p);color:var(--p)}
 .hw-cal-day.sel{background:var(--grad);color:#fff;border-color:transparent}
 
@@ -560,9 +560,9 @@ padding:10px 0;font:inherit;font-weight:700;cursor:pointer}
 
 /* ===== v34: أبناء ولي الأمر وجدول الامتحانات الشبكي ===== */
 .child-switch{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-.child-switch button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:800;font-size:13px;border-radius:999px;padding:9px 15px;cursor:pointer}
+.child-switch button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:400;font-size:13px;border-radius:999px;padding:9px 15px;cursor:pointer}
 .child-switch button.active{background:var(--soft);border-color:var(--p2);color:var(--p)}
-.child-switch .cs-label{align-self:center;font-weight:800;color:var(--p);font-size:13.5px}
+.child-switch .cs-label{align-self:center;font-weight:400;color:var(--p);font-size:13.5px}
 .signup-child-row{border:1.5px solid var(--line);border-radius:18px;padding:12px 14px;margin:10px 0;background:var(--card)}
 .signup-child-row h4{margin:0 0 4px;font-size:14.5px;color:var(--p)}
 .children-list{display:flex;flex-direction:column;gap:9px;margin:10px 0}
@@ -577,7 +577,7 @@ table.tt th.tt-date{min-width:118px;width:118px}
 /* ===== v35: قوائم المواد وفروعها وصفوف المعلم ===== */
 .subject-pick-input{cursor:pointer}
 .grade-pick{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
-.grade-pick button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:800;font-size:13.5px;border-radius:999px;padding:10px 16px;cursor:pointer}
+.grade-pick button{border:1.5px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-weight:400;font-size:13.5px;border-radius:999px;padding:10px 16px;cursor:pointer}
 .grade-pick button.active{background:var(--soft);border-color:var(--p2);color:var(--p)}
 .subject-overlay{position:fixed;inset:0;background:rgba(8,18,32,.55);backdrop-filter:blur(3px);z-index:90;display:flex;align-items:flex-end;justify-content:center;padding:14px}
 .subject-overlay.hidden{display:none!important}
@@ -586,10 +586,10 @@ table.tt th.tt-date{min-width:118px;width:118px}
 .subject-sheet-head h3{margin:0;font-size:18px}
 .subject-sheet-head p{margin:4px 0 0;opacity:.88;font-size:13px}
 .subject-sheet-body{padding:12px 16px;overflow-y:auto}
-.subject-group{font-weight:900;color:var(--p);margin:14px 4px 8px;font-size:14px}
+.subject-group{font-weight:700;color:var(--p);margin:14px 4px 8px;font-size:14px}
 .subject-group:first-child{margin-top:2px}
-.subject-opt{display:flex;align-items:center;gap:10px;width:100%;text-align:right;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;font-size:14.5px;border-radius:15px;padding:12px 14px;margin:7px 0;cursor:pointer}
-.subject-opt.branch{margin-inline-start:22px;width:calc(100% - 22px);font-weight:600}
+.subject-opt{display:flex;align-items:center;gap:10px;width:100%;text-align:right;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:400;font-size:14.5px;border-radius:15px;padding:12px 14px;margin:7px 0;cursor:pointer}
+.subject-opt.branch{margin-inline-start:22px;width:calc(100% - 22px);font-weight:400}
 .subject-opt .box{width:22px;height:22px;border-radius:7px;border:2px solid var(--line);flex:none;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:14px;line-height:1}
 .subject-opt.sel{border-color:var(--p2);background:var(--soft);color:var(--p)}
 .subject-opt.sel .box{background:var(--p2);border-color:var(--p2)}
@@ -612,18 +612,37 @@ input[data-picker]{cursor:pointer}
 .picker-actions .btn{flex:1}
 .wheels{display:flex;gap:6px;justify-content:center;direction:ltr;align-items:flex-start}
 .wheel-wrap{text-align:center}
-.wheel-wrap small{display:block;font-weight:800;color:var(--muted);margin-bottom:6px;font-size:12.5px}
+.wheel-wrap small{display:block;font-weight:400;color:var(--muted);margin-bottom:6px;font-size:12.5px}
 .wheel{height:176px;width:72px;overflow-y:auto;scroll-snap-type:y mandatory;border:1.5px solid var(--line);border-radius:16px;background:var(--card);scrollbar-width:none;-webkit-overflow-scrolling:touch;box-shadow:inset 0 18px 18px -14px rgba(0,0,0,.25),inset 0 -18px 18px -14px rgba(0,0,0,.25)}
 .wheel::-webkit-scrollbar{display:none}
-.wheel div{height:44px;display:flex;align-items:center;justify-content:center;scroll-snap-align:center;font-size:17px;font-weight:700;color:var(--muted)}
-.wheel div.on{color:var(--p);font-size:20px;font-weight:900;background:var(--soft);border-radius:12px;margin:0 4px}
+.wheel div{height:44px;display:flex;align-items:center;justify-content:center;scroll-snap-align:center;font-size:17px;font-weight:400;color:var(--muted)}
+.wheel div.on{color:var(--p);font-size:20px;font-weight:700;background:var(--soft);border-radius:12px;margin:0 4px}
 .wheel-ampm{width:92px}
 .wheel-ampm div{font-size:15px}
 .wheel-ampm div.on{font-size:17px}
-.wheel-colon{align-self:center;font-size:24px;font-weight:800;color:var(--muted);padding-top:22px}
-.wheel-row-label{text-align:center;font-weight:900;color:var(--p);margin:10px 0 4px}
+.wheel-colon{align-self:center;font-size:24px;font-weight:400;color:var(--muted);padding-top:22px}
+.wheel-row-label{text-align:center;font-weight:700;color:var(--p);margin:10px 0 4px}
 
+h1{font-weight:700}h2,h3,h4{font-weight:400}b,strong{font-weight:400}
+/* ===== v44: تبويبات قسم الإعلانات العلوية =====
+   شريط مستطيل أعلى القسم مثل الشريط السفلي، تبويب لكل
+   نوع، وخيارات النوع المختار وقائمته وحدهما ظاهرتان. */
+.manage-tabs{position:sticky;top:calc(var(--topbar-h,64px) + 8px);
+z-index:20;display:flex;padding:6px;margin:2px 0 14px;
+background:var(--topbg);backdrop-filter:blur(16px);
+border:1px solid var(--line);border-radius:18px;
+box-shadow:0 12px 28px rgba(15,35,60,.14)}
+.manage-tabs button{flex:1;min-width:0;border:0;background:transparent;
+font:inherit;font-weight:800;font-size:10.5px;color:var(--muted);
+cursor:pointer;display:flex;flex-direction:column;align-items:center;
+gap:3px;padding:7px 2px 5px;border-radius:13px;
+transition:color .15s,background .15s}
+.manage-tabs button svg{width:22px;height:22px}
+.manage-tabs button span{white-space:nowrap}
+.manage-tabs button.active{color:var(--p);background:var(--soft)}
+@media(max-width:420px){.manage-tabs button{font-size:9.5px}}
 </style>
+<style>*,*::before,*::after,body,button,input,select,textarea,option{font-family:system-ui,Tahoma,Arial,sans-serif}body{font-weight:300}</style>
 </head>
 <body>
 <div id="splash" role="status" aria-label="جارٍ تشغيل تطبيق إدارة مدرسة الشقة">
@@ -712,12 +731,15 @@ input[data-picker]{cursor:pointer}
     </section>
     
     <section id="tab-manage" class="hidden">
-      <div class="card exit-card"><h2><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h20"/><path d="M13 20H4V5a2 2 0 0 1 2-2h7z"/><circle cx="10.5" cy="12" r="1" fill="currentColor"/></svg></span>خروج الطلبة</h2>
-        <p class="muted">إعلان عاجل يُرسل إلى أولياء الأمور فقط، لإعلامهم بخروج الطلبة وتيسير استلامهم في نهاية اليوم الدراسي. يبقى حتى الساعة 2:00 ظهرًا ثم يختفي ويُحذف تلقائيًا.</p>
+      <nav class="manage-tabs" role="tablist" aria-label="أنواع الإعلانات"><button type="button" role="tab" data-manage-tab="ann" class="active" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span>إعلان</span></button><button type="button" role="tab" data-manage-tab="exit" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h20"/><path d="M13 20H4V5a2 2 0 0 1 2-2h7z"/><circle cx="10.5" cy="12" r="1" fill="currentColor"/></svg><span>خروج الطلبة</span></button><button type="button" role="tab" data-manage-tab="alert" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg><span>تأجيل الحصص</span></button><button type="button" role="tab" data-manage-tab="holiday" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>عطلة</span></button><button type="button" role="tab" data-manage-tab="exams" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg><span>امتحانات</span></button><button type="button" role="tab" data-manage-tab="results" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v6a5 5 0 0 1-10 0z"/><path d="M7 6H4a2 2 0 0 0 2 4h1M17 6h3a2 2 0 0 1-2 4h-1"/></svg><span>نتائج</span></button></nav>
+      <div class="card exit-card hidden" data-manage-pane="exit"><h2><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h20"/><path d="M13 20H4V5a2 2 0 0 1 2-2h7z"/><circle cx="10.5" cy="12" r="1" fill="currentColor"/></svg></span>خروج الطلبة</h2>
+        <p class="muted">إعلان عاجل يُرسل إلى أولياء أمور الصفوف الخارجة فقط، لإعلامهم بخروج أبنائهم وتيسير استلامهم في نهاية اليوم الدراسي. يبقى حتى الساعة 2:00 ظهرًا ثم يختفي ويُحذف تلقائيًا.</p>
+        <label>الصفوف التي خرجت</label><div class="aud-grid grade-grid"><label><input type="checkbox" class="grade-check-exit" value="الأول ثانوي علمي" checked><span>الأول ثانوي عام</span></label><label><input type="checkbox" class="grade-check-exit" value="الثاني ثانوي علمي" checked><span>الثاني ثانوي علمي</span></label><label><input type="checkbox" class="grade-check-exit" value="الثالث ثانوي علمي" checked><span>الثالث ثانوي علمي</span></label></div>
+        <p class="muted">اختر الصفوف التي خرجت، ويصل الإعلان إلى أولياء أمور أبناء هذه الصفوف فقط، ويظهر عندهم بأسماء الصفوف الخارجة.</p>
         <p class="muted" id="exitStatus">لا إعلان خروج قائم الآن.</p>
         <button class="btn danger big" id="exitBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h20"/><path d="M13 20H4V5a2 2 0 0 1 2-2h7z"/><circle cx="10.5" cy="12" r="1" fill="currentColor"/></svg><span>إعلان خروج الطلبة لأولياء الأمور</span></button>
         <p style="text-align:center;margin-bottom:0"><button class="btn" id="clearExitBtn">إلغاء إعلان الخروج</button></p></div>
-      <div class="card"><h2><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></span>نشر إعلان</h2>
+      <div class="card" data-manage-pane="ann"><h2><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></span>نشر إعلان</h2>
         <form id="notifForm">
           <label>جمهور الإعلان</label><div class="aud-grid"><label><input type="checkbox" class="aud-check" name="audience" value="student" checked><span>الطلاب</span></label><label><input type="checkbox" class="aud-check" name="audience" value="parent" checked><span>أولياء الأمور</span></label><label><input type="checkbox" class="aud-check" name="audience" value="teacher" checked><span>المعلمون</span></label></div>
           <label>صفوف الإعلان</label><div class="aud-grid grade-grid"><label><input type="checkbox" id="annGradesAll" checked><span>جميع الصفوف</span></label><label><input type="checkbox" class="grade-check-ann" value="الأول ثانوي علمي"><span>الأول ثانوي عام</span></label><label><input type="checkbox" class="grade-check-ann" value="الثاني ثانوي علمي"><span>الثاني ثانوي علمي</span></label><label><input type="checkbox" class="grade-check-ann" value="الثالث ثانوي علمي"><span>الثالث ثانوي علمي</span></label></div>
@@ -731,10 +753,12 @@ input[data-picker]{cursor:pointer}
           </div>
           <label class="check-row"><input type="checkbox" id="annUrgent">إعلان عاجل</label>
           <button class="btn primary big" id="notifSubmit">نشر الإعلان</button></form></div>
-      <div class="card"><h2><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></span>الإعلانات المنشورة</h2><div id="annList"></div></div>
-      <div class="grid two">
-        <div class="card"><h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></span>إضافة امتحان</h3><form id="examForm">
+      <div class="card" data-manage-pane="ann"><h2><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></span>الإعلانات المنشورة</h2><div id="annList"></div></div>
+      
+        <div class="card hidden" data-manage-pane="exams"><h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></span>إضافة امتحان</h3><form id="examForm">
           <label>الصف<select name="grade" class="grade-select"></select></label>
+          <label>جمهور الامتحان</label><div class="aud-grid"><label><input type="checkbox" class="aud-check-exam" value="student" checked><span>الطلاب</span></label><label><input type="checkbox" class="aud-check-exam" value="parent" checked><span>أولياء الأمور</span></label><label><input type="checkbox" class="aud-check-exam" value="teacher" checked><span>المعلمون</span></label></div>
+          <label>صفوف الامتحان</label><div class="aud-grid grade-grid"><label><input type="checkbox" id="examGradesAll"><span>جميع الصفوف</span></label><label><input type="checkbox" class="grade-check-exam" value="الأول ثانوي علمي" checked><span>الأول ثانوي عام</span></label><label><input type="checkbox" class="grade-check-exam" value="الثاني ثانوي علمي"><span>الثاني ثانوي علمي</span></label><label><input type="checkbox" class="grade-check-exam" value="الثالث ثانوي علمي"><span>الثالث ثانوي علمي</span></label></div>
           <label>المادة<input name="subject" required readonly placeholder="اضغط لاختيار المواد وفروعها"></label>
           <label>التاريخ<input name="date" data-picker="date" readonly required placeholder="اضغط لاختيار التاريخ من التقويم"></label>
           <label>الساعة<input name="time" data-picker="time" readonly required placeholder="اضغط لاختيار الساعة بالتمرير"></label>
@@ -742,32 +766,35 @@ input[data-picker]{cursor:pointer}
           <label>ملاحظة<input name="note"></label>
           <button class="btn primary big" id="examSubmit">إضافة الامتحان</button>
           <button class="btn big hidden" id="examCancelEdit" type="button" style="margin-top:10px">إلغاء التعديل</button></form></div>
-        <div class="card"><h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>إضافة عطلة</h3><form id="holidayForm">
+        <div class="card hidden" data-manage-pane="holiday"><h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>إضافة عطلة</h3><form id="holidayForm">
+          <label>جمهور العطلة</label><div class="aud-grid"><label><input type="checkbox" class="aud-check-holiday" value="student" checked><span>الطلاب</span></label><label><input type="checkbox" class="aud-check-holiday" value="parent" checked><span>أولياء الأمور</span></label><label><input type="checkbox" class="aud-check-holiday" value="teacher" checked><span>المعلمون</span></label></div>
+          <label>صفوف العطلة</label><div class="aud-grid grade-grid"><label><input type="checkbox" id="holidayGradesAll" checked><span>جميع الصفوف</span></label><label><input type="checkbox" class="grade-check-holiday" value="الأول ثانوي علمي"><span>الأول ثانوي عام</span></label><label><input type="checkbox" class="grade-check-holiday" value="الثاني ثانوي علمي"><span>الثاني ثانوي علمي</span></label><label><input type="checkbox" class="grade-check-holiday" value="الثالث ثانوي علمي"><span>الثالث ثانوي علمي</span></label></div>
           <label>العنوان<input name="title" required></label>
           <label>التاريخ<input name="date" data-picker="date" readonly required placeholder="اضغط لاختيار التاريخ من التقويم"></label>
           <label>ملاحظة<input name="note"></label>
-          <button class="btn primary big">إضافة العطلة</button></form></div>
-        <div class="card"><h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg></span>تنبيه تأجيل حصة</h3><form id="alertForm">
+          <button class="btn primary big" id="holidaySubmit">إضافة العطلة</button><button class="btn big hidden" id="holidayCancelEdit" type="button" style="margin-top:10px">إلغاء التعديل</button></form></div>
+        <div class="card hidden" data-manage-pane="alert"><h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg></span>تنبيه تأجيل حصة</h3><form id="alertForm">
           <label>جمهور التنبيه</label><div class="aud-grid"><label><input type="checkbox" class="aud-check-alert" name="audience" value="student" checked><span>الطلاب</span></label><label><input type="checkbox" class="aud-check-alert" name="audience" value="parent" checked><span>أولياء الأمور</span></label><label><input type="checkbox" class="aud-check-alert" name="audience" value="teacher" checked><span>المعلمون</span></label></div>
           <label>صفوف التنبيه</label><div class="aud-grid grade-grid"><label><input type="checkbox" id="alertGradesAll" checked><span>جميع الصفوف</span></label><label><input type="checkbox" class="grade-check-alert" value="الأول ثانوي علمي"><span>الأول ثانوي عام</span></label><label><input type="checkbox" class="grade-check-alert" value="الثاني ثانوي علمي"><span>الثاني ثانوي علمي</span></label><label><input type="checkbox" class="grade-check-alert" value="الثالث ثانوي علمي"><span>الثالث ثانوي علمي</span></label></div>
           <label>التاريخ<input name="date" data-picker="date" readonly placeholder="اضغط لاختيار التاريخ من التقويم"></label>
           <label>الساعة<input name="time" data-picker="time" readonly placeholder="اضغط لاختيار الساعة بالتمرير"></label>
           <label>العنوان<input name="title" required></label>
           <label>النص<textarea name="body" rows="3" required></textarea></label>
-          <button class="btn primary big">نشر التنبيه</button></form></div>
-      </div>
-<div class="card"><h2>جدول الامتحانات</h2>
+          <button class="btn primary big" id="alertSubmit">نشر التنبيه</button><button class="btn big hidden" id="alertCancelEdit" type="button" style="margin-top:10px">إلغاء التعديل</button></form></div>
+<div class="card hidden" data-manage-pane="exams"><h2>جدول الامتحانات</h2>
         <div class="grade-tabs" id="examGradeTabs" role="tablist" aria-label="خانات جدول الامتحانات لكل صف"></div>
         <div id="examsList"></div>
         <button class="btn primary big" id="downloadExamBtn" type="button" style="margin-top:14px">تنزيل جدول الامتحانات صورة</button></div>
-      <div class="card"><h2>تنبيهات تأجيل الحصص المنشورة</h2><div id="alertsList"></div></div>
-      <div class="card"><h2>العطل المعلنة</h2><div id="holidaysList"></div></div>
-<div class="card"><h2>إعلان نتائج الفصل الدراسي</h2>
-        <p class="muted">اختر الطالب من المسجلين، أو اترك الاختيار فارغًا واكتب اسمه وصفّه. يرى الطالب نتيجته ويراها ولي أمره، ولا يراها المعلم.</p>
+      <div class="card hidden" data-manage-pane="alert"><h2>تنبيهات تأجيل الحصص المنشورة</h2><div id="alertsList"></div></div>
+      <div class="card hidden" data-manage-pane="holiday"><h2>العطل المعلنة</h2><div id="holidaysList"></div></div>
+<div class="card hidden" data-manage-pane="results"><h2>إعلان نتائج الفصل الدراسي</h2>
+        <p class="muted">اختر الطالب من المسجلين، أو اترك الاختيار فارغًا واكتب اسمه وصفّه. حدّد جمهور النتيجة وصفوفها؛ لا تصل النتيجة وإشعارها إلا للجمهور المختار.</p>
         <form id="resultForm">
           <label>الطالب المسجل<select id="resultStudent"><option value="">— كتابة الاسم يدويًا —</option></select></label>
           <label>اسم الطالب<input id="resultName" placeholder="اسم الطالب"></label>
           <label>الصف<select id="resultGrade" class="grade-select"></select></label>
+          <label>جمهور النتيجة</label><div class="aud-grid"><label><input type="checkbox" class="aud-check-result" value="student" checked><span>الطلاب</span></label><label><input type="checkbox" class="aud-check-result" value="parent" checked><span>أولياء الأمور</span></label><label><input type="checkbox" class="aud-check-result" value="teacher"><span>المعلمون</span></label></div>
+          <label>صفوف النتيجة</label><div class="aud-grid grade-grid"><label><input type="checkbox" id="resultGradesAll"><span>جميع الصفوف</span></label><label><input type="checkbox" class="grade-check-result" value="الأول ثانوي علمي" checked><span>الأول ثانوي عام</span></label><label><input type="checkbox" class="grade-check-result" value="الثاني ثانوي علمي"><span>الثاني ثانوي علمي</span></label><label><input type="checkbox" class="grade-check-result" value="الثالث ثانوي علمي"><span>الثالث ثانوي علمي</span></label></div>
           <label>الفصل الدراسي<select id="resultTerm">
             <option value="first">الفصل الدراسي الأول</option>
             <option value="second">الفصل الدراسي الثاني</option></select></label>
@@ -818,6 +845,8 @@ input[data-picker]{cursor:pointer}
       <div class="card hidden" id="schedFormCard"><h2><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><span id="schedFormTitle">إضافة حصة إلى الجدول</span></h2>
         <form id="schedForm">
           <label>الصف<select name="grade" class="grade-select"></select></label>
+          <label>جمهور الحصة</label><div class="aud-grid"><label><input type="checkbox" class="aud-check-sched" value="student" checked><span>الطلاب</span></label><label><input type="checkbox" class="aud-check-sched" value="parent" checked><span>أولياء الأمور</span></label><label><input type="checkbox" class="aud-check-sched" value="teacher" checked><span>المعلمون</span></label></div>
+          <label>صفوف الحصة</label><div class="aud-grid grade-grid"><label><input type="checkbox" id="schedGradesAll"><span>جميع الصفوف</span></label><label><input type="checkbox" class="grade-check-sched" value="الأول ثانوي علمي" checked><span>الأول ثانوي عام</span></label><label><input type="checkbox" class="grade-check-sched" value="الثاني ثانوي علمي"><span>الثاني ثانوي علمي</span></label><label><input type="checkbox" class="grade-check-sched" value="الثالث ثانوي علمي"><span>الثالث ثانوي علمي</span></label></div>
           <label>اليوم<select name="day"><option>الأحد</option><option>الاثنين</option><option>الثلاثاء</option><option>الأربعاء</option><option>الخميس</option></select></label>
           <label>الحصة<input name="period" type="number" min="1" max="8" value="1" required></label>
           <label>المادة<input name="subject" required readonly placeholder="اضغط لاختيار المواد وفروعها"></label>
@@ -876,6 +905,7 @@ input[data-picker]{cursor:pointer}
         <button class="btn big" id="bgBatteryBtn" type="button" style="margin-top:10px">طلب استثناء توفير البطارية</button>
         <button class="btn big" id="bgBatterySettingsBtn" type="button" style="margin-top:10px">فتح إعدادات البطارية في الهاتف</button>
         <button class="btn big hidden" id="bgExactBtn" type="button" style="margin-top:10px">تفعيل المنبّه الدقيق في الهاتف</button>
+        <button class="btn big" id="bgGuideBtn" type="button" style="margin-top:10px">شرح تشغيل الإشعارات خطوة خطوة</button>
         <button class="btn big" id="bgTestBtn" type="button" style="margin-top:10px">اختبار الإشعار</button>
         <button class="btn big hidden" id="bgSettingsBtn" type="button" style="margin-top:10px">فتح إعدادات الإشعارات في الهاتف</button>
       </div>
@@ -997,6 +1027,27 @@ function exitExpiresAt(exit){
 function exitIsExpired(exit){
   const e = exitExpiresAt(exit);
   return e !== null && Date.now() >= e;
+}
+/* صفوف إعلان خروج الطلبة: تُحفظ grades في meta/exit
+   وفي إشعار الخروج، ولا يظهر الإعلان ولا يصل إشعاره
+   إلا لأولياء أمور أبناء الصفوف الخارجة (ولي الأمر
+   متعدد الأبناء بصفوف أبنائه كلهم). الإعلان القديم
+   دون صفوف يظهر لجميع أولياء الأمور كما كان. */
+function exitGrades(exit){
+  return exit && Array.isArray(exit.grades)
+    ? exit.grades.filter(g => GRADES.includes(g)) : [];
+}
+function exitGradesLabel(exit){
+  const gs = exitGrades(exit);
+  return gs.length ? gs.map(gradeLabel).join(" و") : "";
+}
+function exitForMe(exit){
+  if(!exit) return false;
+  if(ROLE === "school" || (me && me.role === "admin")) return true;
+  if(!me || me.role !== "parent") return false;
+  const gs = exitGrades(exit);
+  if(!gs.length) return true;
+  return parentGrades(me).some(g => gs.includes(g));
 }
 function notifIsExpired(n){
   return !!(n && n.expiresAt && Date.now() >= Date.parse(n.expiresAt));
@@ -1160,12 +1211,18 @@ const isAdmin = () => me && me.role==="admin";
 function notifForMe(n){
   if(!me) return false;
   if(n.target === "private:" + me.uid) return true;
-  if(Array.isArray(n.audience) && n.audience.length){
-    if(!n.audience.includes(me.role)) return false;
+  const roles = Array.isArray(n.audienceRoles) && n.audienceRoles.length
+    ? n.audienceRoles : n.audience;
+  if(Array.isArray(roles) && roles.length){
+    if(!roles.includes(me.role)) return false;
     if(me.role !== "teacher"){
       const gs = me.role === "parent" ? parentGrades(me) : [myGrade()];
-      if(Array.isArray(n.grades) && n.grades.length && n.grades.length < 3 && !n.grades.some(g => gs.includes(g))) return false;
-      if(!Array.isArray(n.grades) && n.grade && !gs.includes(n.grade)) return false;
+      if(Array.isArray(n.audienceGrades)){
+        if(n.audienceGrades.length && !n.audienceGrades.some(g => gs.includes(g))) return false;
+      } else {
+        if(Array.isArray(n.grades) && n.grades.length && n.grades.length < 3 && !n.grades.some(g => gs.includes(g))) return false;
+        if(!Array.isArray(n.grades) && n.grade && !gs.includes(n.grade)) return false;
+      }
     }
     return true;
   }
@@ -1177,11 +1234,17 @@ function notifForMe(n){
 }
 function alertForMe(a){
   if(ROLE === "school") return true;
-  if(Array.isArray(a.audience) && a.audience.length && !a.audience.includes(me.role)) return false;
+  const roles = Array.isArray(a.audienceRoles) && a.audienceRoles.length
+    ? a.audienceRoles : a.audience;
+  if(Array.isArray(roles) && roles.length && !roles.includes(me.role)) return false;
   if(me.role !== "teacher"){
     const gs = me.role === "parent" ? parentGrades(me) : [myGrade()];
-    if(Array.isArray(a.grades) && a.grades.length && a.grades.length < 3 && !a.grades.some(g => gs.includes(g))) return false;
-    if(!Array.isArray(a.grades) && a.grade && !gs.includes(a.grade)) return false;
+    if(Array.isArray(a.audienceGrades)){
+      if(a.audienceGrades.length && !a.audienceGrades.some(g => gs.includes(g))) return false;
+    } else {
+      if(Array.isArray(a.grades) && a.grades.length && a.grades.length < 3 && !a.grades.some(g => gs.includes(g))) return false;
+      if(!Array.isArray(a.grades) && a.grade && !gs.includes(a.grade)) return false;
+    }
   }
   return true;
 }
@@ -1241,7 +1304,7 @@ async function refreshAll(first){
   try{
     const canSeeExit = ROLE === "parent" || ROLE === "school";
     const jobs = [fsList("schedules"), fsList("exams"), fsList("holidays"), fsList("alerts"),
-                  canSeeExit ? fsGet("/meta/exit") : Promise.resolve(null)];
+                  canSeeExit ? fsGet("/meta/exit").catch(()=>null) : Promise.resolve(null)];
     let notifJob, msgJob, usersJob = Promise.resolve([]);
     if(ROLE === "school"){
       notifJob = fsList("notifications");
@@ -1289,7 +1352,7 @@ async function refreshAll(first){
       await Promise.all([...jobs, notifJob, msgJob, usersJob, receiptsJob, resultsJob, homeworkJob]);
     // إعلان الخروج بعد الساعة 2 ظهرًا يختفي من الواجهة، وتحذفه
     // الإدارة فعليًا (meta/exit وإشعاره) عند أول مزامنة بعد انتهائه.
-    const exitLive = exit && exit.active && !exitIsExpired(exit) ? exit : null;
+    const exitLive = exit && exit.active && !exitIsExpired(exit) && exitForMe(exit) ? exit : null;
     if(exit && exit.active && exitIsExpired(exit) && ROLE === "school")
       fsDelete("meta", "exit").catch(()=>{});
     const liveNotifs = notifications.filter(n=>!notifIsExpired(n));
@@ -1320,7 +1383,7 @@ function detectNew(first){
   }
   seenNotifs = ids;
   const at = db.exit ? db.exit.at : null;
-  if(ROLE === "parent" && at && at !== seenExitAt) notify("إعلان خروج الطلبة", db.exit.body, true);
+  if(ROLE === "parent" && at && at !== seenExitAt && exitForMe(db.exit)) notify("إعلان خروج الطلبة", db.exit.body, true);
   seenExitAt = at;
   if(typeof v26DetectNew === "function") v26DetectNew(first);
 }
@@ -1345,11 +1408,10 @@ function audienceLabel(n){
     const u = db.users.find(x => x.id === n.target.slice(8));
     return "خاص" + (u ? ": " + u.name : "");
   }
-  const names = {student:"الطلاب", parent:"أولياء الأمور", teacher:"المعلمون"};
-  let t = Array.isArray(n.audience) && n.audience.length
-    ? n.audience.map(r=>names[r]||r).join(" و") : "الجميع";
-  const gl = gradesLabel(n); if(gl) t += " — " + gl;
-  return t;
+  if((Array.isArray(n.audienceRoles) && n.audienceRoles.length) ||
+     (Array.isArray(n.audience) && n.audience.length))
+    return itemAudienceLabel(n);
+  return "الجميع";
 }
 function targetLabel(n){ return audienceLabel(n); }
 function emptyBox(icon, text){
@@ -1382,8 +1444,8 @@ function render(){
   if(ROLE==="school"){ renderManage(); renderUsers(); }
 }
 function exitBanner(){
-  if((ROLE !== "parent" && ROLE !== "school") || !db.exit || exitIsExpired(db.exit)) return "";
-  return '<div class="urgent-banner"><span class="ub-ic">'+ICONS.door+'</span><div class="ub-tx"><b>إعلان خروج الطلبة</b><small>'+esc(db.exit.body)+' — '+fmt(db.exit.at)+' · يُحذف تلقائيًا الساعة 2:00 ظهرًا ('+fmt(new Date(exitExpiresAt(db.exit)).toISOString())+')</small></div><span class="ub-dot"></span></div>';
+  if((ROLE !== "parent" && ROLE !== "school") || !db.exit || exitIsExpired(db.exit) || !exitForMe(db.exit)) return "";
+  return '<div class="urgent-banner"><span class="ub-ic">'+ICONS.door+'</span><div class="ub-tx"><b>إعلان خروج الطلبة</b><small>'+(exitGrades(db.exit).length ? 'الصفوف الخارجة: '+esc(exitGradesLabel(db.exit))+'. ' : '')+esc(db.exit.body)+' — '+fmt(db.exit.at)+' · يُحذف تلقائيًا الساعة 2:00 ظهرًا ('+fmt(new Date(exitExpiresAt(db.exit)).toISOString())+')</small></div><span class="ub-dot"></span></div>';
 }
 function renderHome(){
   const g = myGrade();
@@ -1409,12 +1471,12 @@ function renderHome(){
   setTxt("#statParents", db.users.filter(u=>u.role==="parent").length);
   setTxt("#statTeachers", db.users.filter(u=>u.role==="teacher").length);
   if($("#homeAlerts")) $("#homeAlerts").innerHTML = db.alerts.filter(alertForMe).length ? db.alerts.filter(alertForMe).slice().reverse().map(a =>
-    '<div class="item alert-item">'+ic("alert","chip warn")+'<div class="item-tx"><h4>'+esc(a.title)+' <span class="tag">'+esc(gradesLabel(a) || gradeLabel(a.grade))+'</span></h4><p>'+esc(a.body)+'</p><p class="muted">'+esc([a.date, a.time].filter(Boolean).join(" — "))+'</p></div>'+
-    (ROLE==="school" ? '<button class="btn small danger" data-del="alerts:'+a.id+'">حذف</button>' : "")+'</div>').join("")
+    '<div class="item alert-item">'+ic("alert","chip warn")+'<div class="item-tx"><h4>'+esc(a.title)+' <span class="tag">'+esc(itemAudienceLabel(a))+'</span></h4><p>'+esc(a.body)+'</p><p class="muted">'+esc([a.date, a.time].filter(Boolean).join(" — "))+'</p></div>'+
+    (ROLE==="school" ? '<button class="btn small" data-edit-alert="'+a.id+'">تعديل</button><button class="btn small danger" data-del="alerts:'+a.id+'">حذف</button>' : "")+'</div>').join("")
     : emptyBox("✅","لا تنبيهات تأجيل حاليًا.");
   if($("#homeHolidays")) $("#homeHolidays").innerHTML = db.holidays.length ? db.holidays.map(h =>
-    '<div class="item">'+ic("sun","chip gold")+'<div class="item-tx"><h4>'+esc(h.title)+'</h4><p>'+esc(h.date)+'</p><p class="muted">'+esc(h.note||"")+'</p></div>'+
-    (ROLE==="school" ? '<button class="btn small danger" data-del="holidays:'+h.id+'">حذف</button>' : "")+'</div>').join("")
+    '<div class="item">'+ic("sun","chip gold")+'<div class="item-tx"><h4>'+esc(h.title)+' <span class="tag">'+esc(itemAudienceLabel(h))+'</span></h4><p>'+esc(h.date)+'</p><p class="muted">'+esc(h.note||"")+'</p></div>'+
+    (ROLE==="school" ? '<button class="btn small" data-edit-holiday="'+h.id+'">تعديل</button><button class="btn small danger" data-del="holidays:'+h.id+'">حذف</button>' : "")+'</div>').join("")
     : emptyBox("📅","لا عطل معلنة حاليًا.");
 }
 function myLessons(rows){
@@ -1444,7 +1506,9 @@ function renderScheduleGrid(rows, grade){
       const s = byKey[day+"|"+p];
       if(s){
         const c = subjColor(s.subject);
-        h += '<td><div style="position:relative"><button type="button" class="tt-cell tt-full" style="--sc:'+c+'" data-edit-sched="'+s.id+'" title="تعديل الحصة">' +
+        h += '<td><div style="position:relative"><button type="button" class="tt-cell tt-full" style="--sc:'+c+'" data-edit-sched="'+s.id+'" title="تعديل الحصة — الجمهور: '+
+          esc(itemAudienceLabel(s, ["student","parent","teacher"],
+            s.grade ? [s.grade] : []))+'">' +
           "<b>"+esc(s.subject)+"</b><small>"+esc(s.teacher||"")+'</small><span class="tt-time" dir="ltr">'+esc(s.time||"")+"</span></button>" +
           '<button type="button" class="tt-del" data-del="schedules:'+s.id+'" aria-label="حذف الحصة">×</button></div></td>';
       } else {
@@ -1567,7 +1631,7 @@ function renderManage(){
   const exitStatus = $("#exitStatus");
   const exitLiveNow = db.exit && !exitIsExpired(db.exit);
   if(exitStatus) exitStatus.textContent = exitLiveNow
-    ? "إعلان الخروج قائم الآن، وينتهي ويُحذف تلقائيًا الساعة 2:00 ظهرًا (" + fmt(new Date(exitExpiresAt(db.exit)).toISOString()) + ")."
+    ? (exitGrades(db.exit).length ? "إعلان الخروج قائم الآن لصفوف: " + exitGradesLabel(db.exit) + "، وينتهي ويُحذف تلقائيًا الساعة 2:00 ظهرًا (" : "إعلان الخروج قائم الآن، وينتهي ويُحذف تلقائيًا الساعة 2:00 ظهرًا (") + fmt(new Date(exitExpiresAt(db.exit)).toISOString()) + ")."
     : "لا إعلان خروج قائم الآن. عند إعلانه يبقى حتى الساعة 2:00 ظهرًا ثم يختفي ويُحذف تلقائيًا.";
   const clearExit = $("#clearExitBtn");
   if(clearExit) clearExit.classList.toggle("hidden", !exitLiveNow);
@@ -1594,7 +1658,8 @@ function renderManage(){
       '<div class="item-tx"><h4>'+esc(n.title)+' <span class="tag">'+esc(audienceLabel(n))+"</span></h4><p>"+esc(n.body)+"</p>"+
       (n.image && String(n.image).startsWith("data:image/") ? '<img class="notif-img" src="'+n.image+'" alt="صورة الإعلان">' : "")+
       '<p class="muted">'+fmt(n.at)+'</p></div>'+
-      '<button class="btn small" data-edit-notif="'+n.id+'">تعديل</button>'+
+      (n.kind === "exit" || (n.target && n.target.startsWith("private:"))
+        ? "" : '<button class="btn small" data-edit-notif="'+n.id+'">تعديل</button>')+
       '<button class="btn small danger" data-del="notifications:'+n.id+'">حذف</button></div>').join("")
       : emptyBox("🔔","لا إعلانات منشورة بعد.");
   }
@@ -1678,9 +1743,14 @@ function renderUserDetail(){
 }
 async function pushNotif(title, body, target, urgent, audience, grade, grades, groupId, image, extra){
   const id = uid();
+  const aud = Array.isArray(audience) ? audience.filter(r =>
+    ["student","parent","teacher"].includes(r)) : [];
+  const gr = Array.isArray(grades) ? grades : [];
   await fsCreate("notifications", id,
-    {title, body, target:target||"audience", audience:audience||[], grade:grade||"",
-     grades:grades||[], groupId:groupId||id, image:image||"",
+    {title, body, target:target||"audience", audience:aud, grade:grade||"",
+     grades:gr, groupId:groupId||id, image:image||"",
+     ...(aud.length ? {audienceRoles:aud,
+       audienceGrades:gr.length >= 3 ? [] : gr.slice()} : {}),
      urgent:!!urgent, at:new Date().toISOString(), fromId:me.uid, ...(extra||{})});
   try{ await fsCreate("readReceipts", me.uid + "_" + id,
     {uid:me.uid, notifId:id, at:new Date().toISOString()}); }catch(e){}
@@ -1747,6 +1817,7 @@ async function enterApp(){
   startPolling();
   if(typeof v26AfterEnter === "function") v26AfterEnter();
   toast("مرحبًا بك، "+me.name);
+  maybeShowNotifGuideAfterLogin();
 }
 $("#loginForm").addEventListener("submit", async (e)=>{
   e.preventDefault();
@@ -1865,16 +1936,27 @@ const cs = $("#chatSelect");
 if(cs) cs.addEventListener("change", ()=>{ chatId = cs.value; renderChat(); });
 if(ROLE==="school"){
   $("#exitBtn").addEventListener("click", async ()=>{
-  if(!await appConfirm({title:"إعلان خروج الطلبة", sub:"يُرسل إلى أولياء الأمور فقط", danger:true, body:"سيصل إعلان خروج الطلبة الآن إلى أولياء الأمور لاستلام أبنائهم من بوابة المدرسة، ويبقى حتى الساعة 2:00 ظهرًا ثم يختفي ويُحذف تلقائيًا.", confirmText:"إعلان الخروج الآن"})) return;
+    const grades = GRADES.filter(g =>
+      [...document.querySelectorAll(".grade-check-exit:checked")]
+        .some(c => c.value === g));
+    if(!grades.length){
+      toast("يرجى اختيار صف واحد على الأقل من الصفوف التي خرجت.");
+      return;
+    }
+    const gradesText = grades.map(gradeLabel).join(" و");
+  if(!await appConfirm({title:"إعلان خروج الطلبة", sub:"يُرسل إلى أولياء أمور الصفوف الخارجة فقط", danger:true, body:"الصفوف الخارجة: " + gradesText + ". سيصل الإعلان الآن إلى أولياء أمور أبناء هذه الصفوف فقط لاستلام أبنائهم من بوابة المدرسة، ويبقى حتى الساعة 2:00 ظهرًا ثم يختفي ويُحذف تلقائيًا.", confirmText:"إعلان الخروج الآن"})) return;
     if(me.role!=="admin"){ toast("إعلان الخروج للإدارة فقط."); return; }
     try{
-      const body = "خرج الطلبة الآن، على أولياء الأمور استلام أبنائهم من بوابة المدرسة.";
+      const body = (grades.length >= 3
+        ? "خرج طلبة جميع الصفوف الآن: " + gradesText + "."
+        : "خرج طلبة الصفوف التالية الآن: " + gradesText + ".") +
+        " على أولياء أمورهم استلام أبنائهم من بوابة المدرسة.";
       const at = new Date().toISOString();
       const expiresAt = exitExpiryFor(at).toISOString();
-      await fsPatch("/meta/exit", {active:true, body, at, expiresAt});
-      await pushNotif("إعلان خروج الطلبة", body, "audience", true, ["parent"], "", [], "", "", {kind:"exit", expiresAt});
+      await fsPatch("/meta/exit", {active:true, body, at, expiresAt, grades});
+      await pushNotif("إعلان خروج الطلبة", body, "audience", true, ["parent"], "", grades, "", "", {kind:"exit", expiresAt, grades});
       await refreshAll(false);
-      toast("أُرسل إعلان خروج الطلبة إلى أولياء الأمور، ويُحذف تلقائيًا الساعة 2:00 ظهرًا.");
+      toast("أُرسل إعلان خروج الطلبة إلى أولياء أمور الصفوف الخارجة، ويُحذف تلقائيًا الساعة 2:00 ظهرًا.");
     }catch(e){ toast(e.message); }
   });
   $("#clearExitBtn").addEventListener("click", async ()=>{
@@ -1890,12 +1972,12 @@ if(ROLE==="school"){
   $("#notifForm").addEventListener("submit", async (e)=>{
     e.preventDefault();
     const title=$("#notifTitle").value.trim(), body=$("#notifBody").value.trim();
-    const audience=[...document.querySelectorAll(".aud-check:checked")].map(x=>x.value);
-    const grades=selectedGrades("grade-check-ann","annGradesAll");
+    const aud=readAudience("ann","الإعلان");
+    if(!aud) return;
+    const audience=aud.audienceRoles;
+    const grades=aud.audienceGrades.length ? aud.audienceGrades : GRADES.slice();
     const urgent=$("#annUrgent").checked;
     if(!title||!body) return;
-    if(!audience.length){ toast("يرجى اختيار جمهور الإعلان."); return; }
-    if(!grades.length){ toast("يرجى اختيار صف واحد على الأقل أو جميع الصفوف."); return; }
     try{
       if(editingNotifId){
         const old = db.notifications.find(x=>x.id===editingNotifId);
@@ -1907,14 +1989,13 @@ if(ROLE==="school"){
       } else toast("نُشر الإعلان.");
       const groupId = uid();
       if(grades.length >= 3){
-        await pushNotif(title, body, "audience", urgent, audience, "", grades, groupId, annImageData);
+        await pushNotif(title, body, "audience", urgent, audience, "", grades, groupId, annImageData, aud);
       } else {
         for(const g of grades)
-          await pushNotif(title, body, "audience", urgent, audience, g, grades, groupId, annImageData);
+          await pushNotif(title, body, "audience", urgent, audience, g, grades, groupId, annImageData, aud);
       }
       e.target.reset(); setAnnImage("");
-      document.querySelectorAll(".aud-check").forEach(c=>c.checked=true);
-      setGradeChecks("grade-check-ann","annGradesAll",GRADES,"");
+      resetAudience("ann", ["student","parent","teacher"], []);
       await refreshAll(false);
     }catch(err){ toast(err.message); }
   });
@@ -1929,11 +2010,32 @@ if(ROLE==="school"){
           await notifyChange("schedules", item, "edit");
           editingSchedId=null; const b=$("#schedSubmit"); if(b) b.textContent="إضافة الحصة";
           toast("حُدّثت الحصة.");
-        } else if(coll==="alerts" && Array.isArray(item.grades) && item.grades.length < 3){
-          for(const g of item.grades)
-            await fsCreate(coll, uid(), Object.assign({}, item, {grade:g}));
-          await notifyChange("alerts", item, "add");
-          toast("نُشر التنبيه.");
+        } else if(coll==="holidays" && editingHolidayId){
+          await fsPatch("/holidays/"+editingHolidayId, item);
+          await notifyChange("holidays", item, "edit");
+          editingHolidayId=null;
+          const b=$("#holidaySubmit"); if(b) b.textContent="إضافة العطلة";
+          const c=$("#holidayCancelEdit"); if(c) c.classList.add("hidden");
+          toast("حُدّثت العطلة.");
+        } else if(coll==="alerts"){
+          const wasEditing = !!editingAlertGroupId;
+          if(wasEditing){
+            const old = db.alerts.find(x=>(x.groupId||x.id)===editingAlertGroupId);
+            if(old && old.at) item.at = old.at;
+            for(const x of db.alerts.filter(y=>(y.groupId||y.id)===editingAlertGroupId))
+              await fsDelete("alerts", x.id);
+            editingAlertGroupId=null;
+            const b=$("#alertSubmit"); if(b) b.textContent="نشر التنبيه";
+            const c=$("#alertCancelEdit"); if(c) c.classList.add("hidden");
+          }
+          if(Array.isArray(item.grades) && item.grades.length < 3){
+            for(const g of item.grades)
+              await fsCreate(coll, uid(), Object.assign({}, item, {grade:g}));
+          } else {
+            await fsCreate(coll, uid(), item);
+          }
+          await notifyChange("alerts", item, wasEditing ? "edit" : "add");
+          toast(wasEditing ? "حُدّث التنبيه." : "نُشر التنبيه.");
         } else {
           await fsCreate(coll, uid(), item);
           await notifyChange(coll, item, "add");
@@ -1943,18 +2045,21 @@ if(ROLE==="school"){
         if(coll==="schedules"){
           const gs=f.elements.grade; if(gs) gs.value=schedGrade;
           setSubjectInputValues(f.elements.subject, []);
+          resetAudience("sched", ["student","parent","teacher"], [schedGrade]);
           if(window.__syncAppSelects) window.__syncAppSelects();
           closeSchedFormDialog();
         }
-        if(coll==="alerts"){
-          document.querySelectorAll(".aud-check-alert").forEach(c=>c.checked=true);
-          setGradeChecks("grade-check-alert","alertGradesAll",GRADES,"");
-        }
+        if(coll==="holidays")
+          resetAudience("holiday", ["student","parent","teacher"], []);
+        if(coll==="alerts")
+          resetAudience("alert", ["student","parent","teacher"], []);
         await refreshAll(false);
       }catch(err){ toast(err.message); }
     });
   };
   addForm("#schedForm","schedules", fd=>{
+    const aud = readAudience("sched","الحصة");
+    if(!aud) return null;
     const teacherId = fd.get("teacherId") || "";
     const t = db.users.find(u=>u.id===teacherId);
     if(!t){ toast("يرجى اختيار المعلم من قائمة المعلمين المسجلين."); return null; }
@@ -1964,7 +2069,8 @@ if(ROLE==="school"){
       teacher:t.name,teacherId:t.id,
       teacherSubject:teacherSubjectsLabel(t),
       teacherSubjects:teacherSubjects(t),
-      teacherGrades:teacherGrades(t),time:fd.get("time")};
+      teacherGrades:teacherGrades(t),time:fd.get("time"),
+      audienceRoles:aud.audienceRoles, audienceGrades:aud.audienceGrades};
     const dup = db.schedules.some(x=>x.id!==editingSchedId && x.grade===item.grade &&
       x.day===item.day && +x.period===item.period);
     if(dup){
@@ -1974,12 +2080,21 @@ if(ROLE==="school"){
     return item;
   });
   if(typeof registerExamForm === "function") registerExamForm();
-  addForm("#holidayForm","holidays", fd=>({title:fd.get("title"),date:fd.get("date"),note:fd.get("note")||""}));
+  addForm("#holidayForm","holidays", fd=>{
+    const aud = readAudience("holiday","العطلة");
+    if(!aud) return null;
+    return {title:fd.get("title"),date:fd.get("date"),note:fd.get("note")||"",
+      audienceRoles:aud.audienceRoles, audienceGrades:aud.audienceGrades};
+  });
   addForm("#alertForm","alerts", fd=>{
-    const grades=selectedGrades("grade-check-alert","alertGradesAll");
-    if(!grades.length){ toast("يرجى اختيار صف واحد على الأقل أو جميع الصفوف."); return null; }
+    const aud = readAudience("alert","التنبيه");
+    if(!aud) return null;
+    const grades = aud.audienceGrades.length
+      ? aud.audienceGrades : GRADES.slice();
     return {grades, grade:grades.length>=3?"":grades[0], title:fd.get("title"), body:fd.get("body"),
-      audience:fd.getAll("audience"), date:fd.get("date")||"", time:fd.get("time")||"",
+      audience:aud.audienceRoles,
+      audienceRoles:aud.audienceRoles, audienceGrades:aud.audienceGrades,
+      date:fd.get("date")||"", time:fd.get("time")||"",
       groupId:uid(), at:new Date().toISOString()};
   });
 }
@@ -2004,6 +2119,7 @@ document.addEventListener("click", async (e)=>{
     const f=$("#schedForm");
     if(f){ f.reset(); f.elements.grade.value=schedGrade; f.elements.day.value=day;
       f.elements.period.value=period;
+      resetAudience("sched", ["student","parent","teacher"], [schedGrade]);
       setSubjectInputValues(f.elements.subject, []);
       const b=$("#schedSubmit"); if(b) b.textContent="إضافة الحصة";
       openSchedFormDialog("إضافة حصة: " + gradeLabel(schedGrade) +
@@ -2013,6 +2129,8 @@ document.addEventListener("click", async (e)=>{
   if(es){ const s=db.schedules.find(x=>x.id===es.dataset.editSched); if(!s) return;
     editingSchedId=s.id; const f=$("#schedForm");
     f.elements.grade.value=s.grade; f.elements.day.value=s.day; f.elements.period.value=s.period;
+    setAudience("sched", s, ["student","parent","teacher"],
+      s.grade ? [s.grade] : []);
     setSubjectInputValues(f.elements.subject, subjectsOf(s));
     f.elements.time.value=s.time;
     schedGrade = s.grade;
@@ -2029,11 +2147,15 @@ document.addEventListener("click", async (e)=>{
     return; }
   const en=e.target.closest("[data-edit-notif]");
   if(en){ const n=db.notifications.find(x=>x.id===en.dataset.editNotif); if(!n) return;
+    if(n.kind === "exit" || (n.target && n.target.startsWith("private:"))){
+      toast("إعلان الخروج والإشعارات الخاصة لا تُعدّل من قائمة الإعلانات.");
+      return;
+    }
+    showManagePane("ann");
     editingNotifId=n.id; $("#notifTitle").value=n.title; $("#notifBody").value=n.body;
     setAnnImage(n.image || "");
-    setGradeChecks("grade-check-ann","annGradesAll",n.grades,n.grade);
+    setAudience("ann", n, ["student","parent","teacher"], []);
     $("#annUrgent").checked=!!n.urgent;
-    document.querySelectorAll(".aud-check").forEach(c=>c.checked=(n.audience||[]).includes(c.value));
     $("#notifSubmit").textContent="حفظ تعديل الإعلان";
     $("#notifForm").scrollIntoView({behavior:"smooth"}); return; }
   const b = e.target.closest("[data-del]"); if(!b) return;
@@ -2048,11 +2170,12 @@ document.addEventListener("click", async (e)=>{
       const gid = n ? (n.groupId||n.id) : id;
       for(const x of db[coll].filter(y=>(y.groupId||y.id)===gid))
         await fsDelete(coll, x.id);
+      if(coll==="alerts" && n) await notifyChange("alerts", n, "delete");
     } else {
-      const gone = coll==="schedules" ? db.schedules.find(x=>x.id===id)
-        : coll==="exams" ? db.exams.find(x=>x.id===id) : null;
+      const gone = (db[coll] || []).find(x=>x.id===id) || null;
       await fsDelete(coll, id);
-      if(gone) await notifyChange(coll, gone, "delete");
+      if(gone && ["schedules","exams","holidays","results"].includes(coll))
+        await notifyChange(coll, gone, "delete");
     }
     await refreshAll(false); toast("تم الحذف.");
   }
@@ -2165,6 +2288,9 @@ applyFontSize();
 
 /* ---- الصفوف المتعددة ---- */
 function gradesLabel(n){
+  if(Array.isArray(n.audienceGrades))
+    return n.audienceGrades.length
+      ? n.audienceGrades.map(gradeLabel).join(" و") : "جميع الصفوف";
   if(Array.isArray(n.grades) && n.grades.length)
     return n.grades.length >= 3 ? "جميع الصفوف" : n.grades.map(gradeLabel).join(" و");
   return gradeLabel(n.grade);
@@ -2194,6 +2320,210 @@ function wireGradeChecks(cls, allId){
 }
 wireGradeChecks("grade-check-ann", "annGradesAll");
 wireGradeChecks("grade-check-alert", "alertGradesAll");
+
+/* ===== جمهور كل محتوى منشور =====
+   كل عنصر منشور يحمل audienceRoles (student/parent/teacher
+   بتركيب حر) وaudienceGrades (صفوف مختارة، أو فارغة تعني
+   جميع الصفوف). البيانات القديمة دون الحقلين تُقرأ بجمهورها
+   القديم (audience/grades/grade) أو بالافتراضي لنوعها، ولا
+   تُمس حتى تُعدّل. */
+let editingHolidayId = null, editingAlertGroupId = null;
+function audienceOf(item, fallbackRoles, fallbackGrades){
+  const validRoles = ["student", "parent", "teacher"];
+  let roles = [];
+  if(item && Array.isArray(item.audienceRoles) && item.audienceRoles.length)
+    roles = item.audienceRoles.filter(r => validRoles.includes(r));
+  else if(item && Array.isArray(item.audience) && item.audience.length)
+    roles = item.audience.filter(r => validRoles.includes(r));
+  if(!roles.length)
+    roles = (fallbackRoles && fallbackRoles.length
+      ? fallbackRoles : validRoles).slice();
+  let grades;
+  if(item && Array.isArray(item.audienceGrades))
+    grades = item.audienceGrades.filter(g => GRADES.includes(g));
+  else if(item && Array.isArray(item.grades) && item.grades.length)
+    grades = item.grades.length >= 3 ? []
+      : item.grades.filter(g => GRADES.includes(g));
+  else if(item && item.grade && GRADES.includes(item.grade))
+    grades = [item.grade];
+  else
+    grades = (fallbackGrades || []).filter(g => GRADES.includes(g));
+  return {audienceRoles:roles, audienceGrades:grades};
+}
+function itemAudienceLabel(item, fallbackRoles, fallbackGrades){
+  const a = audienceOf(item, fallbackRoles, fallbackGrades);
+  const names = {student:"الطلاب", parent:"أولياء الأمور",
+                 teacher:"المعلمون"};
+  return a.audienceRoles.map(r => names[r] || r).join(" و") + " — " +
+    (a.audienceGrades.length
+      ? a.audienceGrades.map(gradeLabel).join(" و") : "جميع الصفوف");
+}
+function audienceRoleClass(key){
+  return key === "ann" ? "aud-check" : "aud-check-" + key;
+}
+function readAudience(key, label){
+  const roles = [...document.querySelectorAll(
+    "." + audienceRoleClass(key) + ":checked")].map(x => x.value);
+  if(!roles.length){
+    toast("يرجى اختيار جمهور " + label + ".");
+    return null;
+  }
+  const all = document.getElementById(key + "GradesAll");
+  const grades = all && all.checked ? []
+    : [...document.querySelectorAll(
+        ".grade-check-" + key + ":checked")].map(x => x.value);
+  if(!(all && all.checked) && !grades.length){
+    toast("يرجى اختيار صف واحد على الأقل أو جميع الصفوف لجمهور " +
+          label + ".");
+    return null;
+  }
+  return {audienceRoles:roles, audienceGrades:grades};
+}
+function setAudience(key, item, fallbackRoles, fallbackGrades){
+  const a = audienceOf(item, fallbackRoles, fallbackGrades);
+  document.querySelectorAll("." + audienceRoleClass(key))
+    .forEach(c => c.checked = a.audienceRoles.includes(c.value));
+  const all = document.getElementById(key + "GradesAll");
+  if(all) all.checked = a.audienceGrades.length === 0;
+  document.querySelectorAll(".grade-check-" + key)
+    .forEach(c => c.checked = a.audienceGrades.includes(c.value));
+  return a;
+}
+function resetAudience(key, roles, grades){
+  return setAudience(key,
+    {audienceRoles:roles, audienceGrades:grades}, roles, grades);
+}
+/* صفوف جمهور العنصر المرتبط بصف (حصة/امتحان/نتيجة) تتبع
+   صف العنصر ما دامت مختارة لصفه وحده، فلا يتسع الجمهور
+   لصفوف أخرى دون اختيار صريح من الإدارة. */
+function syncAudienceWithGrade(select, key){
+  if(!select) return;
+  select.addEventListener("change", () => {
+    const prev = select.dataset.audPrev || GRADES[0];
+    const cur = [...document.querySelectorAll(
+      ".grade-check-" + key + ":checked")].map(x => x.value);
+    const all = document.getElementById(key + "GradesAll");
+    if(!(all && all.checked) && cur.length === 1 && cur[0] === prev &&
+       select.value && select.value !== prev){
+      document.querySelectorAll(".grade-check-" + key)
+        .forEach(c => c.checked = c.value === select.value);
+    }
+    if(select.value) select.dataset.audPrev = select.value;
+  });
+}
+function initAudiencePickers(){
+  wireGradeChecks("grade-check-exam", "examGradesAll");
+  wireGradeChecks("grade-check-holiday", "holidayGradesAll");
+  wireGradeChecks("grade-check-result", "resultGradesAll");
+  wireGradeChecks("grade-check-sched", "schedGradesAll");
+  const schedForm = $("#schedForm"), examForm = $("#examForm");
+  syncAudienceWithGrade(
+    schedForm && schedForm.elements.grade, "sched");
+  syncAudienceWithGrade(
+    examForm && examForm.elements.grade, "exam");
+  syncAudienceWithGrade($("#resultGrade"), "result");
+  const resultStudent = $("#resultStudent");
+  if(resultStudent) resultStudent.addEventListener("change", () => {
+    const stu = db.users.find(u => u.id === resultStudent.value);
+    const gradeSel = $("#resultGrade");
+    if(stu && gradeSel && stu.grade && gradeSel.value !== stu.grade){
+      const prev = gradeSel.value || GRADES[0];
+      gradeSel.value = stu.grade;
+      gradeSel.dataset.audPrev = stu.grade;
+      const cur = [...document.querySelectorAll(
+        ".grade-check-result:checked")].map(x => x.value);
+      const all = document.getElementById("resultGradesAll");
+      if(!(all && all.checked) && cur.length === 1 && cur[0] === prev)
+        document.querySelectorAll(".grade-check-result")
+          .forEach(c => c.checked = c.value === stu.grade);
+      if(window.__syncAppSelects) window.__syncAppSelects();
+    }
+  });
+  const holidayCancel = $("#holidayCancelEdit");
+  if(holidayCancel) holidayCancel.addEventListener("click", () => {
+    editingHolidayId = null;
+    const f = $("#holidayForm");
+    if(f) f.reset();
+    resetAudience("holiday", ["student", "parent", "teacher"], []);
+    const b = $("#holidaySubmit");
+    if(b) b.textContent = "إضافة العطلة";
+    holidayCancel.classList.add("hidden");
+  });
+  const alertCancel = $("#alertCancelEdit");
+  if(alertCancel) alertCancel.addEventListener("click", () => {
+    editingAlertGroupId = null;
+    const f = $("#alertForm");
+    if(f) f.reset();
+    resetAudience("alert", ["student", "parent", "teacher"], []);
+    const b = $("#alertSubmit");
+    if(b) b.textContent = "نشر التنبيه";
+    alertCancel.classList.add("hidden");
+  });
+}
+/* إشعار نتيجة: خاص بالطالب وأولياء أمره إن كانوا في
+   جمهورها وصفوفها، وجمهوري للمعلمين إن اختيروا، ولا
+   يصل من خرج من الجمهور. */
+async function resultNotify(item, title, body){
+  const a = audienceOf(item, ["student", "parent"],
+    item.grade ? [item.grade] : []);
+  const gradeOk = !a.audienceGrades.length ||
+    a.audienceGrades.includes(item.grade);
+  if(gradeOk && a.audienceRoles.includes("student") && item.studentId)
+    await pushNotif(title, body, "private:" + item.studentId, false);
+  if(gradeOk && a.audienceRoles.includes("parent"))
+    for(const pid of (item.parentIds || []))
+      await pushNotif(title, body, "private:" + pid, false);
+  if(a.audienceRoles.includes("teacher"))
+    await pushNotif(title, body, "audience", false, ["teacher"],
+      item.grade || "",
+      a.audienceGrades.length ? a.audienceGrades : GRADES.slice(),
+      "", "", {audienceRoles:["teacher"],
+               audienceGrades:a.audienceGrades});
+}
+document.addEventListener("click", (e) => {
+  const eh = e.target.closest ? e.target.closest("[data-edit-holiday]") : null;
+  if(eh){
+    const item = db.holidays.find(x => x.id === eh.dataset.editHoliday);
+    if(!item) return;
+    editingHolidayId = item.id;
+    showManagePane("holiday");
+    tab = "manage"; render();
+    const f = $("#holidayForm");
+    if(!f) return;
+    f.elements.title.value = item.title || "";
+    f.elements.date.value = item.date || "";
+    f.elements.note.value = item.note || "";
+    setAudience("holiday", item, ["student", "parent", "teacher"], []);
+    const b = $("#holidaySubmit");
+    if(b) b.textContent = "حفظ تعديل العطلة";
+    const c = $("#holidayCancelEdit");
+    if(c) c.classList.remove("hidden");
+    f.scrollIntoView({behavior:"smooth"});
+    return;
+  }
+  const ea = e.target.closest ? e.target.closest("[data-edit-alert]") : null;
+  if(ea){
+    const item = db.alerts.find(x => x.id === ea.dataset.editAlert);
+    if(!item) return;
+    editingAlertGroupId = item.groupId || item.id;
+    showManagePane("alert");
+    tab = "manage"; render();
+    const f = $("#alertForm");
+    if(!f) return;
+    f.elements.title.value = item.title || "";
+    f.elements.body.value = item.body || "";
+    f.elements.date.value = item.date || "";
+    f.elements.time.value = item.time || "";
+    setAudience("alert", item, ["student", "parent", "teacher"], []);
+    const b = $("#alertSubmit");
+    if(b) b.textContent = "حفظ تعديل التنبيه";
+    const c = $("#alertCancelEdit");
+    if(c) c.classList.remove("hidden");
+    f.scrollIntoView({behavior:"smooth"});
+  }
+});
+
+initAudiencePickers();
 
 /* ---- منتقي التاريخ والساعة المنبثق ---- */
 const AR_MONTHS = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
@@ -2749,7 +3079,9 @@ const TERM_AR = {first:"الفصل الدراسي الأول", second:"الفص�
 const RESULT_AR = {pass:"ناجح", second:"له دور ثانٍ"};
 function resultCard(r, admin){
   return '<div class="item result-card"><div class="item-tx"><h4>'+esc(r.studentName)+
-    ' <span class="tag">'+esc(gradeLabel(r.grade))+'</span></h4>'+
+    ' <span class="tag">'+esc(gradeLabel(r.grade))+'</span>'+
+    (admin ? ' <span class="tag">'+esc(itemAudienceLabel(r,
+      ["student","parent"], r.grade ? [r.grade] : []))+'</span>' : '')+'</h4>'+
     '<p>'+esc(TERM_AR[r.term]||r.term)+'</p>'+
     '<p><span class="result-status '+(r.status==="pass"?"pass":"second")+'">'+
     esc(RESULT_AR[r.status]||r.status)+'</span></p>'+
@@ -2805,6 +3137,8 @@ if(_rf) _rf.addEventListener("submit", async (e)=>{
   const name = stu ? stu.name : $("#resultName").value.trim();
   const grade = stu ? stu.grade : $("#resultGrade").value;
   if(!name){ toast("اختر الطالب من المسجلين أو اكتب اسمه."); return; }
+  const aud = readAudience("result","النتيجة");
+  if(!aud) return;
   const term = $("#resultTerm").value, status = $("#resultStatus").value;
   const parents = db.users.filter(u=>u.role==="parent" &&
     parentChildren(u).some(c =>
@@ -2812,6 +3146,7 @@ if(_rf) _rf.addEventListener("submit", async (e)=>{
       (c.grade===grade && (c.name||"").trim() === name.trim())));
   const item = {studentId: stu ? stu.id : "", studentName:name, grade, term, status,
     note: $("#resultNote").value.trim(),
+    audienceRoles:aud.audienceRoles, audienceGrades:aud.audienceGrades,
     parentIds: parents.map(p=>p.id), at:new Date().toISOString()};
   try{
     if(editingResultId){
@@ -2824,14 +3159,16 @@ if(_rf) _rf.addEventListener("submit", async (e)=>{
     }
     const title = "نتيجة " + TERM_AR[term];
     const body = name + " — " + gradeLabel(grade) + ": " + RESULT_AR[status] + ".";
-    if(stu) await pushNotif(title, body, "private:"+stu.id, false);
-    for(const p of parents) await pushNotif(title, body, "private:"+p.id, false);
-    e.target.reset(); await refreshAll(false);
+    await resultNotify(item, title, body);
+    e.target.reset();
+    resetAudience("result", ["student","parent"], [GRADES[0]]);
+    await refreshAll(false);
   }catch(err){ toast(err.message); }
 });
 document.addEventListener("click", (e)=>{
   const er = e.target.closest("[data-edit-result]"); if(!er) return;
   const r = (db.results||[]).find(x=>x.id===er.dataset.editResult); if(!r) return;
+  showManagePane("results");
   editingResultId = r.id;
   $("#resultStudent").value = r.studentId || "";
   $("#resultName").value = r.studentName || "";
@@ -2839,6 +3176,8 @@ document.addEventListener("click", (e)=>{
   $("#resultTerm").value = r.term || "first";
   $("#resultStatus").value = r.status || "pass";
   $("#resultNote").value = r.note || "";
+  setAudience("result", r, ["student","parent"],
+    r.grade ? [r.grade] : []);
   $("#resultSubmit").textContent = "حفظ تعديل النتيجة";
   $("#resultForm").scrollIntoView({behavior:"smooth"});
 });
@@ -2889,7 +3228,18 @@ if(_annImgRm) _annImgRm.addEventListener("click", ()=>{
   setAnnImage(""); if(_annImg) _annImg.value = "";
 });
 
-/* إشعار لأي جديد أو تعديل: جدول وامتحان وعطلة وتنبيه */
+/* إشعار لأي جديد أو تعديل أو حذف: يصل جمهور العنصر
+   وحده (audienceRoles وaudienceGrades)، مع الحقلين
+   القديمين audience وgrades توافقًا مع القواعد ومدرستي. */
+async function notifyAudience(title, body, item, urgent,
+                              fallbackRoles, fallbackGrades){
+  const a = audienceOf(item, fallbackRoles, fallbackGrades);
+  await pushNotif(title, body, "audience", !!urgent, a.audienceRoles,
+    a.audienceGrades.length === 1 ? a.audienceGrades[0] : "",
+    a.audienceGrades.length ? a.audienceGrades : GRADES.slice(),
+    "", "", a);
+  return a;
+}
 async function notifyChange(kind, item, action){
   try{
     if(kind === "schedules"){
@@ -2897,22 +3247,31 @@ async function notifyChange(kind, item, action){
         : action === "edit" ? "تعديل في جدول الحصص" : "حصة جديدة في الجدول";
       const body = gradeLabel(item.grade) + " — يوم " + item.day + "، الحصة " + item.period +
         ": " + item.subject + (item.time ? " (" + item.time + ")" : "") + ".";
-      await pushNotif(title, body, "audience", false, ["student","parent"], item.grade, [item.grade]);
-      if(item.teacherId) await pushNotif(title, body, "private:"+item.teacherId, false);
+      await notifyAudience(title, body, item, false,
+        ["student","parent","teacher"],
+        item.grade ? [item.grade] : []);
     } else if(kind === "exams"){
-      await pushNotif(action === "delete" ? "حُذف امتحان من الجدول"
+      await notifyAudience(action === "delete" ? "حُذف امتحان من الجدول"
         : action === "edit" ? "تعديل في جدول الامتحانات"
         : "امتحان جديد معلن",
         item.subject + " — " + gradeLabel(item.grade) + "، " + item.date + " الساعة " + item.time + ".",
-        "audience", false, ["student","parent","teacher"], item.grade, [item.grade]);
+        item, false, ["student","parent","teacher"],
+        item.grade ? [item.grade] : []);
     } else if(kind === "holidays"){
-      await pushNotif("عطلة معلنة", item.title + " — " + item.date + ".",
-        "audience", false, ["student","parent","teacher"], "", GRADES.slice());
+      await notifyAudience(action === "delete" ? "حُذفت عطلة معلنة"
+        : action === "edit" ? "تعديل عطلة معلنة" : "عطلة معلنة",
+        item.title + " — " + item.date + ".",
+        item, false, ["student","parent","teacher"], []);
     } else if(kind === "alerts"){
-      await pushNotif(item.title, item.body, "audience", true,
-        item.audience && item.audience.length ? item.audience : ["student","parent","teacher"],
-        item.grades && item.grades.length < 3 ? item.grades[0] : "",
-        item.grades && item.grades.length ? item.grades : GRADES.slice());
+      await notifyAudience(action === "delete" ? "حُذف تنبيه تأجيل"
+        : item.title,
+        action === "delete" ? item.title + " — " + item.body : item.body,
+        item, action !== "delete",
+        ["student","parent","teacher"], []);
+    } else if(kind === "results" && action === "delete"){
+      await resultNotify(item,
+        "حُذفت نتيجة " + (TERM_AR[item.term] || item.term || ""),
+        item.studentName + " — " + gradeLabel(item.grade) + ".");
     }
   }catch(e){ /* الإشعار لا يعطّل العملية الأصلية */ }
 }
@@ -3402,6 +3761,232 @@ if(_bgExactBtn) _bgExactBtn.addEventListener("click", ()=>{
   setTimeout(syncBgCard, 1500);
 });
 setInterval(syncBgCard, 15000);
+
+/* ===== شاشة تشغيل الإشعارات خطوة خطوة =====
+   تظهر مرة واحدة بعد تسجيل الدخول بنجاح ودخول التطبيق
+   (لا عند بداية الفتح ولا قبل الدخول)، لأن أكثر الناس
+   لا يعرفون خطوات الإشعارات. كل خطوة بحالتها الحقيقية
+   من الهاتف وزر يفتح إعدادها مباشرة، وزر اختبار إشعار
+   وزر تخطي الآن، وتعود الشاشة من بطاقة حالة الإشعارات
+   في الإعدادات. في المتصفح خطوة واحدة: السماح بإشعارات
+   المتصفح. إغلاقها أو تخطيها يحفظ أنها شوهدت فلا تعود
+   من نفسها. */
+const NOTIF_GUIDE_KEY = "alshaqqa-notif-guide-v1";
+let _notifGuideTimer = null;
+function notifGuideNative(){
+  return !!(window.AndroidBridge && AndroidBridge.notifyStatus);
+}
+function notifGuideStatus(){
+  if(notifGuideNative()){
+    try{ return JSON.parse(AndroidBridge.notifyStatus()); }catch(e){}
+    return null;
+  }
+  if(!("Notification" in window)) return {web:"unsupported"};
+  return {web:Notification.permission};
+}
+function notifGuideSteps(st){
+  if(!notifGuideNative()){
+    const web = st ? st.web : "default";
+    return [{
+      id:"web", title:"السماح بإشعارات المتصفح",
+      body:"اضغط الزر ووافق على «السماح» حتى يظهر لك إشعار عند وصول جديد أثناء استعمالك الموقع من المتصفح. إن رفضتها من قبل ففعّلها من إعدادات الموقع في المتصفح، من أيقونة القفل أو الإعدادات بجانب عنوان الموقع. ولتصلك الإشعارات والتطبيق مغلق تمامًا، نزّل تطبيق المدرسة على هاتفك وفعّل خطواته.",
+      done:web === "granted",
+      status:web === "granted" ? "مفعّلة"
+        : web === "denied" ? "مرفوضة في المتصفح"
+        : web === "unsupported" ? "متصفحك لا يدعم الإشعارات"
+        : "غير مفعّلة بعد",
+      btn:"السماح بإشعارات المتصفح",
+      hideBtn:web === "granted" || web === "unsupported"
+    }];
+  }
+  const s = st || {};
+  return [
+    {id:"perm", title:"السماح بالإشعارات",
+     body:"حتى يظهر الإشعار على شاشة هاتفك عند وصول إعلان أو رسالة أو خروج الطلبة. اضغط الزر ووافق على «السماح»، وإن لم تظهر نافذة الموافقة ففعّل الإشعارات لهذا التطبيق من إعدادات الهاتف.",
+     done:!!s.allowed,
+     status:s.allowed ? "مفعّلة" : "غير مفعّلة بعد",
+     btn:"تفعيل إذن الإشعارات", hideBtn:!!s.allowed},
+    {id:"battery", title:"تعطيل توفير البطارية لهذا التطبيق",
+     body:"بعض الهواتف، خصوصًا سامسونج، توقف التطبيق في الخلفية لتوفير البطارية فتتأخر الإشعارات أو لا تصل والتطبيق مغلق. اضغط الزر ووافق على استثناء هذا التطبيق من توفير البطارية في نافذة النظام، وإن لم تظهر النافذة فافتح إعدادات البطارية واختر «غير مقيد» أو «لا تحسين» لهذا التطبيق.",
+     done:!!s.batteryExempt,
+     status:s.batteryExempt ? "معطّل لهذا التطبيق" : "غير معطّل بعد",
+     btn:"طلب استثناء توفير البطارية", hideBtn:!!s.batteryExempt,
+     btn2:"فتح إعدادات البطارية في الهاتف"},
+    {id:"exact", title:"السماح بالمنبّهات الدقيقة",
+     body:"حتى يفحص التطبيق الجديد في موعده كل دقيقة حتى وهاتفك نائم، فلا يتأخر الإشعار. اضغط الزر وفعّل «السماح بتعيين المنبّهات والتذكيرات» لهذا التطبيق في إعدادات الهاتف، ثم ارجع إلى هنا.",
+     done:!!s.exactAlarm,
+     status:s.exactAlarm ? "مفعّلة" : "غير مفعّلة بعد",
+     btn:"تفعيل المنبّه الدقيق في الهاتف", hideBtn:!!s.exactAlarm}
+  ];
+}
+function notifGuideRender(){
+  const sheet = document.getElementById("notifGuideSheet");
+  if(!sheet) return;
+  const steps = notifGuideSteps(notifGuideStatus());
+  const allDone = steps.every(s => s.done);
+  sheet.innerHTML =
+    '<div class="app-sheet-head"><h3>تشغيل الإشعارات خطوة خطوة</h3>' +
+    '<p>' + (notifGuideNative()
+      ? "ثلاث خطوات بسيطة مرة واحدة، حتى تصلك إعلانات المدرسة ورسائلها وإعلان خروج الطلبة حتى والتطبيق مغلق. افعل كل خطوة بزرها، وحالتها تتحدث هنا وحدها عند رجوعك."
+      : "خطوة بسيطة مرة واحدة، حتى يصلك إشعار عند وصول جديد أثناء استعمالك الموقع من المتصفح.") +
+    '</p></div>' +
+    '<div class="app-sheet-body notif-guide-body">' +
+    steps.map((s, i) =>
+      '<div class="notif-step' + (s.done ? " done" : "") + '">' +
+      '<div class="notif-step-head"><span class="notif-step-num">' +
+      (s.done ? "✓" : (i + 1)) + '</span><b>' + esc(s.title) + '</b>' +
+      '<span class="notif-step-state">' + esc(s.status) + '</span></div>' +
+      '<p class="muted">' + esc(s.body) + '</p>' +
+      (s.hideBtn ? "" :
+        '<button type="button" class="btn big" data-guide-step="' +
+        s.id + '">' + esc(s.btn) + '</button>') +
+      (s.btn2 && !s.done ?
+        '<button type="button" class="btn big" data-guide-step="' +
+        s.id + '2" style="margin-top:8px">' + esc(s.btn2) +
+        '</button>' : "") +
+      '</div>').join("") +
+    (allDone
+      ? '<p class="notif-guide-alldone">✓ كل الخطوات مفعّلة. جرّب زر اختبار الإشعار، ثم أغلق هذه الشاشة وتابع استعمال التطبيق.</p>'
+      : '<p class="muted">يمكنك تخطيها الآن وإكمالها لاحقًا من الإعدادات، من بطاقة «حالة الإشعارات والتطبيق مغلق»، لكن الإشعارات قد تتأخر أو لا تصل حتى تكملها.</p>') +
+    '</div>' +
+    '<div class="app-sheet-actions">' +
+    '<button type="button" class="btn" id="notifGuideTest">اختبار إشعار</button>' +
+    '<button type="button" class="btn primary" id="notifGuideSkip">' +
+    (allDone ? "تم، إغلاق" : "تخطي الآن") + '</button></div>';
+  sheet.querySelectorAll("[data-guide-step]").forEach(b =>
+    b.addEventListener("click", () => notifGuideAction(b.dataset.guideStep)));
+  document.getElementById("notifGuideTest")
+    .addEventListener("click", notifGuideTest);
+  document.getElementById("notifGuideSkip")
+    .addEventListener("click", closeNotifGuide);
+}
+function notifGuideAction(id){
+  try{
+    if(id === "web"){
+      if("Notification" in window && Notification.requestPermission){
+        const p = Notification.requestPermission();
+        if(p && p.then) p.then(() => notifGuideRender());
+      }
+    } else if(id === "perm"){
+      if(AndroidBridge.requestNotificationPermission)
+        AndroidBridge.requestNotificationPermission();
+      else if(AndroidBridge.openNotificationSettings)
+        AndroidBridge.openNotificationSettings();
+    } else if(id === "battery"){
+      if(AndroidBridge.requestBatteryExemption){
+        AndroidBridge.requestBatteryExemption();
+        toast("وافق على استثناء التطبيق من توفير البطارية في نافذة النظام.");
+      }
+    } else if(id === "battery2"){
+      if(AndroidBridge.openBatterySettings)
+        AndroidBridge.openBatterySettings();
+    } else if(id === "exact"){
+      if(AndroidBridge.openExactAlarmSettings){
+        AndroidBridge.openExactAlarmSettings();
+        toast("فعّل السماح بالمنبّهات الدقيقة لهذا التطبيق، ثم ارجع إلى هنا.");
+      }
+    }
+  }catch(e){}
+  setTimeout(notifGuideRender, 1200);
+  setTimeout(notifGuideRender, 3000);
+}
+function notifGuideTest(){
+  try{
+    if(notifGuideNative() && AndroidBridge.testNotification){
+      AndroidBridge.testNotification();
+      toast("أُرسل إشعار تجريبي. إن لم يظهر فأكمل الخطوات أعلاه، خصوصًا السماح بالإشعارات.");
+    } else if("Notification" in window &&
+              Notification.permission === "granted"){
+      new Notification("إشعار تجريبي",
+        {body:"إشعارات المتصفح تعمل. ستصلك إعلانات المدرسة ورسائلها هنا."});
+      toast("أُرسل إشعار تجريبي من المتصفح.");
+    } else {
+      toast("اسمح بإشعارات المتصفح أولًا من الخطوة أعلاه، ثم جرّب الاختبار.");
+    }
+  }catch(e){}
+  setTimeout(notifGuideRender, 600);
+}
+function openNotifGuide(){
+  let o = document.getElementById("notifGuideOverlay");
+  if(!o){
+    if(!document.getElementById("notifGuideStyle")){
+      const style = document.createElement("style");
+      style.id = "notifGuideStyle";
+      style.textContent =
+        ".notif-guide-overlay{position:fixed;inset:0;z-index:150;" +
+        "background:rgba(8,18,32,.55);backdrop-filter:blur(3px);" +
+        "display:flex;align-items:center;justify-content:center;padding:14px}" +
+        ".notif-guide-overlay.hidden{display:none!important}" +
+        ".notif-guide-sheet{background:var(--card);color:var(--ink);" +
+        "border-radius:26px;width:100%;max-width:460px;max-height:92vh;" +
+        "display:flex;flex-direction:column;overflow:hidden;" +
+        "box-shadow:0 28px 70px rgba(0,0,0,.4);animation:appPop .22s ease}" +
+        ".notif-guide-body{overflow-y:auto;padding-bottom:14px}" +
+        ".notif-step{border:1.5px solid var(--line);border-radius:18px;" +
+        "padding:14px;margin:0 0 12px}" +
+        ".notif-step.done{border-color:#16a34a}" +
+        ".notif-step-head{display:flex;align-items:center;gap:9px}" +
+        ".notif-step-num{width:30px;height:30px;border-radius:50%;" +
+        "background:var(--grad);color:#fff;font-weight:800;flex:none;" +
+        "display:inline-flex;align-items:center;justify-content:center}" +
+        ".notif-step.done .notif-step-num{background:#16a34a}" +
+        ".notif-step-state{margin-inline-start:auto;font-size:12.5px;" +
+        "font-weight:800;color:var(--muted);text-align:end}" +
+        ".notif-step.done .notif-step-state{color:#16a34a}" +
+        ".notif-step p{margin:8px 0 10px}" +
+        ".notif-guide-alldone{color:#16a34a;font-weight:800}";
+      document.head.appendChild(style);
+    }
+    o = document.createElement("div");
+    o.id = "notifGuideOverlay";
+    o.className = "notif-guide-overlay hidden";
+    o.innerHTML = '<div class="notif-guide-sheet" id="notifGuideSheet" ' +
+      'role="dialog" aria-modal="true" ' +
+      'aria-label="تشغيل الإشعارات خطوة خطوة"></div>';
+    document.body.appendChild(o);
+  }
+  notifGuideRender();
+  o.classList.remove("hidden");
+  clearInterval(_notifGuideTimer);
+  _notifGuideTimer = setInterval(() => {
+    const ov = document.getElementById("notifGuideOverlay");
+    if(ov && !ov.classList.contains("hidden")) notifGuideRender();
+    else clearInterval(_notifGuideTimer);
+  }, 2000);
+}
+function closeNotifGuide(){
+  const o = document.getElementById("notifGuideOverlay");
+  if(o) o.classList.add("hidden");
+  clearInterval(_notifGuideTimer);
+  try{ localStorage.setItem(NOTIF_GUIDE_KEY, "seen"); }catch(e){}
+  syncBgCard();
+}
+/* عودة الشاشة من بطاقة حالة الإشعارات في الإعدادات */
+const _bgGuideBtn = document.getElementById("bgGuideBtn");
+if(_bgGuideBtn) _bgGuideBtn.addEventListener("click", openNotifGuide);
+/* عند الرجوع من إعدادات الهاتف تتحدث حالة الخطوات فورًا */
+document.addEventListener("visibilitychange", () => {
+  const o = document.getElementById("notifGuideOverlay");
+  if(!document.hidden && o && !o.classList.contains("hidden"))
+    notifGuideRender();
+});
+/* بعد تسجيل الدخول بنجاح ودخول التطبيق فقط، مرة واحدة:
+   لا تظهر عند بداية الفتح ولا قبل الدخول. تُستدعى من
+   نهاية enterApp بعد ظهور التطبيق للمستخدم، فمن لم
+   يسجّل دخوله بعد لا يراها، ومن رآها وأغلقها أو
+   تخطاها لا تعود له من نفسها. */
+function maybeShowNotifGuideAfterLogin(){
+  if(window._notifGuideAfterLoginScheduled) return;
+  let seen = false;
+  try{ seen = localStorage.getItem(NOTIF_GUIDE_KEY) === "seen"; }catch(e){}
+  if(seen) return;
+  window._notifGuideAfterLoginScheduled = true;
+  setTimeout(() => {
+    window._notifGuideAfterLoginScheduled = false;
+    openNotifGuide();
+  }, 600);
+}
+
 const _bgToggle = $("#bgNotifyToggle");
 if(_bgToggle) _bgToggle.addEventListener("change", ()=>{
   try{ localStorage.setItem(BG_KEY, _bgToggle.checked ? "on" : "off"); }catch(e){}
@@ -4564,7 +5149,9 @@ function renderExamGrid(grade, editable){
           return editable
             ? '<div style="position:relative">' +
               '<button type="button" class="tt-cell tt-full" style="--sc:' + c +
-              '" data-edit-exam="' + e.id + '" title="تعديل الامتحان">' +
+              '" data-edit-exam="' + e.id + '" title="تعديل الامتحان — الجمهور: ' +
+              esc(itemAudienceLabel(e, ["student","parent","teacher"],
+                e.grade ? [e.grade] : [])) + '">' +
               inner + "</button>" +
               '<button type="button" class="tt-del" data-del="exams:' + e.id +
               '" aria-label="حذف الامتحان">×</button></div>'
@@ -4605,10 +5192,12 @@ function renderExams(){
   $("#examsList").innerHTML = renderExamGrid(examGridGrade(), editable);
   $("#holidaysList").innerHTML = db.holidays.length ? db.holidays.map(h =>
     '<div class="item">' + ic("sun","chip gold") +
-    '<div class="item-tx"><h4>' + esc(h.title) + "</h4><p>" + esc(h.date) +
+    '<div class="item-tx"><h4>' + esc(h.title) + ' <span class="tag">' +
+    esc(itemAudienceLabel(h)) + "</span></h4><p>" + esc(h.date) +
     '</p><p class="muted">' + esc(h.note || "") + "</p></div>" +
     (ROLE === "school"
-      ? '<button class="btn small danger" data-del="holidays:' + h.id +
+      ? '<button class="btn small" data-edit-holiday="' + h.id +
+        '">تعديل</button><button class="btn small danger" data-del="holidays:' + h.id +
         '">حذف</button>' : "") + "</div>").join("")
     : emptyBox("📅", "لا عطل معلنة حاليًا.");
   const alerts = db.alerts.filter(alertForMe);
@@ -4616,10 +5205,11 @@ function renderExams(){
     ? alerts.slice().reverse().map(a =>
       '<div class="item alert-item">' + ic("alert","chip warn") +
       '<div class="item-tx"><h4>' + esc(a.title) + ' <span class="tag">' +
-      esc(gradeLabel(a.grade)) + "</span></h4><p>" + esc(a.body) +
+      esc(itemAudienceLabel(a)) + "</span></h4><p>" + esc(a.body) +
       '</p><p class="muted">' + fmt(a.at) + "</p></div>" +
       (ROLE === "school"
-        ? '<button class="btn small danger" data-del="alerts:' + a.id +
+        ? '<button class="btn small" data-edit-alert="' + a.id +
+          '">تعديل</button><button class="btn small danger" data-del="alerts:' + a.id +
           '">حذف</button>' : "") + "</div>").join("")
     : emptyBox("✅", "لا تنبيهات تأجيل حاليًا.");
 }
@@ -4636,8 +5226,12 @@ function registerExamForm(){
   f.addEventListener("submit", async (e) => {
     e.preventDefault();
     const fd = new FormData(f);
+    const aud = readAudience("exam","الامتحان");
+    if(!aud) return;
     const item = {
       grade: fd.get("grade"),
+      audienceRoles: aud.audienceRoles,
+      audienceGrades: aud.audienceGrades,
       subject: String(fd.get("subject") || "").trim(),
       subjects: getSubjectInputValues(f.elements.subject),
       date: fd.get("date"), time: fd.get("time"),
@@ -4682,6 +5276,7 @@ function registerExamForm(){
       }
       examGrade = item.grade;
       f.reset();
+      resetAudience("exam", ["student","parent","teacher"], [examGrade]);
       setSubjectInputValues(f.elements.subject, []);
       if(f.elements.grade) f.elements.grade.value = examGrade;
       if(window.__syncAppSelects) window.__syncAppSelects();
@@ -4693,6 +5288,7 @@ function registerExamForm(){
   if(cancel) cancel.addEventListener("click", () => {
     editingExamId = null;
     f.reset();
+    resetAudience("exam", ["student","parent","teacher"], [examGrade]);
     setSubjectInputValues(f.elements.subject, []);
     const btn = $("#examSubmit");
     if(btn) btn.textContent = "إضافة الامتحان";
@@ -4708,6 +5304,7 @@ document.addEventListener("click", (e) => {
     const f = $("#examForm");
     if(f){
       f.reset();
+      resetAudience("exam", ["student","parent","teacher"], [examGrade]);
       setSubjectInputValues(f.elements.subject, []);
       f.elements.grade.value = examGrade;
       f.elements.date.value = parts[0];
@@ -4729,11 +5326,14 @@ document.addEventListener("click", (e) => {
   if(ed && ROLE === "school"){
     const x = db.exams.find(v => v.id === ed.dataset.editExam);
     if(!x) return;
+    showManagePane("exams");
     editingExamId = x.id;
     examGrade = x.grade;
     const f = $("#examForm");
     if(!f) return;
     f.elements.grade.value = x.grade;
+    setAudience("exam", x, ["student","parent","teacher"],
+      x.grade ? [x.grade] : []);
     setSubjectInputValues(f.elements.subject, subjectsOf(x));
     f.elements.date.value = x.date || examDateLabel(x);
     f.elements.time.value = x.time || "";
@@ -5391,10 +5991,10 @@ document.addEventListener("click", (e) => {
 <style>
 #webDlBar{position:fixed;top:0;right:0;left:0;z-index:200;display:flex;align-items:center;gap:10px;
  padding:10px 14px;background:linear-gradient(90deg,#0b4f57,#0e7c86);color:#fff;
- font:600 15px system-ui,Tahoma,Arial,sans-serif;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+ font:400 15px system-ui,Tahoma,Arial,sans-serif;box-shadow:0 2px 12px rgba(0,0,0,.25)}
 #webDlBar img{width:38px;height:38px;border-radius:10px}
 #webDlBar p{flex:1;margin:0;line-height:1.5}
-#webDlBar a{background:#f5b301;color:#20303a;text-decoration:none;font-weight:800;
+#webDlBar a{background:#f5b301;color:#20303a;text-decoration:none;font-weight:400;
  padding:9px 18px;border-radius:999px;white-space:nowrap}
 #webDlBar button{background:transparent;border:0;color:#fff;font-size:20px;cursor:pointer;padding:4px 8px}
 body.web-dl-open{padding-top:62px}
@@ -5403,7 +6003,7 @@ body.web-dl-open{padding-top:62px}
 <div id="webDlBar" role="banner">
  <img src="data:image/jpeg;base64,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" alt="الشقة - الإدارة">
  <p>نزّل تطبيق الإدارة على هاتفك ليصلك الجديد حتى والتطبيق مغلق. أو تابع الاستعمال من المتصفح مباشرة.</p>
- <a href="https://github.com/alshaqqa-school/alshaqqa-school.github.io/releases/download/school-v1/Alshaqqa-School.apk">تنزيل التطبيق</a>
+ <a href="https://github.com/alshaqqa-school/alshaqqa-school.github.io/releases/download/school-v3/Alshaqqa-School.apk">تنزيل التطبيق</a>
  <button type="button" id="webDlClose" aria-label="إغلاق">✕</button>
 </div>
 <script>
@@ -5426,3 +6026,42 @@ body.web-dl-open{padding-top:62px}
 </script>
 </body>
 </html>
+
+
+/* ===== v44: تبويبات قسم الإعلانات =====
+   شريط مستطيل أعلى قسم الإعلانات مثل الشريط السفلي،
+   تبويب لكل نوع: إعلان وخروج الطلبة وتأجيل الحصص
+   وعطلة وامتحانات ونتائج. اختيار تبويب يُظهر بطاقات
+   ذلك النوع وحدها (خيارات نشره وقائمته) ويخفي الباقي،
+   ويبقى الاختيار محفوظًا أثناء الجلسة وبعد إعادة
+   العرض، والتعديل من قائمة نوع يفتح تبويبه. */
+let managePane = "ann";
+function showManagePane(key){
+  if(!document.querySelector('[data-manage-tab="' + key + '"]'))
+    key = "ann";
+  managePane = key;
+  document.querySelectorAll("[data-manage-tab]").forEach(b => {
+    const on = b.dataset.manageTab === key;
+    b.classList.toggle("active", on);
+    b.setAttribute("aria-selected", on ? "true" : "false");
+  });
+  document.querySelectorAll("[data-manage-pane]").forEach(el =>
+    el.classList.toggle("hidden", el.dataset.managePane !== key));
+}
+function initManageTabs(){
+  const bar = document.querySelector(".manage-tabs");
+  if(!bar) return;
+  const top = document.querySelector(".topbar");
+  const fit = () => { if(top) document.documentElement.style
+    .setProperty("--topbar-h", top.offsetHeight + "px"); };
+  fit();
+  window.addEventListener("resize", fit);
+  bar.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-manage-tab]");
+    if(!b) return;
+    showManagePane(b.dataset.manageTab);
+    bar.scrollIntoView({behavior:"smooth", block:"start"});
+  });
+  showManagePane(managePane);
+}
+initManageTabs();
